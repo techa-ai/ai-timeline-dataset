@@ -1,5 +1,61 @@
 [
  {
+  "id": 49168,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "Motional Completes Safety Reviews for Driverless Robotaxi Launch in Las Vegas",
+  "summary": "Motional announced on November 19, 2026, that it completed readiness reviews with TUV SUD, Hyundai Motor Group, and Uber, covering safety framework, vehicle engineering, and passenger service requirements for its planned commercial driverless robotaxi service in Las Vegas operating through Uber's platform.",
+  "actor": "Motional",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://daxstreet.com/news/448471/hyundais-motional-completes-safety-reviews-ahead-of-driverless-robotaxi-launch/",
+  "source_title": null,
+  "publisher": "Daxstreet",
+  "permalink": "https://presentofai.com/e/49168"
+ },
+ {
+  "id": 49157,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "AMD Powers First U.S. AI Factory for DOE Genesis Mission",
+  "summary": "The Lux system, described as the first dedicated U.S. AI Factory for the Department of Energy's Genesis Mission, went live combining AMD EPYC CPUs, Instinct GPUs, Pensando networking, and ROCm software in a unified AI and HPC platform.",
+  "actor": "AMD",
+  "ticker": null,
+  "materiality": 63,
+  "source_url": "https://finance.yahoo.com/technology/ai/articles/why-advanced-micro-devices-amd-151109684.html",
+  "source_title": null,
+  "publisher": "Finance",
+  "permalink": "https://presentofai.com/e/49157"
+ },
+ {
+  "id": 49155,
+  "event_date": "2026-11-28",
+  "realm": "terrestrial",
+  "title": "GS Group Breaks Ground on 1.2GW AI Data Center in Donghae",
+  "summary": "GS Group broke ground on a 1.2-gigawatt AI data center in Donghae, South Korea, the first gigawatt-class project under Korea's national mega infrastructure plan, with total project value projected at up to 120 trillion won. South Korean President Lee Jae-myung attended the ceremony.",
+  "actor": "GS Group",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://en.sedaily.com/business/2026/11/28/gs-breaks-ground-on-ai-data-center-in-donghae-up-to-120",
+  "source_title": null,
+  "publisher": "Seoul Economic Daily",
+  "permalink": "https://presentofai.com/e/49155"
+ },
+ {
+  "id": 49123,
+  "event_date": "2026-11-28",
+  "realm": "virtual",
+  "title": "Tencent AI Drug Discovery Breakthrough Published in Nature",
+  "summary": "Tencent published a Nature paper demonstrating AI-designed novel drug candidates targeting obesity, diabetes, and cancer, marking a significant milestone in AI-driven pharmaceutical discovery from a major Chinese tech company.",
+  "actor": "Tencent",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.scmp.com/tech/tech-trends/article/3376082/chinas-tencent-makes-ai-drug-discovery-breakthrough-nature-paper",
+  "source_title": null,
+  "publisher": "Scmp",
+  "permalink": "https://presentofai.com/e/49123"
+ },
+ {
   "id": 49090,
   "event_date": "2026-11-28",
   "realm": "terrestrial",
@@ -112,6 +168,146 @@
   "permalink": "https://presentofai.com/e/48837"
  },
  {
+  "id": 49192,
+  "event_date": "2026-11-27",
+  "realm": "space",
+  "title": "Adaspace Star-Compute Reaches 50 POPS In-Orbit AI Capacity",
+  "summary": "Adaspace's Star-Compute constellation reached 50 POPS of in-orbit computing capacity; its Libra satellite independently verified at 32 PFLOPS (FP8) with 45 minutes of continuous full-parameter training in a single orbit, setting three claimed world records in space computing.",
+  "actor": "Adaspace",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.eqs-news.com/news/corporate/adaspace-announces-worlds-most-powerful-in-orbit-computing-satellite/ca01a3b9-e1fd-419e-83ac-24ed65ca0d9c_en",
+  "source_title": null,
+  "publisher": "EQS News-Financial News & Events Directly From The Source",
+  "permalink": "https://presentofai.com/e/49192"
+ },
+ {
+  "id": 49186,
+  "event_date": "2026-11-27",
+  "realm": "virtual",
+  "title": "Anthropic Acquires Stainless for Reported $300M+, Ends Hosted SDK Services",
+  "summary": "Anthropic acquired Stainless, the SDK infrastructure startup previously used by OpenAI and Google, for a reported price of more than $300 million according to The Information. Following the deal, Stainless is winding down its hosted services including its SDK generator, leaving rival companies to find alternative ways to maintain their developer tools.",
+  "actor": "Anthropic",
+  "ticker": null,
+  "materiality": 70,
+  "source_url": "https://economictimes.indiatimes.com/world/business/openai-and-google-relied-on-the-same-small-startup-to-connect-developers-to-their-ai-then-anthropic-bought-it-reportedly-for-over-300-million-and-shut-it-off-to-rivals/articleshow/136199164.cms",
+  "source_title": null,
+  "publisher": "Economictimes",
+  "permalink": "https://presentofai.com/e/49186"
+ },
+ {
+  "id": 49161,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "YYForce launches humanoid robot for hotel concierge service",
+  "summary": "YYForce Inc. (NASDAQ: YFOR) announced the launch of a proprietary-trained humanoid robot built for live hospitality concierge operations, using NVIDIA Jetson edge AI computing and NVIDIA Isaac Sim simulation workflows. The first deployment is planned for a hotel in Singapore later in 2026, where the robot will handle guest inquiries, dining guidance, local travel recommendations, and interactive storytelling.",
+  "actor": "YYForce",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://markets.businessinsider.com/news/stocks/update-yyforce-nasdaq-yfor-launches-trained-humanoid-robot-for-hotel-concierge-service-using-nvidia-jetson-and-isaac-sim-1036803109",
+  "source_title": null,
+  "publisher": "Markets",
+  "permalink": "https://presentofai.com/e/49161"
+ },
+ {
+  "id": 49154,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "XPENG humanoid robot IRON hosts world-first automotive press conference",
+  "summary": "XPENG's humanoid robot IRON hosted an automotive press conference at the 2026 Guangzhou Auto Show, described as a world first, and announced a new Hong Kong R&D Centre dedicated to humanoid robotics and general-purpose intelligence.",
+  "actor": "XPENG",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://indovizka.com/news/detail/24091/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition",
+  "source_title": null,
+  "publisher": "indovizka.com | Teknologi Informasi Nusantara",
+  "permalink": "https://presentofai.com/e/49154"
+ },
+ {
+  "id": 49152,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "FAA deploys nationwide AI air traffic control tool amid safety concerns",
+  "summary": "24 Democratic lawmakers accused the FAA of prematurely expanding its SMART AI air traffic management system nationwide after only 50 days, cutting short a promised 90-day validation period. The lawmakers cited a lack of safety data, alleged retaliation against employees who raised concerns, and noted the expansion came three days before a November 13 nationwide ground stop, though the FAA denied any connection between the two events.",
+  "actor": "FAA",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://simpleflying.com/lawmakers-criticize-faa-deploying-new-untested-ai-tool-days-before-nationwide-grounding/",
+  "source_title": null,
+  "publisher": "Simple Flying",
+  "permalink": "https://presentofai.com/e/49152"
+ },
+ {
+  "id": 49142,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "US restricts Nvidia chip sales if capacity rented to China",
+  "summary": "Chip suppliers informed customers they could not purchase Nvidia chips if any of their computing capacity was rented to Chinese companies, CNBC reported. The move follows a Commerce Department interim final rule, announced November 16 and effective November 19, intended to close an export control gap giving Chinese businesses access to advanced US semiconductors via overseas data centers.",
+  "actor": "NVIDIA",
+  "ticker": null,
+  "materiality": 75,
+  "source_url": "https://es.tradingview.com/news/gurufocus:d112db387094b:0-nvidia-coreweave-face-new-u-s-restrictions-on-china-ai-chip-access/",
+  "source_title": null,
+  "publisher": "TradingView",
+  "permalink": "https://presentofai.com/e/49142"
+ },
+ {
+  "id": 49137,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "AI Agent Completes First Cardless Purchase in UK",
+  "summary": "A Papa John's pizza order was placed by an AI agent in the UK without sharing bank account numbers or passwords, marking what TrueLayer calls the first time an AI agent paid a UK retailer for a real customer. The transaction was conducted through the FCA's regulated sandbox using Lloyds Bank and open-banking provider TrueLayer.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/49137"
+ },
+ {
+  "id": 49134,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "25+ UK court cases tainted by undisclosed AI-generated content",
+  "summary": "An investigation by the Bureau of Investigative Journalism, shared with the Guardian, found at least 25 court cases in England and Wales in 2026 were affected by undisclosed AI use, including AI-generated witness statements, fictitious case law, and nonexistent statutes.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 74,
+  "source_url": "https://theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/49134"
+ },
+ {
+  "id": 49126,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "UK CMA and ICO launch regulatory response to agentic AI",
+  "summary": "The UK's Competition and Markets Authority and Information Commissioner's Office both confirmed they had been in talks with Meta ahead of the launch of its Muse personal AI agent, with Meta making amendments to its terms and conditions following CMA engagement and committing to a voluntary monitoring and reporting scheme with the ICO. Both regulators signalled that any business deploying personal AI agents in the UK should expect close scrutiny.",
+  "actor": "UK CMA",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.tlt.com/insights-and-events/insight/agentic-ai-regulators-respond-to-launch-of-first-personal-ai-agents",
+  "source_title": null,
+  "publisher": "TLT Solicitors",
+  "permalink": "https://presentofai.com/e/49126"
+ },
+ {
+  "id": 49120,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "LA Unified School District Blocks Google AI Features",
+  "summary": "Los Angeles Unified School District, one of the largest US school districts, disabled AI-generated summaries in Google Search on all school-issued devices, marking a significant institutional restriction on AI tools for students.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+  "source_title": null,
+  "publisher": "Apnews",
+  "permalink": "https://presentofai.com/e/49120"
+ },
+ {
   "id": 49037,
   "event_date": "2026-11-27",
   "realm": "terrestrial",
@@ -124,34 +320,6 @@
   "source_title": null,
   "publisher": "Wisevoter",
   "permalink": "https://presentofai.com/e/49037"
- },
- {
-  "id": 49036,
-  "event_date": "2026-11-27",
-  "realm": "terrestrial",
-  "title": "UK CMA and ICO respond to Meta Muse agentic AI launch",
-  "summary": "The UK Competition and Markets Authority and Information Commissioner's Office issued a coordinated regulatory response to the launch of Meta's Muse, the first personal AI agent deployed at consumer scale in the UK, confirming pre-launch compliance talks with Meta over data use and market conduct.",
-  "actor": "Meta",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://www.tlt.com/insights-and-events/insight/agentic-ai-regulators-respond-to-launch-of-first-personal-ai-agents",
-  "source_title": null,
-  "publisher": "TLT Solicitors",
-  "permalink": "https://presentofai.com/e/49036"
- },
- {
-  "id": 49033,
-  "event_date": "2026-11-27",
-  "realm": "virtual",
-  "title": "Tencent AI drug discovery published in Nature",
-  "summary": "Chinese tech giant Tencent published an AI-driven drug discovery paper in Nature, using AI to design novel treatments targeting obesity, diabetes, and cancer.",
-  "actor": "Tencent",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://www.scmp.com/tech/tech-trends/article/3376082/chinas-tencent-makes-ai-drug-discovery-breakthrough-nature-paper",
-  "source_title": null,
-  "publisher": "Scmp",
-  "permalink": "https://presentofai.com/e/49033"
  },
  {
   "id": 48981,
@@ -518,20 +686,6 @@
   "permalink": "https://presentofai.com/e/48431"
  },
  {
-  "id": 48416,
-  "event_date": "2026-11-27",
-  "realm": "terrestrial",
-  "title": "25+ UK court cases tainted by undisclosed AI use",
-  "summary": "An investigation by The Guardian found at least 25 court cases in England and Wales were affected by AI-generated witness statements, fictitious case law, and nonexistent statutes, marking a significant real-world legal integrity crisis tied to undisclosed AI use.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026",
-  "source_title": null,
-  "publisher": "The Guardian",
-  "permalink": "https://presentofai.com/e/48416"
- },
- {
   "id": 49078,
   "event_date": "2026-11-26",
   "realm": "terrestrial",
@@ -840,34 +994,6 @@
   "permalink": "https://presentofai.com/e/48555"
  },
  {
-  "id": 48536,
-  "event_date": "2026-11-26",
-  "realm": "terrestrial",
-  "title": "Xpeng unveils IRON humanoid robot, targets Jan 2027 mass production",
-  "summary": "Xpeng revealed its IRON humanoid robot, announcing plans to begin mass production in January 2027 and start training it as a store assistant at its retail car locations in the first quarter of 2027, with sales beginning in the second quarter.",
-  "actor": "Xpeng",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-  "source_title": null,
-  "publisher": "CNBC",
-  "permalink": "https://presentofai.com/e/48536"
- },
- {
-  "id": 48523,
-  "event_date": "2026-11-26",
-  "realm": "terrestrial",
-  "title": "Nvidia AI Chips Blocked from Cloud Rental to China",
-  "summary": "New U.S. export controls bar third-party cloud vendors from renting Nvidia AI compute capacity to Chinese companies, extending chip restrictions to cloud-based access.",
-  "actor": "U.S. Government",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://en.koreadaily.com/nvidia-ai-chips-china-cloud-restrictions/",
-  "source_title": null,
-  "publisher": "The Korea Daily",
-  "permalink": "https://presentofai.com/e/48523"
- },
- {
   "id": 48515,
   "event_date": "2026-11-26",
   "realm": "virtual",
@@ -1160,6 +1286,20 @@
   "source_title": null,
   "publisher": "Pymnts",
   "permalink": "https://presentofai.com/e/48040"
+ },
+ {
+  "id": 49159,
+  "event_date": "2026-11-25",
+  "realm": "terrestrial",
+  "title": "Xpeng unveils IRON humanoid robot at AI Day 2026",
+  "summary": "Xpeng revealed its IRON humanoid robot featuring 76 degrees of freedom and 1,500 tactile sensors at AI Day 2026, announcing mass production to begin in January 2027 with a target of tens of thousands of units sold that year at EV-comparable pricing.",
+  "actor": "Xpeng",
+  "ticker": null,
+  "materiality": 70,
+  "source_url": "https://www.bloomberg.com/news/articles/2026-11-26/xpeng-says-its-humanoid-robot-will-cost-the-same-as-an-ev",
+  "source_title": null,
+  "publisher": "Bloomberg",
+  "permalink": "https://presentofai.com/e/49159"
  },
  {
   "id": 49110,
@@ -1608,20 +1748,6 @@
   "source_title": null,
   "publisher": "Fisherphillips",
   "permalink": "https://presentofai.com/e/48101"
- },
- {
-  "id": 48075,
-  "event_date": "2026-11-25",
-  "realm": "terrestrial",
-  "title": "YYForce launches humanoid hotel concierge robot 'Six Seven'",
-  "summary": "YYForce (NASDAQ: YFOR) announced the launch of its proprietary-trained humanoid robot 'Six Seven', built on NVIDIA Jetson and Isaac Sim, for live hotel concierge operations at Novotel Singapore on Stevens, marking a milestone in deploying commercial embodied AI into real-world guest-facing hospitality service.",
-  "actor": "YYForce",
-  "ticker": null,
-  "materiality": 58,
-  "source_url": "https://markets.businessinsider.com/news/stocks/yyforce-nasdaq-yfor-launches-trained-humanoid-robot-for-hotel-concierge-service-using-nvidia-jetson-and-isaac-sim-1036795477",
-  "source_title": null,
-  "publisher": "Markets",
-  "permalink": "https://presentofai.com/e/48075"
  },
  {
   "id": 48069,
@@ -2254,20 +2380,6 @@
   "permalink": "https://presentofai.com/e/48103"
  },
  {
-  "id": 48100,
-  "event_date": "2026-11-24",
-  "realm": "terrestrial",
-  "title": "UK FCA Sets Regulatory Expectations for Agentic AI",
-  "summary": "Britain's Financial Conduct Authority said it supports the safe adoption of agentic AI but will set out specific expectations for developers as the technology rapidly changes the industry. The comments followed Meta's launch of its Muse personal AI agent in Britain, and the FCA sought broad stakeholder engagement to identify regulatory requirements for AI agent services.",
-  "actor": "UK FCA",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://m.economictimes.com/tech/artificial-intelligence/uk-financial-regulator-seeks-to-set-expectations-for-agentic-ai/articleshow/136124958.cms",
-  "source_title": null,
-  "publisher": "The Economic Times",
-  "permalink": "https://presentofai.com/e/48100"
- },
- {
   "id": 48095,
   "event_date": "2026-11-24",
   "realm": "terrestrial",
@@ -2728,20 +2840,6 @@
   "source_title": null,
   "publisher": "WIRED",
   "permalink": "https://presentofai.com/e/47407"
- },
- {
-  "id": 47404,
-  "event_date": "2026-11-24",
-  "realm": "terrestrial",
-  "title": "UK MHRA & NICE Launch AI Mental Health Regulatory Sandbox",
-  "summary": "The UK's MHRA and NICE jointly launched the AI in Mental Health Airlock, a regulatory sandbox to formally evaluate AI-enabled mental health technologies, the first such joint regulatory mechanism in this domain.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 57,
-  "source_url": "https://www.newsy-today.com/mhra-and-nice-launch-ai-mental-health-airlock-sandbox/",
-  "source_title": null,
-  "publisher": "Newsy Today",
-  "permalink": "https://presentofai.com/e/47404"
  },
  {
   "id": 47352,
@@ -4296,20 +4394,6 @@
   "source_title": null,
   "publisher": "Legal News & Business Law News | The National Law Review",
   "permalink": "https://presentofai.com/e/46944"
- },
- {
-  "id": 46873,
-  "event_date": "2026-11-20",
-  "realm": "terrestrial",
-  "title": "Skylark Labs demos humanoid robots for explosive hazard search",
-  "summary": "Skylark Labs demonstrated humanoid robots autonomously searching for explosive hazards in a military context, showcasing a first operational demonstration of humanoid AI for bomb-disposal and threat-identification missions.",
-  "actor": "Skylark Labs",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://breakingdefense.com/2026/11/skylark-labs-demonstrates-humanoid-search-for-explosive-hazards/",
-  "source_title": null,
-  "publisher": "Breaking Defense",
-  "permalink": "https://presentofai.com/e/46873"
  },
  {
   "id": 46865,
@@ -6662,20 +6746,6 @@
   "source_title": null,
   "publisher": "Pymnts.com",
   "permalink": "https://presentofai.com/e/45224"
- },
- {
-  "id": 45204,
-  "event_date": "2026-11-17",
-  "realm": "space",
-  "title": "Ramon.Space Raises $124M to Scale Orbital AI Computing",
-  "summary": "Ramon.Space, backed by Micron and PSG, raised $124 million to expand production of radiation-hardened orbital computers that process AI and other workloads in space, supporting next-generation satellite data processing.",
-  "actor": "Ramon.Space",
-  "ticker": null,
-  "materiality": 52,
-  "source_url": "https://spacenews.com/ramon-space-raises-124-million/",
-  "source_title": null,
-  "publisher": "SpaceNews",
-  "permalink": "https://presentofai.com/e/45204"
  },
  {
   "id": 45157,
@@ -10080,20 +10150,6 @@
   "permalink": "https://presentofai.com/e/43543"
  },
  {
-  "id": 43433,
-  "event_date": "2026-11-11",
-  "realm": "space",
-  "title": "China Signs Deal to Build 20-Satellite Space AI System for Oman",
-  "summary": "China agreed to build a 20-satellite space AI system for Oman under a deal that includes a training, assembly and testing centre in Oman, scholarships for Omani students, and a joint research lab, marking a significant Belt and Road orbital AI deployment.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://scmp.com/news/china/science/article/3374157/silk-road-orbit-china-build-20-satellite-space-ai-system-oman",
-  "source_title": null,
-  "publisher": "Scmp",
-  "permalink": "https://presentofai.com/e/43433"
- },
- {
   "id": 43432,
   "event_date": "2026-11-11",
   "realm": "space",
@@ -10904,20 +10960,6 @@
   "source_title": null,
   "publisher": "The Driven",
   "permalink": "https://presentofai.com/e/42659"
- },
- {
-  "id": 42645,
-  "event_date": "2026-11-10",
-  "realm": "virtual",
-  "title": "Nvidia donates OpenShell agent-security runtime to CNCF",
-  "summary": "Nvidia contributed OpenShell, its open-source runtime for governing autonomous AI agents, to the Cloud Native Computing Foundation as a Sandbox project, and announced Kubernetes-based AI Factory tooling at KubeCon North America.",
-  "actor": "Nvidia",
-  "ticker": null,
-  "materiality": 58,
-  "source_url": "https://mlq.ai/news/nvidia-donates-openshell-agent-security-runtime-to-the-cncf-and-adds-kubernetes-tools-for-ai-factories/",
-  "source_title": null,
-  "publisher": "MLQ.ai - AI infrastructure intelligence",
-  "permalink": "https://presentofai.com/e/42645"
  },
  {
   "id": 42639,
@@ -16602,20 +16644,6 @@
   "source_title": null,
   "publisher": "Chinadaily",
   "permalink": "https://presentofai.com/e/38538"
- },
- {
-  "id": 38509,
-  "event_date": "2026-10-30",
-  "realm": "terrestrial",
-  "title": "Noetix Launches Consumer Humanoid Robot at RMB 9,998 (~$1,380)",
-  "summary": "Noetix Robotics offered its Bumi humanoid robot to general consumers at RMB 9,998, a price point that put a humanoid robot within reach of individual buyers rather than restricting it to research labs and corporate deployments. The Chinese company aimed Bumi at programming education and companionship, with founder Jiang Zheyuan prioritizing affordable hardware first and more sophisticated intelligence to follow.",
-  "actor": "Noetix Robotics",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://technode.com/2026/10/30/noetix-rmb9998-humanoid-just-the-start/",
-  "source_title": null,
-  "publisher": "Technode",
-  "permalink": "https://presentofai.com/e/38509"
  },
  {
   "id": 38501,
@@ -29608,20 +29636,6 @@
   "source_title": null,
   "publisher": "Tom's Hardware",
   "permalink": "https://presentofai.com/e/29273"
- },
- {
-  "id": 29233,
-  "event_date": "2026-10-01",
-  "realm": "space",
-  "title": "Google AI chips (TPUs) launched into orbit on Planet Labs satellites",
-  "summary": "SpaceX launched Alphabet's tensor processing units into orbit aboard a Planet Labs satellite on the Transporter-18 mission, marking the first in-orbit test of Project Suncatcher, a Google initiative to develop solar-powered AI computing infrastructure in space. Alphabet confirmed contact with the satellite and said it is operating as expected.",
-  "actor": "Google",
-  "ticker": null,
-  "materiality": 82,
-  "source_url": "https://cnbc.com/2026/10/01/spacex-to-launch-google-ai-chips-to-orbit-with-planet-labs-satellites.html",
-  "source_title": null,
-  "publisher": "CNBC",
-  "permalink": "https://presentofai.com/e/29233"
  },
  {
   "id": 29231,
@@ -52266,7 +52280,7 @@
   "event_date": "2026-08-06",
   "realm": "terrestrial",
   "title": "AMD acquires AI chip startup Taalas to boost inference performance",
-  "summary": "AMD agreed on August 6, 2026 to acquire AI chip startup Taalas, which boosts inference performance by etching AI models directly into silicon using model-specific integrated circuits. Early tech demos show the approach producing up to 17,000 tokens per second.",
+  "summary": "AMD acquired AI chip startup Taalas, announced August 6, 2026, which boosts inference performance by etching model weights directly into silicon using model-specific integrated circuits. Early tech demos show the approach producing up to 16,960 tokens per second, and the deal is expected to close in the fourth quarter subject to regulatory approval.",
   "actor": "AMD",
   "ticker": null,
   "materiality": 72,
