@@ -1,17 +1,73 @@
 [
  {
-  "id": 49359,
+  "id": 49434,
   "event_date": "2026-11-29",
   "realm": "terrestrial",
-  "title": "Japan Drafts AI Law Amendment Requiring Frontier AI Incident Reports",
-  "summary": "A Japanese Cabinet Office working group published a draft report on 27 November proposing amendments to the AI Promotion Act that would require providers of high-performance AI services widely used in Japan to prevent serious harm, report incidents to the government, and comply with government orders. Penalties would apply only for breaching reporting duties or ignoring orders, not directly for acts in developing or using AI, with a bill planned for the 2027 ordinary Diet session.",
-  "actor": "",
+  "title": "Global regulators move to crack down on Meta AI smart glasses",
+  "summary": "Multiple countries and regulators issued warnings and are considering bans or restrictions on Meta's AI-enabled smart glasses following incidents of surreptitious recording and harassment, representing a coordinated international regulatory response to AI wearables.",
+  "actor": "Meta",
   "ticker": null,
   "materiality": 65,
-  "source_url": "https://i10x.ai/news/analysis-japan-ai-law-amendment-incident-reporting-penalties",
+  "source_url": "https://wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses",
   "source_title": null,
-  "publisher": "I10X",
-  "permalink": "https://presentofai.com/e/49359"
+  "publisher": "WIRED",
+  "permalink": "https://presentofai.com/e/49434"
+ },
+ {
+  "id": 49425,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "Uber and Nuro Begin Testing Driverless Lucid SUVs in SF",
+  "summary": "Uber and Nuro have started testing driverless Lucid Gravity SUVs on public roads in San Francisco with an initial fleet of a couple dozen vehicles. The fleet will expand to hundreds once the commercial service launches next year.",
+  "actor": "Uber",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf",
+  "source_title": null,
+  "publisher": "TechCrunch",
+  "permalink": "https://presentofai.com/e/49425"
+ },
+ {
+  "id": 49400,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "Nvidia CEO Huang Scheduled to Testify Before Senate on AI Chip Exports",
+  "summary": "Jensen Huang is scheduled to appear as the sole witness before the Senate Banking Committee on December 3, 2026, to address whether advanced Nvidia AI chips reached China in violation of U.S. export restrictions. Sen. Tim Scott requested the testimony, and Huang agreed voluntarily to appear.",
+  "actor": "Nvidia",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://wisevoter.com/world/us/2026/11/29/huang-testify-ai-chip-export-controls",
+  "source_title": null,
+  "publisher": "Wisevoter",
+  "permalink": "https://presentofai.com/e/49400"
+ },
+ {
+  "id": 49388,
+  "event_date": "2026-11-29",
+  "realm": "virtual",
+  "title": "AI Agent Spending Surges on Black Friday, Stripe Data",
+  "summary": "Stripe data shows Black Friday 2026 was the busiest day ever for AI shopping agents: transaction volume rose 36% from the prior record, spending nearly doubled week-over-week, and one-third of users deployed an AI agent for the first time.",
+  "actor": "Stripe",
+  "ticker": null,
+  "materiality": 74,
+  "source_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+  "source_title": null,
+  "publisher": "The Decoder",
+  "permalink": "https://presentofai.com/e/49388"
+ },
+ {
+  "id": 49384,
+  "event_date": "2026-11-29",
+  "realm": "space",
+  "title": "China Unveils AI Model and Test Platform for Space-Based Data Centre",
+  "summary": "China announced a new AI model with enhanced remote-sensing capabilities and an in-orbit test platform that has completed technology validation, targeting a space-based data centre, revealed at the 2026 Conference on November 29.",
+  "actor": "China (government/industry)",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.newsminimalist.com/articles/china-unveils-ai-model-and-test-platform-for-space-based-data-centre-fb1c8f9a",
+  "source_title": null,
+  "publisher": "Newsminimalist",
+  "permalink": "https://presentofai.com/e/49384"
  },
  {
   "id": 49340,
@@ -147,7 +203,7 @@
   "summary": "Hyundai Motor Group announced plans to deploy 25,000 Boston Dynamics bipedal Atlas robots across its global factories, marking one of the largest humanoid robot fleet commitments announced to date.",
   "actor": "Hyundai Motor Group",
   "ticker": null,
-  "materiality": 68,
+  "materiality": 72,
   "source_url": "https://open.kg/en/news/exclusive/125823-hyundai-razvernet-25-000-robotov-atlas-po-vsemu-miru-k-2030-godu-oni-vyjdut-na-avtonomnuju-sborku.html",
   "source_title": null,
   "publisher": "Новости Кыргызстана, Бишкека и Оша, последние события на сегодня",
@@ -194,6 +250,34 @@
   "source_title": null,
   "publisher": "Finance",
   "permalink": "https://presentofai.com/e/49157"
+ },
+ {
+  "id": 49394,
+  "event_date": "2026-11-28",
+  "realm": "space",
+  "title": "Musk says Google interested in expanding computing deal with SpaceX",
+  "summary": "Elon Musk said in a post on X that Google is interested in renting more computing power from SpaceX under a potential expansion of their existing cloud services agreement. SpaceX and Google did not immediately respond to requests for comment on the reported interest.",
+  "actor": "SpaceX",
+  "ticker": null,
+  "materiality": 58,
+  "source_url": "https://www.trtworld.com/article/a317ca6c00ce",
+  "source_title": null,
+  "publisher": "TRT World",
+  "permalink": "https://presentofai.com/e/49394"
+ },
+ {
+  "id": 49389,
+  "event_date": "2026-11-28",
+  "realm": "terrestrial",
+  "title": "Switzerland Confirms Five AI Agent Cyberattacks Including Critical Infrastructure",
+  "summary": "Switzerland's National Cyber Security Centre confirmed five cyberattacks involving autonomous AI agents, three of which targeted critical infrastructure operators, with attackers successfully compromising systems in four of the five cases. No major operational disruptions were reported and authorities have not attributed the attacks to specific threat actors.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 78,
+  "source_url": "https://beinsure.com/news/switzerland-confirms-first-cyberattacks-using-autonomous-ai-agents/",
+  "source_title": null,
+  "publisher": "Beinsure: ⭐ Insurance, Reinsurance, InsurTech Insights",
+  "permalink": "https://presentofai.com/e/49389"
  },
  {
   "id": 49310,
@@ -392,6 +476,48 @@
   "permalink": "https://presentofai.com/e/48837"
  },
  {
+  "id": 49419,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "Tesla Cybercab Fleet Hits 1,107 in Texas, 1,841 Total Robotaxis",
+  "summary": "Tesla registered a record 285 Cybercabs in a single day (Thanksgiving), bringing its Texas robotaxi fleet to 1,107 Cybercabs plus 734 Model Ys for a total of 1,841 robotaxis, while the Dallas service area doubled to 150 square miles.",
+  "actor": "Tesla",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.nextbigfuture.com/2026/11/tesla-expands-dallas-robotaxi-service-area-and-adds-285-cybercab-robotaxi.html",
+  "source_title": null,
+  "publisher": "NextBigFuture.com",
+  "permalink": "https://presentofai.com/e/49419"
+ },
+ {
+  "id": 49404,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "XPENG Humanoid Robot IRON Hosts Live Press Conference",
+  "summary": "At the 2026 Guangzhou International Automobile Exhibition, XPENG's humanoid robot IRON hosted the company's press conference in what XPENG described as a world-first, while multiple IRON units also served as sales assistants and receptionists at the booth. XPENG announced the establishment of its Hong Kong R&D Centre focused on humanoid robotics, with IRON's international deployment planned to begin in the second half of 2027.",
+  "actor": "XPENG",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://indovizka.com/news/detail/24091/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition",
+  "source_title": null,
+  "publisher": "indovizka.com | Teknologi Informasi Nusantara",
+  "permalink": "https://presentofai.com/e/49404"
+ },
+ {
+  "id": 49387,
+  "event_date": "2026-11-27",
+  "realm": "virtual",
+  "title": "AI Agent Completes First Cardless UK Bank Purchase",
+  "summary": "An AI agent placed a Papa John's order in the UK without sharing any bank security details, in what the FCA and TrueLayer describe as a first-of-its-kind cardless transaction, potentially transforming agentic commerce.",
+  "actor": "TrueLayer",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/49387"
+ },
+ {
   "id": 49355,
   "event_date": "2026-11-27",
   "realm": "terrestrial",
@@ -418,20 +544,6 @@
   "source_title": null,
   "publisher": "World Agritech",
   "permalink": "https://presentofai.com/e/49293"
- },
- {
-  "id": 49251,
-  "event_date": "2026-11-27",
-  "realm": "terrestrial",
-  "title": "Tesla Texas Cybercab Fleet Surpasses 1,107 Vehicles",
-  "summary": "Tesla registered a record 285 Cybercabs in a single day (Thanksgiving), bringing its Texas Robotaxi roster to 1,107 Cybercabs and 734 Model Ys, 1,841 total robotaxis registered in the state.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://www.nextbigfuture.com/2026/11/tesla-expands-dallas-robotaxi-service-area-and-adds-285-cybercab-robotaxi.html",
-  "source_title": null,
-  "publisher": "NextBigFuture.com",
-  "permalink": "https://presentofai.com/e/49251"
  },
  {
   "id": 49234,
@@ -476,20 +588,6 @@
   "permalink": "https://presentofai.com/e/49221"
  },
  {
-  "id": 49214,
-  "event_date": "2026-11-27",
-  "realm": "virtual",
-  "title": "AI Agent Makes First Cardless Purchase in UK",
-  "summary": "An AI agent completed a Papa John's pizza order in the UK without sharing bank security details, in what the FCA and TrueLayer describe as the first cardless AI-agent financial transaction in the country, a potential turning point for agentic commerce.",
-  "actor": "TrueLayer",
-  "ticker": null,
-  "materiality": 66,
-  "source_url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-  "source_title": null,
-  "publisher": "The Guardian",
-  "permalink": "https://presentofai.com/e/49214"
- },
- {
   "id": 49199,
   "event_date": "2026-11-27",
   "realm": "terrestrial",
@@ -530,34 +628,6 @@
   "source_title": null,
   "publisher": "Economictimes",
   "permalink": "https://presentofai.com/e/49186"
- },
- {
-  "id": 49161,
-  "event_date": "2026-11-27",
-  "realm": "terrestrial",
-  "title": "YYForce launches humanoid robot for hotel concierge service",
-  "summary": "YYForce Inc. (NASDAQ: YFOR) announced the launch of a proprietary-trained humanoid robot built for live hospitality concierge operations, using NVIDIA Jetson edge AI computing and NVIDIA Isaac Sim simulation workflows. The first deployment is planned for a hotel in Singapore later in 2026, where the robot will handle guest inquiries, dining guidance, local travel recommendations, and interactive storytelling.",
-  "actor": "YYForce",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://markets.businessinsider.com/news/stocks/update-yyforce-nasdaq-yfor-launches-trained-humanoid-robot-for-hotel-concierge-service-using-nvidia-jetson-and-isaac-sim-1036803109",
-  "source_title": null,
-  "publisher": "Markets",
-  "permalink": "https://presentofai.com/e/49161"
- },
- {
-  "id": 49154,
-  "event_date": "2026-11-27",
-  "realm": "terrestrial",
-  "title": "XPENG humanoid robot IRON hosts world-first automotive press conference",
-  "summary": "XPENG's humanoid robot IRON hosted an automotive press conference at the 2026 Guangzhou Auto Show, described as a world first, and announced a new Hong Kong R&D Centre dedicated to humanoid robotics and general-purpose intelligence.",
-  "actor": "XPENG",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://indovizka.com/news/detail/24091/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition",
-  "source_title": null,
-  "publisher": "indovizka.com | Teknologi Informasi Nusantara",
-  "permalink": "https://presentofai.com/e/49154"
  },
  {
   "id": 49142,
@@ -992,6 +1062,20 @@
   "source_title": null,
   "publisher": "Cryptobriefing",
   "permalink": "https://presentofai.com/e/48431"
+ },
+ {
+  "id": 49386,
+  "event_date": "2026-11-26",
+  "realm": "virtual",
+  "title": "Unreleased AI Solves 167-Year-Old Math Problem, Raising Safety Alarm",
+  "summary": "Microsoft's AI chief warned that an unreleased frontier model produced a proof for the 167-year-old Riemann hypothesis, with staff at multiple companies saying such models cannot be safely released due to rapid capability gains in math, science, and cybersecurity.",
+  "actor": "Microsoft",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://windowslatest.com/2026/11/26/we-are-crossing-a-threshold-microsofts-ai-boss-warns-after-an-unreleased-ai-produced-a-proof-for-a-150-year-old-math-problem-and-lab-staff-say-such-models-cant-be-safely-released",
+  "source_title": null,
+  "publisher": "Windowslatest",
+  "permalink": "https://presentofai.com/e/49386"
  },
  {
   "id": 49332,
@@ -1988,20 +2072,6 @@
   "permalink": "https://presentofai.com/e/48240"
  },
  {
-  "id": 48237,
-  "event_date": "2026-11-25",
-  "realm": "terrestrial",
-  "title": "Switzerland confirms first AI-agent cyberattacks on local orgs",
-  "summary": "Switzerland's National Cyber Security Centre reported its first documented cyberattacks on Swiss organisations carried out with the assistance of AI agents, with every known incident resulting in a successful compromise of victims' IT systems. The NCSC urged organisations to install critical security updates for internet-facing systems no later than 24 hours after release.",
-  "actor": "Switzerland NCSC",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
-  "source_title": null,
-  "publisher": "Security Affairs",
-  "permalink": "https://presentofai.com/e/48237"
- },
- {
   "id": 48201,
   "event_date": "2026-11-25",
   "realm": "terrestrial",
@@ -2112,20 +2182,6 @@
   "source_title": null,
   "publisher": "PCMag Australia",
   "permalink": "https://presentofai.com/e/48068"
- },
- {
-  "id": 48021,
-  "event_date": "2026-11-25",
-  "realm": "terrestrial",
-  "title": "New York RAISE Act Set for Jan 1 2027 Enforcement",
-  "summary": "New York's RAISE Act takes effect January 1, 2027, imposing transparency, safety framework, and incident-reporting duties on frontier AI developers whose models are developed, deployed, or operate partly in the state. The Department of Financial Services has launched a RAISE Portal and directed large frontier developers to complete registration by the effective date.",
-  "actor": "New York State",
-  "ticker": null,
-  "materiality": 63,
-  "source_url": "https://bytewire.news/new-york-raise-act-effective-january-1-2027-compliance-guide-for-frontier-ai-developers/",
-  "source_title": null,
-  "publisher": "Bytewire",
-  "permalink": "https://presentofai.com/e/48021"
  },
  {
   "id": 48020,
@@ -6132,20 +6188,6 @@
   "permalink": "https://presentofai.com/e/46189"
  },
  {
-  "id": 46187,
-  "event_date": "2026-11-18",
-  "realm": "terrestrial",
-  "title": "New York AG Creates Dedicated AI Enforcement Unit",
-  "summary": "The New York Attorney General launched the ASSET Unit, a dedicated AI enforcement division tasked with investigating AI harms, developing AI safety policy proposals, and soliciting whistleblower tips on AI misconduct under existing New York law including the RAISE Act.",
-  "actor": "New York Attorney General",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://www.jonesday.com/en/insights/2026/08/vital-signs-digital-health-law-update--springsummer-2026--(26)",
-  "source_title": null,
-  "publisher": "Jones Day",
-  "permalink": "https://presentofai.com/e/46187"
- },
- {
   "id": 46183,
   "event_date": "2026-11-18",
   "realm": "terrestrial",
@@ -6886,20 +6928,6 @@
   "source_title": null,
   "publisher": "BleepingComputer",
   "permalink": "https://presentofai.com/e/45644"
- },
- {
-  "id": 45560,
-  "event_date": "2026-11-17",
-  "realm": "terrestrial",
-  "title": "FBI warns ARTEX AI framework weaponized for attacks on critical infrastructure",
-  "summary": "The FBI issued a formal warning that the ARTEX AI hacking framework is being actively used by criminals to automate cyberattacks against energy, manufacturing, telecom, banking, government, and healthcare organizations worldwide.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://wired.com/story/artex-ai-hacking-tools",
-  "source_title": null,
-  "publisher": "WIRED",
-  "permalink": "https://presentofai.com/e/45560"
  },
  {
   "id": 45546,
@@ -9100,20 +9128,6 @@
   "permalink": "https://presentofai.com/e/44050"
  },
  {
-  "id": 43959,
-  "event_date": "2026-11-13",
-  "realm": "space",
-  "title": "Adaspace lists on HKEX as one of first space-based AI compute companies",
-  "summary": "Chinese AI satellite maker Adaspace Technology debuted on the Hong Kong Stock Exchange on November 13, 2026, offering 30.121 million H shares at HK$24.90 each and raising gross proceeds of approximately HK$750 million, making it one of the first HKEX-listed companies offering exposure to both AI and commercial aerospace. As of October 2026, the company had secured orders for 114 AI satellites with a total contract value of approximately RMB 3.475 billion.",
-  "actor": "Adaspace",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://www.globaltimes.cn/page/202611/1374245.shtml",
-  "source_title": null,
-  "publisher": "Global Times",
-  "permalink": "https://presentofai.com/e/43959"
- },
- {
   "id": 43956,
   "event_date": "2026-11-13",
   "realm": "space",
@@ -11268,20 +11282,6 @@
   "source_title": null,
   "publisher": "Container Journal",
   "permalink": "https://presentofai.com/e/42639"
- },
- {
-  "id": 42622,
-  "event_date": "2026-11-10",
-  "realm": "virtual",
-  "title": "Microsoft reveals 'Lazarus' backdoor technique for AI agents",
-  "summary": "Microsoft Research disclosed a novel backdoor attack called 'Lazarus' that reprograms dormant neurons in AI models, enabling malicious commands to execute silently when a hidden trigger appears, posing particular risk to AI agents with tool or terminal access.",
-  "actor": "Microsoft",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-  "source_title": null,
-  "publisher": "Microsoft-Cloud, ordinateurs, applications et jeux",
-  "permalink": "https://presentofai.com/e/42622"
  },
  {
   "id": 42617,
@@ -23146,7 +23146,7 @@
   "event_date": "2026-10-19",
   "realm": "terrestrial",
   "title": "Tesla Cybercab fleet grows from 40 to 300 in one month",
-  "summary": "Tesla announced on October 10 that its Cybercab robotaxi fleet in Austin, Texas, grew from fewer than 40 vehicles to more than 300 in about a month, with Tesla's VP of AI software indicating Dallas is next. The fleet is operating under federal regulatory scrutiny over speeding claims and vehicle safety standards compliance.",
+  "summary": "Tesla announced on October 10 that its Cybercab robotaxi fleet in Austin, Texas, grew from fewer than 40 vehicles to more than 300 in about a month, with Tesla's VP of AI software posting that Dallas is next. The fleet is operating under federal regulatory scrutiny over speeding claims and vehicle safety standards compliance.",
   "actor": "Tesla",
   "ticker": null,
   "materiality": 75,
@@ -23156,25 +23156,11 @@
   "permalink": "https://presentofai.com/e/34700"
  },
  {
-  "id": 34693,
-  "event_date": "2026-10-19",
-  "realm": "terrestrial",
-  "title": "OpenAI Confirms In-House Humanoid Robot Program",
-  "summary": "Sam Altman publicly confirmed OpenAI is developing its own humanoid robot, targeting a 2027 demo, making the company a direct competitor to Figure AI and 1X Technologies, firms it previously funded. The move marks OpenAI's first entry into physical robotics hardware.",
-  "actor": "OpenAI",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://www.techtimes.com/articles/329197/20261019/openai-confirms-humanoid-robot-2027-demo-competing-companies-it-once-backed.htm",
-  "source_title": null,
-  "publisher": "Techtimes",
-  "permalink": "https://presentofai.com/e/34693"
- },
- {
   "id": 34690,
   "event_date": "2026-10-19",
   "realm": "terrestrial",
   "title": "Greece inaugurates Daedalus national AI supercomputer",
-  "summary": "Greek Prime Minister Mitsotakis inaugurated the Daedalus supercomputer, which serves as the computing backbone of Greece's national AI factory Pharos, part of the European network of AI factories.",
+  "summary": "Greek Prime Minister Mitsotakis attended the inauguration of the Daedalus supercomputer at the Lavrio Technological and Cultural Park, a €58.9 million national computing infrastructure delivering 85.69 petaflops. The system is expected to support universities, research institutions, startups and public-sector organizations, and to contribute to Greece's AI ecosystem including the Greek AI Factory PHAROS.",
   "actor": "Greece",
   "ticker": null,
   "materiality": 62,
@@ -23314,7 +23300,7 @@
   "event_date": "2026-10-18",
   "realm": "virtual",
   "title": "Anthropic hits 30,000 daily code changes, migrates to Scion VCS",
-  "summary": "Anthropic's AI-assisted coding pipeline pushed daily software changes above 30,000, prompting the company to abandon Git and migrate to an in-house version control system called Scion, built by seven engineers using Claude.",
+  "summary": "Anthropic's AI-assisted coding pipeline pushed daily software changes from around 2,500 in May to more than 30,000 by September, prompting the company to replace Git with an in-house version control system called Scion. Seven engineers built Scion and related tools in five months using Claude, while retaining responsibility for design, testing, and deciding when to reject its suggestions.",
   "actor": "Anthropic",
   "ticker": null,
   "materiality": 62,
