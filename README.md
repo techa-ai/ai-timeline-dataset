@@ -31,7 +31,7 @@ An open, dated, source-linked record of what artificial intelligence actually
 did between July 2025 and today. Every row is a single real-world event with a
 primary source attached.
 
-**5,140 events · 1,345 distinct publishers · 2025-07-01 to 2026-11-30**
+**5,151 events · 1,349 distinct publishers · 2025-07-01 to 2026-11-30**
 
 Maintained by [Present of AI](https://presentofai.com), a daily AI news site.
 Updated as the timeline grows.
@@ -50,8 +50,8 @@ versus data centres*, without re-reading a year of headlines.
 
 | File | Rows | Description |
 |------|------|-------------|
-| `data/ai-timeline.csv` | 5,140 | Full dataset, CSV with header |
-| `data/ai-timeline.json` | 5,140 | Same data as a JSON array |
+| `data/ai-timeline.csv` | 5,151 | Full dataset, CSV with header |
+| `data/ai-timeline.json` | 5,151 | Same data as a JSON array |
 
 ## Schema
 
