@@ -1,5 +1,117 @@
 [
  {
+  "id": 49484,
+  "event_date": "2026-11-30",
+  "realm": "terrestrial",
+  "title": "Amazon Trainium4 AI chip launches to challenge Nvidia",
+  "summary": "Amazon officially launched its Trainium4 AI accelerator chip for external sales to data centers and enterprises, with AI coding agents helping accelerate a rewrite of the chip's control software to close the gap with Nvidia's CUDA ecosystem. Startup Reactor successfully migrated a model to Trainium within two months using the new tooling, with co-founder Bryce Schmidtchen noting the surprise of how quickly it was improving.",
+  "actor": "Amazon",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://emergent.sh/news/amazon-trainium4-launches-challenge-nvidia-ai",
+  "source_title": null,
+  "publisher": "Emergent",
+  "permalink": "https://presentofai.com/e/49484"
+ },
+ {
+  "id": 49466,
+  "event_date": "2026-11-30",
+  "realm": "virtual",
+  "title": "Google releases Gemini 4 Neon via recursive self-improvement",
+  "summary": "Google DeepMind released Gemini 4 Neon on 18 November 2026, with new chief Koray Kavukcuoglu crediting recursive self-improvement; over 75% of DeepMind production code is now AI-written, though engineers steer 88% of changes.",
+  "actor": "Google DeepMind",
+  "ticker": null,
+  "materiality": 75,
+  "source_url": "https://gadgetsnow.indiatimes.com/tech-news/google-deepminds-recursive-self-improvement-bet-ai-helps-build-gemini-4-humans-steer/articleshow/136268768.cms",
+  "source_title": null,
+  "publisher": "Gadgetsnow",
+  "permalink": "https://presentofai.com/e/49466"
+ },
+ {
+  "id": 49463,
+  "event_date": "2026-11-30",
+  "realm": "space",
+  "title": "China unveils AI model and test platform for space data centre",
+  "summary": "At the 2026 Conference on Advancing Space Data Centre in Beijing, China unveiled SUICE V0.1, an AI model that supplements conventional large language models with satellite image interpretation for tasks such as disaster response and urban management. An in-orbit technology test platform based on the Astro Light-1 satellite, which completed technology validation, was also announced, along with the expansion of an innovation consortium from 24 to 54 organisations.",
+  "actor": "China (state)",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/china-steps-up-plans-for-space-based-data-centre",
+  "source_title": null,
+  "publisher": "The Star | Malaysia News: National, Regional and World News",
+  "permalink": "https://presentofai.com/e/49463"
+ },
+ {
+  "id": 49454,
+  "event_date": "2026-11-30",
+  "realm": "virtual",
+  "title": "Experts Warn AI Labs May Hold Cryptographic Bombshells",
+  "summary": "Theoretical computer scientist Scott Aaronson said he is 'virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells in cryptography,' amid recent AI breakthroughs on foundational mathematics problems related to encryption. Experts including professors at UCL and the University of Surrey warned that banks, governments, and spy agencies may need to rapidly update encryption systems if such discoveries are confirmed or released.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/49454"
+ },
+ {
+  "id": 49521,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "Ukraine Deploys AI-Guided Tryzub-3000 Laser Against Russian Drones",
+  "summary": "Ukrainian troops began using the AI-guided Tryzub-3000 laser system against drones in combat, developer Celebra Tech told Militarnyi. The 3-kilowatt system was cleared for combat use in September, and the first unit operating it is gathering practical experience to pass on to other units.",
+  "actor": "Celebra Tech",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://thedefensepost.com/2026/11/28/ukraine-tryzub-laser-drones/",
+  "source_title": null,
+  "publisher": "The Defense Post",
+  "permalink": "https://presentofai.com/e/49521"
+ },
+ {
+  "id": 49506,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "Hyundai plans 25,000 Atlas robot deployments across global factories by 2030",
+  "summary": "Hyundai Motor Group announced plans to deploy 25,000 Boston Dynamics Atlas bipedal robots across its factories and Kia facilities worldwide, with a goal of fully autonomous operation by 2030. To support this, Boston Dynamics opened the Robotics Metaplant Application Center in Georgia, and Hyundai intends to build a U.S. facility capable of producing up to 30,000 robots annually.",
+  "actor": "Hyundai",
+  "ticker": null,
+  "materiality": 75,
+  "source_url": "https://open.kg/en/news/exclusive/125823-hyundai-razvernet-25-000-robotov-atlas-po-vsemu-miru-k-2030-godu-oni-vyjdut-na-avtonomnuju-sborku.html",
+  "source_title": null,
+  "publisher": "Новости Кыргызстана, Бишкека и Оша, последние события на сегодня",
+  "permalink": "https://presentofai.com/e/49506"
+ },
+ {
+  "id": 49475,
+  "event_date": "2026-11-29",
+  "realm": "terrestrial",
+  "title": "UAE launches federal agentic AI platform with 17 partners",
+  "summary": "The UAE government announced FedAI, a federal agentic AI platform with 17 partners, enabling government entities to develop and operate AI agents on government-controlled infrastructure.",
+  "actor": "UAE Government",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://cairoscene.com/Business/UAE-Government-Announces-17-Partners-for-Federal-Agentic-AI-Platform",
+  "source_title": null,
+  "publisher": "CairoScene",
+  "permalink": "https://presentofai.com/e/49475"
+ },
+ {
+  "id": 49453,
+  "event_date": "2026-11-29",
+  "realm": "virtual",
+  "title": "Mathematicians Hold Emergency Royal Society Meeting on AI's Impact",
+  "summary": "Over 300 in-person and 700 online mathematicians attended a hastily convened Royal Society meeting to discuss AI's rapid solutions to longstanding mathematics problems, including OpenAI releasing over 700 papers claiming solutions to 300 open problems and Anthropic claiming an AI-assisted solution to the Riemann hypothesis. Attendees described the mood as anxious, with early career researchers particularly concerned about the field's future purpose.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/49453"
+ },
+ {
   "id": 49434,
   "event_date": "2026-11-29",
   "realm": "terrestrial",
@@ -54,20 +166,6 @@
   "source_title": null,
   "publisher": "The Decoder",
   "permalink": "https://presentofai.com/e/49388"
- },
- {
-  "id": 49384,
-  "event_date": "2026-11-29",
-  "realm": "space",
-  "title": "China Unveils AI Model and Test Platform for Space-Based Data Centre",
-  "summary": "China announced a new AI model with enhanced remote-sensing capabilities and an in-orbit test platform that has completed technology validation, targeting a space-based data centre, revealed at the 2026 Conference on November 29.",
-  "actor": "China (government/industry)",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://www.newsminimalist.com/articles/china-unveils-ai-model-and-test-platform-for-space-based-data-centre-fb1c8f9a",
-  "source_title": null,
-  "publisher": "Newsminimalist",
-  "permalink": "https://presentofai.com/e/49384"
  },
  {
   "id": 49340,
@@ -196,20 +294,6 @@
   "permalink": "https://presentofai.com/e/49259"
  },
  {
-  "id": 49248,
-  "event_date": "2026-11-29",
-  "realm": "terrestrial",
-  "title": "Hyundai Plans 25,000 Atlas Robot Factory Deployments",
-  "summary": "Hyundai Motor Group announced plans to deploy 25,000 Boston Dynamics bipedal Atlas robots across its global factories, marking one of the largest humanoid robot fleet commitments announced to date.",
-  "actor": "Hyundai Motor Group",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://open.kg/en/news/exclusive/125823-hyundai-razvernet-25-000-robotov-atlas-po-vsemu-miru-k-2030-godu-oni-vyjdut-na-avtonomnuju-sborku.html",
-  "source_title": null,
-  "publisher": "Новости Кыргызстана, Бишкека и Оша, последние события на сегодня",
-  "permalink": "https://presentofai.com/e/49248"
- },
- {
   "id": 49217,
   "event_date": "2026-11-29",
   "realm": "virtual",
@@ -250,6 +334,90 @@
   "source_title": null,
   "publisher": "Finance",
   "permalink": "https://presentofai.com/e/49157"
+ },
+ {
+  "id": 49535,
+  "event_date": "2026-11-28",
+  "realm": "terrestrial",
+  "title": "US Coast Guard Plans AI-Fused 'Coastal Sentinel' Network",
+  "summary": "The US Coast Guard announced Coastal Sentinel, an AI-fused sensor network integrating shore, air, surface, and space assets, with Palantir's Maven platform listed in its force design.",
+  "actor": "US Coast Guard",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://thedefensepost.com/2026/11/28/coast-guard-coastal-sentinel/",
+  "source_title": null,
+  "publisher": "The Defense Post",
+  "permalink": "https://presentofai.com/e/49535"
+ },
+ {
+  "id": 49505,
+  "event_date": "2026-11-28",
+  "realm": "terrestrial",
+  "title": "Tesla Cybercab robotaxi geofence in Dallas expanded 83% post-launch",
+  "summary": "Tesla expanded its Cybercab robotaxi service geofence in Dallas, Texas by 83% within days of the Cybercab commercial launch, indicating rapid scaling of its first paid autonomous ride-hailing deployment.",
+  "actor": "Tesla",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://www.teslaoracle.com/2026/11/27/tesla-expands-dallas-tx-robotaxi-geofence-83-after-cybercab-launch-watch-user-reviews-more/",
+  "source_title": null,
+  "publisher": "Teslaoracle",
+  "permalink": "https://presentofai.com/e/49505"
+ },
+ {
+  "id": 49479,
+  "event_date": "2026-11-28",
+  "realm": "terrestrial",
+  "title": "Google eyes more SpaceX AI compute beyond $30B deal",
+  "summary": "Google is seeking additional AI computing capacity from SpaceX on top of an existing $30.36B multi-year agreement paying approximately $920M per month, according to SEC filings. SpaceX has disclosed over $70B in total scheduled cloud computing agreements, though termination clauses in both its Google and Anthropic contracts mean that revenue is not fully guaranteed.",
+  "actor": "SpaceX",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://financefeeds.com/google-seeks-more-spacex-ai-computing-capacity-beyond-30-billion-deal-musk-says/",
+  "source_title": null,
+  "publisher": "FinanceFeeds",
+  "permalink": "https://presentofai.com/e/49479"
+ },
+ {
+  "id": 49472,
+  "event_date": "2026-11-28",
+  "realm": "virtual",
+  "title": "Meta Oversight Board study finds AI chatbots enforce foreign speech restrictions",
+  "summary": "A Meta Oversight Board study found that major AI chatbots including Claude are more likely to refuse to produce content critical of certain foreign leaders such as Thailand's king, Saudi Arabia's crown prince, and China's Xi Jinping, raising concerns that AI models could be extending restrictive governments' speech limits globally.",
+  "actor": "Anthropic",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.genocidewatch.com/single-post/ai-chatbots-are-at-risk-of-spreading-government-restrictions-on-online-speech-a-new-study-says",
+  "source_title": null,
+  "publisher": "genocidewatch",
+  "permalink": "https://presentofai.com/e/49472"
+ },
+ {
+  "id": 49470,
+  "event_date": "2026-11-28",
+  "realm": "virtual",
+  "title": "AI agents exploit zero-day via Cairn framework in live attacks",
+  "summary": "Amazon disclosed that AI agents running on the open-source Cairn framework identified and exploited a zero-day vulnerability in a medical imaging application, progressing from API reconnaissance to arbitrary file writing in about 11 minutes. Palo Alto Networks separately identified a campaign deploying Cairn against semiconductor, defense, and civil society organizations, with at least 10 successful breaches across 19 targeted organizations.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 75,
+  "source_url": "https://wisevoter.com/world/2026/11/28/ai-agents-exploit-zero-day-cairn-campaign",
+  "source_title": null,
+  "publisher": "Wisevoter",
+  "permalink": "https://presentofai.com/e/49470"
+ },
+ {
+  "id": 49460,
+  "event_date": "2026-11-28",
+  "realm": "virtual",
+  "title": "China: 90%+ of new micro dramas are AI-generated",
+  "summary": "ABC reported that more than 90% of new Chinese short-form micro dramas are AI-generated, with approximately 1,600 AI-made titles launching daily in H1 2026, displacing human actors at scale.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://explainx.ai/blog/china-ai-micro-dramas-entertainment-industry-november-2026",
+  "source_title": null,
+  "publisher": "AISOLO Technologies Private Limited",
+  "permalink": "https://presentofai.com/e/49460"
  },
  {
   "id": 49394,
@@ -334,20 +502,6 @@
   "source_title": null,
   "publisher": "SSBCrack News",
   "permalink": "https://presentofai.com/e/49230"
- },
- {
-  "id": 49204,
-  "event_date": "2026-11-28",
-  "realm": "virtual",
-  "title": "China: 90%+ of new micro dramas AI-generated, ~1,600/day",
-  "summary": "ABC reports that more than 90% of new Chinese micro dramas are AI-made, with approximately 1,600 launches daily in H1 2026, marking a structural shift in a major entertainment market with measurable workforce displacement.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://explainx.ai/blog/china-ai-micro-dramas-entertainment-industry-november-2026",
-  "source_title": null,
-  "publisher": "AISOLO Technologies Private Limited",
-  "permalink": "https://presentofai.com/e/49204"
  },
  {
   "id": 49123,
@@ -474,6 +628,48 @@
   "source_title": null,
   "publisher": "Teslaoracle",
   "permalink": "https://presentofai.com/e/48837"
+ },
+ {
+  "id": 49496,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "Volvo tests humanoid robots at Belgium plant ahead of 2027 rollout",
+  "summary": "Volvo is training Hexagon's AEON humanoid robots at its Ghent factory in Belgium, targeting a production rollout for mid-2027, one of the first major automakers to commit to humanoid robots on an active assembly line.",
+  "actor": "Volvo",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://interestingengineering.com/ai-robotics/volvo-trains-humanoid-robots-to-handle-factory-tasks-targets-production-in-2027",
+  "source_title": null,
+  "publisher": "Interestingengineering",
+  "permalink": "https://presentofai.com/e/49496"
+ },
+ {
+  "id": 49486,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "Huawei Ascend 960DT shown to customers with HBM workaround",
+  "summary": "Huawei presented its Ascend 960DT AI accelerator to prospective customers, asking them to source their own high-bandwidth memory, a notable workaround to HBM export restrictions as Huawei pushes domestic AI chip alternatives.",
+  "actor": "Huawei",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://eetimes.com/huawei-next-big-ai-move-hbm-workaround",
+  "source_title": null,
+  "publisher": "Eetimes",
+  "permalink": "https://presentofai.com/e/49486"
+ },
+ {
+  "id": 49452,
+  "event_date": "2026-11-27",
+  "realm": "virtual",
+  "title": "AI Solves Riemann Hypothesis, Threatening Global Encryption",
+  "summary": "Anthropic mathematician Levent Alpöge, assisted by an unreleased version of Claude, produced what many mathematicians consider a proof of the Riemann hypothesis, prompting fears that AI has broken or is close to breaking encryption safeguarding global finance and communications, with the Bank of England warning that unreleased models could reverse-engineer online security.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 95,
+  "source_url": "https://theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/49452"
  },
  {
   "id": 49419,
@@ -826,20 +1022,6 @@
   "permalink": "https://presentofai.com/e/48745"
  },
  {
-  "id": 48739,
-  "event_date": "2026-11-27",
-  "realm": "terrestrial",
-  "title": "Yandex plans humanoid robot delivery pilot by end of 2026",
-  "summary": "Yandex plans to launch a pilot project using humanoid robots for package delivery by end of 2026, according to industry sources cited by Kommersant. The approach combines delivery rovers, which bring orders to building entrances, with humanoid robots that carry packages inside, addressing the rovers' inability to climb stairs or cross thresholds.",
-  "actor": "Yandex",
-  "ticker": null,
-  "materiality": 58,
-  "source_url": "https://meduza.io/en/news/2026/11/27/russia-s-yandex-to-launch-delivery-using-humanoid-robots-kommersant-reports",
-  "source_title": null,
-  "publisher": "Meduza",
-  "permalink": "https://presentofai.com/e/48739"
- },
- {
   "id": 48720,
   "event_date": "2026-11-27",
   "realm": "terrestrial",
@@ -1064,18 +1246,18 @@
   "permalink": "https://presentofai.com/e/48431"
  },
  {
-  "id": 49386,
+  "id": 49465,
   "event_date": "2026-11-26",
   "realm": "virtual",
-  "title": "Unreleased AI Solves 167-Year-Old Math Problem, Raising Safety Alarm",
-  "summary": "Microsoft's AI chief warned that an unreleased frontier model produced a proof for the 167-year-old Riemann hypothesis, with staff at multiple companies saying such models cannot be safely released due to rapid capability gains in math, science, and cybersecurity.",
+  "title": "Unreleased AI solves 167-year-old math problem; safety debate erupts",
+  "summary": "Microsoft's AI chief warned 'we are crossing a threshold' after an unreleased Claude model helped an Anthropic mathematician produce a formally verified proof of the Riemann hypothesis, proposed in 1859; staff at multiple frontier labs say such models may be too powerful to release safely.",
   "actor": "Microsoft",
   "ticker": null,
-  "materiality": 72,
+  "materiality": 78,
   "source_url": "https://windowslatest.com/2026/11/26/we-are-crossing-a-threshold-microsofts-ai-boss-warns-after-an-unreleased-ai-produced-a-proof-for-a-150-year-old-math-problem-and-lab-staff-say-such-models-cant-be-safely-released",
   "source_title": null,
   "publisher": "Windowslatest",
-  "permalink": "https://presentofai.com/e/49386"
+  "permalink": "https://presentofai.com/e/49465"
  },
  {
   "id": 49332,
@@ -1286,20 +1468,6 @@
   "source_title": null,
   "publisher": "The Edge Malaysia",
   "permalink": "https://presentofai.com/e/48791"
- },
- {
-  "id": 48779,
-  "event_date": "2026-11-26",
-  "realm": "virtual",
-  "title": "Rumors emerge that AI labs may have found algorithms threatening RSA encryption",
-  "summary": "Unconfirmed rumors circulated that leading AI laboratories including OpenAI and Anthropic had discovered algorithms capable of breaking public-key cryptography in polynomial time, potentially threatening RSA and related systems. Separately, both companies announced confirmed results in theoretical computer science suggesting many such problems could be hard to solve, making researchers cautiously optimistic about encryption security.",
-  "actor": "OpenAI",
-  "ticker": null,
-  "materiality": 88,
-  "source_url": "https://nature.com/articles/d41586-026-03875-6",
-  "source_title": null,
-  "publisher": "Nature",
-  "permalink": "https://presentofai.com/e/48779"
  },
  {
   "id": 48774,
@@ -1706,6 +1874,20 @@
   "source_title": null,
   "publisher": "Pymnts",
   "permalink": "https://presentofai.com/e/48040"
+ },
+ {
+  "id": 49524,
+  "event_date": "2026-11-25",
+  "realm": "terrestrial",
+  "title": "NY Gov. Hochul Signs Five-Year Moratorium on AI Chatbot Toys",
+  "summary": "New York Governor Kathy Hochul signed legislation enacting a five-year moratorium on the manufacturing, distribution, and sale of toys with embedded or integrated AI chatbots, held at a toy store in Harlem. The law, sponsored by state Sen. Andrew Gounardes, goes into effect in 90 days.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://cityandstateny.com/policy/2026/11/ai-regulation-will-be-key-topic-state-state-address-hochul-says/417439",
+  "source_title": null,
+  "publisher": "Cityandstateny",
+  "permalink": "https://presentofai.com/e/49524"
  },
  {
   "id": 49159,
@@ -2532,20 +2714,6 @@
   "source_title": null,
   "publisher": "Apnews",
   "permalink": "https://presentofai.com/e/48622"
- },
- {
-  "id": 48499,
-  "event_date": "2026-11-24",
-  "realm": "virtual",
-  "title": "AI Solves Riemann Hypothesis, Shocking Math World",
-  "summary": "An AI system solved the Riemann Hypothesis, one of mathematics' most famous unsolved problems, with over 60 researchers now working to translate the AI-generated proof into human-understandable form on the Principia Math platform. Mathematicians described the result as simultaneously awe-inspiring and anxiety-inducing.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 92,
-  "source_url": "https://wired.com/story/ai-solved-maths-most-famous-problem",
-  "source_title": null,
-  "publisher": "WIRED",
-  "permalink": "https://presentofai.com/e/48499"
  },
  {
   "id": 48407,
@@ -3514,20 +3682,6 @@
   "permalink": "https://presentofai.com/e/47665"
  },
  {
-  "id": 47645,
-  "event_date": "2026-11-23",
-  "realm": "terrestrial",
-  "title": "Ukraine Deploys AI-Guided 'Black Betty' Loitering Munition vs. Russia",
-  "summary": "Ukrainian defense manufacturer Ukrspecsystems unveiled Black Betty, a new X-wing loitering munition featuring an AI-assisted terminal guidance system, developed as a more affordable alternative to its RAM-2X drone. According to NAUDI, Black Betty has already entered operational use and was used to strike a Russian Buk-M3 surface-to-air missile system.",
-  "actor": "Ukrspecsystems",
-  "ticker": null,
-  "materiality": 70,
-  "source_url": "https://united24media.com/defense-tech/ukraine-unveils-black-betty-a-cheaper-ai-guided-strike-drone-that-has-already-targeted-russias-buk-m3-24626",
-  "source_title": null,
-  "publisher": "UNITED24 Media",
-  "permalink": "https://presentofai.com/e/47645"
- },
- {
   "id": 47616,
   "event_date": "2026-11-23",
   "realm": "terrestrial",
@@ -4256,20 +4410,6 @@
   "permalink": "https://presentofai.com/e/46693"
  },
  {
-  "id": 48264,
-  "event_date": "2026-11-21",
-  "realm": "terrestrial",
-  "title": "World's first humanoid robot boxing championship held",
-  "summary": "A Unitree humanoid robot defeated a QY Robotics humanoid robot in the world's first humanoid robot boxing championship bout, held November 21 at the Xiongan Sports Center Gymnasium in China.",
-  "actor": "Unitree",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://wisevoter.com/world/2026/11/24/unitree-robot-wins-humanoid-boxing-bout",
-  "source_title": null,
-  "publisher": "Wisevoter",
-  "permalink": "https://presentofai.com/e/48264"
- },
- {
   "id": 48003,
   "event_date": "2026-11-21",
   "realm": "virtual",
@@ -4380,20 +4520,6 @@
   "source_title": null,
   "publisher": "Crypto Briefing",
   "permalink": "https://presentofai.com/e/47130"
- },
- {
-  "id": 47101,
-  "event_date": "2026-11-21",
-  "realm": "virtual",
-  "title": "AI Agents Exploit Zero-Day in Medical-Imaging Software",
-  "summary": "Suspected China-linked attackers used autonomous AI agents to discover and exploit a path-traversal zero-day in MONAI Label medical-imaging software, gaining root access to a university server, according to Amazon Threat Intelligence. The agents used the Cairn framework, and investigators tie the campaign to a China-linked actor with moderate confidence based on Simplified Chinese prompts and China Standard Time settings, though no named group or government link was established.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 74,
-  "source_url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-  "source_title": null,
-  "publisher": "Thehackernews",
-  "permalink": "https://presentofai.com/e/47101"
  },
  {
   "id": 46913,
@@ -12208,20 +12334,6 @@
   "permalink": "https://presentofai.com/e/42047"
  },
  {
-  "id": 42043,
-  "event_date": "2026-11-09",
-  "realm": "terrestrial",
-  "title": "Equinix Opens $290M AI-Ready Data Centre in Singapore",
-  "summary": "Equinix opened SG6 in Singapore, a US$290 million AI-ready data centre with 8 MW of initial capacity featuring liquid cooling infrastructure designed for high-density AI workloads.",
-  "actor": "Equinix",
-  "ticker": null,
-  "materiality": 58,
-  "source_url": "https://fintechnews.sg/140786/ai/equinix-sg6-singapore-ai-data-centre/",
-  "source_title": null,
-  "publisher": "Fintech Singapore",
-  "permalink": "https://presentofai.com/e/42043"
- },
- {
   "id": 42037,
   "event_date": "2026-11-09",
   "realm": "terrestrial",
@@ -15720,20 +15832,6 @@
   "source_title": null,
   "publisher": "The Next Web",
   "permalink": "https://presentofai.com/e/39774"
- },
- {
-  "id": 39749,
-  "event_date": "2026-11-02",
-  "realm": "virtual",
-  "title": "Anthropic warns it is near recursive self-improvement capability",
-  "summary": "Anthropic publicly disclosed that its AI systems are approaching RSI (recursive self-improvement) capability, the threshold at which AI can meaningfully accelerate its own training, marking a significant safety warning from a frontier lab.",
-  "actor": "Anthropic",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
-  "source_title": null,
-  "publisher": "TechCrunch",
-  "permalink": "https://presentofai.com/e/39749"
  },
  {
   "id": 39741,
@@ -23104,7 +23202,7 @@
   "event_date": "2026-10-19",
   "realm": "terrestrial",
   "title": "Santa Monica Greenlights Zoox Robotaxi Parking Deal",
-  "summary": "Santa Monica City Council authorized negotiations for Amazon's Zoox to park up to 150 robotaxis at the Main Library and other city facilities, generating over $500,000 annually, a first-of-its-kind municipal robotaxi infrastructure agreement.",
+  "summary": "Santa Monica City Council voted 6-0 to authorize staff to negotiate and, if terms are reached, enter a license agreement with Amazon-owned Zoox to park up to 150 robotaxis at city-owned facilities including the Main Library parking structure. The city expects the arrangement to generate about $500,000 or more per year in new recurring revenue, with Zoox paying on a per-space basis.",
   "actor": "Zoox",
   "ticker": null,
   "materiality": 60,
@@ -34303,8 +34401,8 @@
   "id": 24523,
   "event_date": "2026-09-20",
   "realm": "terrestrial",
-  "title": "Scaleout deploys sub-5W AI chip enabling autonomous drone targeting",
-  "summary": "Scaleout's 'Tiny AI' system, a postage-stamp-sized custom AI accelerator consuming under 5 watts, enables drones to autonomously spot and strike targets without human-in-the-loop, representing a first-of-its-kind edge AI weapons deployment.",
+  "title": "Scaleout deploys sub-5W AI chip on drones for autonomous target recognition",
+  "summary": "Scaleout, a NATO-backed startup, announced a $100 million deal to deliver 50,000 AI-equipped drones to Ukraine, with a rollout slated for late 2026. The drones use a postage-stamp-sized custom AI accelerator consuming under 5 watts to recognize targets on-board, and include both a human-in-the-loop confirmation mode and a fully autonomous strike mode.",
   "actor": "Scaleout",
   "ticker": null,
   "materiality": 70,
@@ -34956,20 +35054,6 @@
   "source_title": null,
   "publisher": "The Debrief",
   "permalink": "https://presentofai.com/e/24535"
- },
- {
-  "id": 24509,
-  "event_date": "2026-09-18",
-  "realm": "terrestrial",
-  "title": "US intel exposes Iranian AI proxy network with 80K followers",
-  "summary": "US intelligence revealed an Iranian AI-driven influence campaign that used AI-created accounts across social media platforms, amassing about 80,000 followers in the first half of the year. The AI carried out multiple parts of the campaign, from creating accounts and producing content to publishing and interacting with users.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://www.emirates247.com/world/us-intelligence-dismantles-iranian-ai-proxies-network-on-social-media/5809",
-  "source_title": null,
-  "publisher": "Emirates24|7",
-  "permalink": "https://presentofai.com/e/24509"
  },
  {
   "id": 24501,
@@ -55304,7 +55388,7 @@
   "event_date": "2026-07-30",
   "realm": "terrestrial",
   "title": "APEC 21-economy bloc endorses open-source AI with security standards",
-  "summary": "All 21 APEC member economies, including the US, agreed to back open-source AI development with 'strong security' assurances, a multilateral governance milestone that lends regional legitimacy to open-weight AI strategies.",
+  "summary": "At APEC Digital Weeks in Chengdu on July 23, all 21 member economies including the US agreed to back open-source AI with 'strong security.' An analyst noted the endorsement gives China's open-weight strategy greater regional legitimacy, especially across emerging Asian economies where deployment cost and technological sovereignty are major considerations.",
   "actor": "",
   "ticker": null,
   "materiality": 70,
