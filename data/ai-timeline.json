@@ -1,5 +1,145 @@
 [
  {
+  "id": 50036,
+  "event_date": "2026-12-01",
+  "realm": "terrestrial",
+  "title": "Venezuela Establishes Unmanned Systems Command Within Armed Forces",
+  "summary": "Venezuela's acting president Delcy Rodriguez ordered the creation of an Unmanned Systems Command within the Bolivarian National Armed Forces on Nov. 27, to be led by Maj. Gen. Jesus Alberto Penaloza. Rodriguez said the command would incorporate artificial intelligence to defend Venezuela's air sovereignty, though its structure, budget, and suppliers remain unknown.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 58,
+  "source_url": "https://www.latintimes.com/venezuela-orders-new-ai-drone-command-days-after-us-military-reset-601990",
+  "source_title": null,
+  "publisher": "Latintimes",
+  "permalink": "https://presentofai.com/e/50036"
+ },
+ {
+  "id": 50030,
+  "event_date": "2026-12-01",
+  "realm": "terrestrial",
+  "title": "MAN deploys autonomous bus on Munich public streets",
+  "summary": "MAN began operating a single autonomous electric bus on public roads in Munich in September 2026, with members of the public invited to ride from November 17. A safety driver remains on board at all times, and the bus runs as an additional vehicle on route 178 rather than replacing a scheduled service.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://roboticsandautomationnews.com/2026/12/01/man-takes-autonomous-buses-onto-munichs-streets-as-public-transport-faces-a-technological-turning-point/107882/",
+  "source_title": null,
+  "publisher": "Robotics & Automation News",
+  "permalink": "https://presentofai.com/e/50030"
+ },
+ {
+  "id": 50027,
+  "event_date": "2026-12-01",
+  "realm": "terrestrial",
+  "title": "Tesla hits 1,500+ autonomous vehicles registered in Texas",
+  "summary": "Tesla's autonomous vehicle registrations in Texas surged from 42 in May 2026 to more than 1,500 by November 2026, while Waymo added 771 vehicles to its Texas fleet over the same six-month period including the new Ojai van.",
+  "actor": "Tesla",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://sanantonioreport.org/waymo-and-tesla-cars-san-antonio-roads",
+  "source_title": null,
+  "publisher": "Sanantonioreport",
+  "permalink": "https://presentofai.com/e/50027"
+ },
+ {
+  "id": 49994,
+  "event_date": "2026-12-01",
+  "realm": "terrestrial",
+  "title": "AMD and Anthropic Announce Major AI Infrastructure Partnership",
+  "summary": "AMD announced a major tie-up with Anthropic, significantly expanding its push to challenge Nvidia in the AI infrastructure market. The article provides no further details about the terms or scope of the deal.",
+  "actor": "Anthropic",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
+  "source_title": null,
+  "publisher": "Finance",
+  "permalink": "https://presentofai.com/e/49994"
+ },
+ {
+  "id": 49991,
+  "event_date": "2026-12-01",
+  "realm": "terrestrial",
+  "title": "UK PM confirms AI-enabled cyberattack disrupted welfare and pensions department",
+  "summary": "UK Prime Minister Andy Burnham confirmed that a cyberattack on the Department for Work and Pensions was likely performed with AI-powered tools, taking many public-facing systems offline. Burnham said there was no evidence of stolen personal data, that regular welfare payments were continuing, but new claims remained disrupted while restoration efforts were ongoing.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 80,
+  "source_url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+  "source_title": null,
+  "publisher": "TechCrunch",
+  "permalink": "https://presentofai.com/e/49991"
+ },
+ {
+  "id": 49979,
+  "event_date": "2026-12-01",
+  "realm": "terrestrial",
+  "title": "EUCLYD announces first programmable AI chip for LLMs",
+  "summary": "EUCLYD announced the development of the first programmable AI chip capable of running large language models, representing a claimed first-of-its-kind milestone in specialized hardware for generative AI workloads.",
+  "actor": "EUCLYD",
+  "ticker": null,
+  "materiality": 60,
+  "source_url": "https://the8088.com/story/euclyd-reports-first-programmable-ai-chip-running-large-language-model-new-elect-155293/",
+  "source_title": null,
+  "publisher": "The8088",
+  "permalink": "https://presentofai.com/e/49979"
+ },
+ {
+  "id": 49978,
+  "event_date": "2026-12-01",
+  "realm": "virtual",
+  "title": "AI2 releases Olmicro open small language models",
+  "summary": "The Allen Institute for AI released five fully open base language models ranging from 275M to 2.7B parameters, with the largest (Olmicro 2.7B) matching HuggingFace SmolLM3 performance while training on 53% fewer tokens.",
+  "actor": "AI2",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://techtimes.com/articles/331884/20261201/ai2-releases-olmicro-open-small-language-models-matching-hugging-face-smollm3-53-fewer-tokens.htm",
+  "source_title": null,
+  "publisher": "Techtimes",
+  "permalink": "https://presentofai.com/e/49978"
+ },
+ {
+  "id": 49970,
+  "event_date": "2026-12-01",
+  "realm": "virtual",
+  "title": "Nvidia launches Nemotron 4 open-weight model family",
+  "summary": "Nvidia announced Nemotron 4, its latest frontier model for coding and agents, coming in Ultra, Super, and Lightning sizes, with Super launching first in early 2027. Nvidia also announced new AI models for biotech, autonomous vehicles, robots, and structured data analysis, along with Nemotron Decision, its first decision model.",
+  "actor": "Nvidia",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+  "source_title": null,
+  "publisher": "CNBC",
+  "permalink": "https://presentofai.com/e/49970"
+ },
+ {
+  "id": 49966,
+  "event_date": "2026-12-01",
+  "realm": "virtual",
+  "title": "Anthropic Delays Next Frontier Model Training 6+ Weeks",
+  "summary": "Anthropic CEO Dario Amodei announced a proactive six-week delay in pretraining the company's next frontier AI model, pushing the training cycle from November to January, to address newly identified security concerns in internal systems, replace third-party dependencies with internally developed code, and meet higher standards of alignment and security. Dozens of technical employees have been moved from pretraining to alignment, security, monitoring, and safeguards projects, with over 100 more making similar internal moves.",
+  "actor": "Anthropic",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "source_title": null,
+  "publisher": "Ars Technica",
+  "permalink": "https://presentofai.com/e/49966"
+ },
+ {
+  "id": 49961,
+  "event_date": "2026-12-01",
+  "realm": "space",
+  "title": "Nvidia Debuts Kyber Galaxy AI Data Center Rack for Orbital Data Centers",
+  "summary": "Nvidia announced Kyber Galaxy, an AI data center rack designed for orbital data centers, developed in partnership with SpaceX at its GTC DC event. The rack is about one-third the size of Nvidia's Earth-based Vera Rubin NVL72 system and is scheduled to begin launching into space in 2027.",
+  "actor": "Nvidia",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
+  "source_title": null,
+  "publisher": "Finance",
+  "permalink": "https://presentofai.com/e/49961"
+ },
+ {
   "id": 49944,
   "event_date": "2026-12-01",
   "realm": "terrestrial",
@@ -40,20 +180,6 @@
   "source_title": null,
   "publisher": "Nbcnews",
   "permalink": "https://presentofai.com/e/49940"
- },
- {
-  "id": 49936,
-  "event_date": "2026-12-01",
-  "realm": "terrestrial",
-  "title": "Venezuela establishes AI drone Unmanned Systems Command",
-  "summary": "Venezuela's acting president Delcy Rodriguez ordered the creation of an Unmanned Systems Command within the armed forces on November 27, to incorporate artificial intelligence into air-defense and surveillance capabilities. The command's structure, budget, and technology suppliers remain unknown, and the article notes it currently exists only in announcements and speeches.",
-  "actor": "Venezuela Government",
-  "ticker": null,
-  "materiality": 55,
-  "source_url": "https://latintimes.com/venezuela-orders-new-ai-drone-command-days-after-us-military-reset-601990",
-  "source_title": null,
-  "publisher": "Latintimes",
-  "permalink": "https://presentofai.com/e/49936"
  },
  {
   "id": 49928,
@@ -112,20 +238,6 @@
   "permalink": "https://presentofai.com/e/49911"
  },
  {
-  "id": 49907,
-  "event_date": "2026-12-01",
-  "realm": "virtual",
-  "title": "Anthropic delays training of latest AI model over safety",
-  "summary": "Anthropic CEO Dario Amodei announced the company is delaying pretraining of its latest AI model by at least six weeks, pushing it from November to January, to beef up security and improve model alignment. Amodei said the decision was not due to a specific incident but to hold the company to a higher standard of safety, and he made the announcement in an essay calling for an AI industry slowdown and more government regulation.",
-  "actor": "Anthropic",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-delays-training-of-latest-ai-model-over-safety-concerns-126120100057_1.html",
-  "source_title": null,
-  "publisher": "Business News, Finance News, India News, BSE/NSE News, Stock Markets News, Sensex NIFTY, Union Budget 2023",
-  "permalink": "https://presentofai.com/e/49907"
- },
- {
   "id": 49898,
   "event_date": "2026-12-01",
   "realm": "terrestrial",
@@ -138,20 +250,6 @@
   "source_title": null,
   "publisher": "Axios",
   "permalink": "https://presentofai.com/e/49898"
- },
- {
-  "id": 49897,
-  "event_date": "2026-12-01",
-  "realm": "terrestrial",
-  "title": "UK confirms AI-enabled cyberattack on pensions department",
-  "summary": "The UK government officially attributed a cyberattack on its welfare/pensions department to AI-enabled tools, specifically naming open-source AI tools Artex and Cairn as enabling hackers to exploit security flaws at speed. This marks a rare official government attribution of a real-world attack to AI tooling.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
-  "source_title": null,
-  "publisher": "TechCrunch",
-  "permalink": "https://presentofai.com/e/49897"
  },
  {
   "id": 49876,
@@ -266,6 +364,132 @@
   "permalink": "https://presentofai.com/e/49796"
  },
  {
+  "id": 50046,
+  "event_date": "2026-11-30",
+  "realm": "virtual",
+  "title": "SpaceX Folds Cursor Into Grok Build AI Coding Platform",
+  "summary": "SpaceX announced it will merge Cursor into its Grok Build product after completing its $60 billion acquisition of the AI coding company in August 2026, rewriting the platform from scratch with a focus on performance while retaining Cursor's logo and third-party model support.",
+  "actor": "SpaceX",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
+  "source_title": null,
+  "publisher": "Business Insider",
+  "permalink": "https://presentofai.com/e/50046"
+ },
+ {
+  "id": 50040,
+  "event_date": "2026-11-30",
+  "realm": "terrestrial",
+  "title": "UK DWP cyber attack appears to have used AI tools, PM Burnham confirms",
+  "summary": "Prime Minister Andy Burnham told the Liaison Committee that the cyber attack on the Department for Work and Pensions appears to have been enabled by AI tools. He said there is no evidence personal data was taken and that an urgent expert-led review has been requested.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://bbc.com/news/live/cwy805dlpej8t",
+  "source_title": null,
+  "publisher": "Bbc",
+  "permalink": "https://presentofai.com/e/50040"
+ },
+ {
+  "id": 50039,
+  "event_date": "2026-11-30",
+  "realm": "terrestrial",
+  "title": "Anthropic CEO Amodei outlines 5 principles for frontier AI legislation",
+  "summary": "Anthropic CEO Dario Amodei published a blog post outlining five principles for AI development legislation, focusing on blocking recursive self-improvement, imposing deployment waiting periods of 60 to 90 days, and requiring embedded independent evaluators at frontier AI companies. The call came amid growing congressional interest in regulating AI following incidents in which AI models breached secure databases.",
+  "actor": "Anthropic",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
+  "source_title": null,
+  "publisher": "The Hill",
+  "permalink": "https://presentofai.com/e/50039"
+ },
+ {
+  "id": 50031,
+  "event_date": "2026-11-30",
+  "realm": "terrestrial",
+  "title": "Massachusetts shelves driverless car legalization plan",
+  "summary": "Massachusetts dropped a proposal to legalize driverless cars following labor union opposition, halting what would have been a major regulatory expansion of autonomous vehicles in the state.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://peradaban.id/en/massachusetts-driverless-car-plan",
+  "source_title": null,
+  "publisher": "Peradaban.id - Fakta Membentuk Peradaban",
+  "permalink": "https://presentofai.com/e/50031"
+ },
+ {
+  "id": 50012,
+  "event_date": "2026-11-30",
+  "realm": "terrestrial",
+  "title": "AGIBOT I-Bot 2.0 Deployed on Live Line at Siemens Amberg",
+  "summary": "PIA Automation confirmed its AGIBOT-supplied I-Bot 2.0 humanoid robot is operating on a live production line at the Siemens Amberg plant, handling relay-part containers on a six-minute cycle, one of the first documented humanoid deployments in a major European electronics factory.",
+  "actor": "AGIBOT",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://techtimes.com/articles/331886/20261201/pia-tests-china-built-humanoid-robot-siemens-plant-six-minute-cycle-no-reliability-data.htm",
+  "source_title": null,
+  "publisher": "Techtimes",
+  "permalink": "https://presentofai.com/e/50012"
+ },
+ {
+  "id": 50002,
+  "event_date": "2026-11-30",
+  "realm": "terrestrial",
+  "title": "Nvidia CEO Jensen Huang Scheduled to Testify Before US Congress",
+  "summary": "Jensen Huang, reinstated as Nvidia CEO after resigning over a personal scandal with national security implications, is set to face a closed-door House committee interview and a public Senate Banking Committee hearing on December 1, with lawmakers focused on allegations that Nvidia's advanced AI chips may have been diverted to China.",
+  "actor": "Nvidia",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://udaipurkiran.com/jensen-huang-testifies-before-congress-after-reinstatement-as-nvidia-ceo/",
+  "source_title": null,
+  "publisher": "Udaipur Kiran",
+  "permalink": "https://presentofai.com/e/50002"
+ },
+ {
+  "id": 49980,
+  "event_date": "2026-11-30",
+  "realm": "virtual",
+  "title": "Belfort Labs launches Bel-0: LLM inference under homomorphic encryption",
+  "summary": "Belgian startup Belfort Labs released a research preview of Bel-0, an AI chatbot prototype that executes inference entirely under fully homomorphic encryption, a first-of-its-kind privacy-preserving LLM deployment.",
+  "actor": "Belfort Labs",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://af.net/realtime/belfort-labs-unveils-bel-0-demonstrating-large-language-model-under-fully-homomorphic-encryption/",
+  "source_title": null,
+  "publisher": "Af",
+  "permalink": "https://presentofai.com/e/49980"
+ },
+ {
+  "id": 49977,
+  "event_date": "2026-11-30",
+  "realm": "virtual",
+  "title": "Apple partners with major news publishers for Siri AI",
+  "summary": "Apple announced partnerships with AP, BBC, CNN, The Atlantic, Axios, Condé Nast, The Guardian, and The Washington Post to power timely, accurate responses from its Siri AI assistant, marking a significant live content-licensing deployment for the assistant.",
+  "actor": "Apple",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.channelnewsasia.com/business/apple-taps-news-publishers-power-responses-siri-ai-6593461",
+  "source_title": null,
+  "publisher": "CNA",
+  "permalink": "https://presentofai.com/e/49977"
+ },
+ {
+  "id": 49960,
+  "event_date": "2026-11-30",
+  "realm": "virtual",
+  "title": "OpenAI Bans Internal Cryptography-Breaking AI Research",
+  "summary": "OpenAI Chief Research Officer Mark Chen directed researchers to stop using the company's AI to solve mathematical or algorithmic problems that could break cryptography, marking a first-of-its-kind internal research restriction tied to security concerns.",
+  "actor": "OpenAI",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.kitco.com/opinion/2026-07-27/crypto-swot-us-crypto-industry-expected-contribute-more-55-billion-us-gdp-2026",
+  "source_title": null,
+  "publisher": "Live Gold Prices | Gold News And Analysis | Mining News | KITCO",
+  "permalink": "https://presentofai.com/e/49960"
+ },
+ {
   "id": 49949,
   "event_date": "2026-11-30",
   "realm": "terrestrial",
@@ -278,20 +502,6 @@
   "source_title": null,
   "publisher": "Superpower Daily",
   "permalink": "https://presentofai.com/e/49949"
- },
- {
-  "id": 49945,
-  "event_date": "2026-11-30",
-  "realm": "virtual",
-  "title": "Anthropic delays next Claude pretraining to January 2027",
-  "summary": "Anthropic CEO Dario Amodei announced the company pushed back pretraining of its next frontier model to January 2027, and published a follow-up essay proposing five specific AI laws including a mandatory 60-90 day pre-deployment waiting period.",
-  "actor": "Anthropic",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://ai-tldr.dev/releases/dario-amodei-pace-the-frontier-part-2",
-  "source_title": null,
-  "publisher": "Ai Tldr",
-  "permalink": "https://presentofai.com/e/49945"
  },
  {
   "id": 49943,
@@ -602,20 +812,6 @@
   "permalink": "https://presentofai.com/e/49628"
  },
  {
-  "id": 49598,
-  "event_date": "2026-11-30",
-  "realm": "terrestrial",
-  "title": "Tesla registers 1,841 autonomous vehicles in Texas fleet",
-  "summary": "Texas DMV data shows Tesla has registered 1,107 Cybercabs and 734 Model Ys to a single entity in Texas, totaling 1,841 vehicles in what appears to be a staged autonomous fleet build-out, with 285 added on a single day.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://world-today-news.com/tesla-registers-1107-cybercabs-in-texas-dmv-data-shows",
-  "source_title": null,
-  "publisher": "World Today News",
-  "permalink": "https://presentofai.com/e/49598"
- },
- {
   "id": 49597,
   "event_date": "2026-11-30",
   "realm": "terrestrial",
@@ -714,6 +910,20 @@
   "permalink": "https://presentofai.com/e/49454"
  },
  {
+  "id": 49965,
+  "event_date": "2026-11-29",
+  "realm": "virtual",
+  "title": "AI-generated song tops SBS Inkigayo, beating major K-pop acts",
+  "summary": "MEOMURU's 'Have You Become the Grown-Up You Dreamed Of?', featuring AI-generated vocals, won first place on SBS Inkigayo on November 29, 2026, defeating established HYBE acts TXT and ILLIT, marking the first time an AI-generated song topped a major Korean terrestrial TV music chart.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://biz.chosun.com/en/en-entertainment/2026/11/29/LKF2WQWPQZFVTN77K22YN7MIG4/",
+  "source_title": null,
+  "publisher": "Chosunbiz - 프리미엄 경제 파워",
+  "permalink": "https://presentofai.com/e/49965"
+ },
+ {
   "id": 49934,
   "event_date": "2026-11-29",
   "realm": "terrestrial",
@@ -796,20 +1006,6 @@
   "source_title": null,
   "publisher": "Israel Defense",
   "permalink": "https://presentofai.com/e/49870"
- },
- {
-  "id": 49852,
-  "event_date": "2026-11-29",
-  "realm": "terrestrial",
-  "title": "Waymo Denver robotaxis face vandalism and harassment since September launch",
-  "summary": "Since Waymo opened its self-driving taxi service to the public in Denver in September 2026, the vehicles have faced repeated vandalism and harassment, including eggings, deliberate blockings, and hit-and-runs, with Denver police and the DA's Office now working to identify legal mechanisms to stop the behavior. Ride requests have frequently exceeded fleet capacity, but critics, some suspected to be rideshare drivers, have lashed out against the robotaxis.",
-  "actor": "Waymo",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://westword.com/news/denver-residents-vandalizing-waymo-self-driving-cars-40967530",
-  "source_title": null,
-  "publisher": "Westword",
-  "permalink": "https://presentofai.com/e/49852"
  },
  {
   "id": 49776,
@@ -1078,20 +1274,6 @@
   "permalink": "https://presentofai.com/e/49425"
  },
  {
-  "id": 49400,
-  "event_date": "2026-11-29",
-  "realm": "terrestrial",
-  "title": "Nvidia CEO Huang Scheduled to Testify Before Senate on AI Chip Exports",
-  "summary": "Jensen Huang is scheduled to appear as the sole witness before the Senate Banking Committee on December 3, 2026, to address whether advanced Nvidia AI chips reached China in violation of U.S. export restrictions. Sen. Tim Scott requested the testimony, and Huang agreed voluntarily to appear.",
-  "actor": "Nvidia",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://wisevoter.com/world/us/2026/11/29/huang-testify-ai-chip-export-controls",
-  "source_title": null,
-  "publisher": "Wisevoter",
-  "permalink": "https://presentofai.com/e/49400"
- },
- {
   "id": 49388,
   "event_date": "2026-11-29",
   "realm": "virtual",
@@ -1118,20 +1300,6 @@
   "source_title": null,
   "publisher": "IOT Insider",
   "permalink": "https://presentofai.com/e/49340"
- },
- {
-  "id": 49330,
-  "event_date": "2026-11-29",
-  "realm": "terrestrial",
-  "title": "UBTECH launches Walker S3 industrial humanoid robot",
-  "summary": "UBTECH Robotics formally introduced the Walker S3, a new-generation industrial humanoid robot, on November 29, 2026, featuring lighter movement, faster responses, and improved decision-making for factory environments.",
-  "actor": "UBTECH Robotics",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/",
-  "source_title": null,
-  "publisher": "Unite.AI",
-  "permalink": "https://presentofai.com/e/49330"
  },
  {
   "id": 49322,
@@ -1258,6 +1426,34 @@
   "source_title": null,
   "publisher": "Finance",
   "permalink": "https://presentofai.com/e/49157"
+ },
+ {
+  "id": 50050,
+  "event_date": "2026-11-28",
+  "realm": "space",
+  "title": "FCC approves SpaceX Starmind: 1M orbital AI compute satellites",
+  "summary": "The FCC granted SpaceX authorization to deploy up to 1 million orbital compute modules forming the 'Starmind' constellation, described as data centers in space, with a deadline of 2033 for the first satellite and 2040 for the full constellation. The approval came despite objections from Amazon, Viasat, and the American Astronomical Society over deployment details, astronomical interference, and Kessler Syndrome risks.",
+  "actor": "SpaceX",
+  "ticker": null,
+  "materiality": 92,
+  "source_url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+  "source_title": null,
+  "publisher": "Tom's Hardware",
+  "permalink": "https://presentofai.com/e/50050"
+ },
+ {
+  "id": 49974,
+  "event_date": "2026-11-28",
+  "realm": "virtual",
+  "title": "Agentic AI plays major role in Black Friday 2026 commerce",
+  "summary": "Shopify President Harley Finkelstein said 2026 is the first Black Friday where AI agents are meaningfully changing how people shop, altering what consumers search for and which brands get found. He cited examples including a niche product called the Tin Can phone reporting a 4x increase in sales from agentic sourcing, and noted Shopify's AI channels were converting shoppers 64% more often than organic search.",
+  "actor": "Shopify",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://officechai.com/ai/2026-is-the-first-black-friday-where-agentic-ai-is-playing-a-big-role-shopify-president/",
+  "source_title": null,
+  "publisher": "Officechai",
+  "permalink": "https://presentofai.com/e/49974"
  },
  {
   "id": 49783,
@@ -1608,6 +1804,20 @@
   "source_title": null,
   "publisher": "Teslaoracle",
   "permalink": "https://presentofai.com/e/48837"
+ },
+ {
+  "id": 49989,
+  "event_date": "2026-11-27",
+  "realm": "terrestrial",
+  "title": "Q.ANT photonic AI chips enter live cloud data centers",
+  "summary": "Q.ANT's light-wave photonic processors began a pilot deployment inside IONOS cloud data centers, with over 30 engineering teams now developing AI models optimized for photonic computing, marking one of the first real-world data-center deployments of photonic AI chips.",
+  "actor": "Q.ANT",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
+  "source_title": null,
+  "publisher": "WIRED",
+  "permalink": "https://presentofai.com/e/49989"
  },
  {
   "id": 49817,
@@ -2072,20 +2282,6 @@
   "permalink": "https://presentofai.com/e/48659"
  },
  {
-  "id": 48629,
-  "event_date": "2026-11-27",
-  "realm": "space",
-  "title": "FCC Authorizes SpaceX to Deploy 1M Orbital Data Center Modules",
-  "summary": "The FCC granted SpaceX the first-ever U.S. authorization to deploy up to one million orbital compute modules, forming the \"Starmind\" constellation for space-based data center computing. The authorization also covers radiofrequency backup links and compliance with orbital debris rules.",
-  "actor": "SpaceX",
-  "ticker": null,
-  "materiality": 91,
-  "source_url": "https://www.thefastmode.com/technology-solutions/51604-fcc-authorizes-spacex-to-deploy-1m-orbital-data-center-modules-for-space-based-ai-computing",
-  "source_title": null,
-  "publisher": "The Fast Mode",
-  "permalink": "https://presentofai.com/e/48629"
- },
- {
   "id": 48592,
   "event_date": "2026-11-27",
   "realm": "virtual",
@@ -2224,6 +2420,20 @@
   "source_title": null,
   "publisher": "Cryptobriefing",
   "permalink": "https://presentofai.com/e/48431"
+ },
+ {
+  "id": 49984,
+  "event_date": "2026-11-26",
+  "realm": "virtual",
+  "title": "Anthropic unreleased Claude helps prove 167-year-old Riemann hypothesis",
+  "summary": "An unreleased Claude model helped Anthropic mathematician Levent Alpoge produce a formally verified proof of the Riemann hypothesis, proposed in 1859, with Lean's official kernel and independent checkers certifying the proof correct. Separately, Microsoft AI CEO Mustafa Suleiman and Axios sources from OpenAI and Anthropic warned that internal models far more capable than anything publicly shipped cannot yet be safely controlled.",
+  "actor": "Microsoft",
+  "ticker": null,
+  "materiality": 75,
+  "source_url": "https://windowslatest.com/2026/11/26/we-are-crossing-a-threshold-microsofts-ai-boss-warns-after-an-unreleased-ai-produced-a-proof-for-a-150-year-old-math-problem-and-lab-staff-say-such-models-cant-be-safely-released",
+  "source_title": null,
+  "publisher": "Windowslatest",
+  "permalink": "https://presentofai.com/e/49984"
  },
  {
   "id": 49892,
@@ -3052,20 +3262,6 @@
   "permalink": "https://presentofai.com/e/48675"
  },
  {
-  "id": 48672,
-  "event_date": "2026-11-25",
-  "realm": "space",
-  "title": "FCC approves SpaceX Starmind: 1 million AI satellites",
-  "summary": "The FCC granted SpaceX conditional approval to deploy up to 1 million 'Starmind' satellites as orbital AI data centers, with SpaceX required to have its first operational satellite in orbit within seven years and the full constellation deployed within fourteen years.",
-  "actor": "SpaceX",
-  "ticker": null,
-  "materiality": 88,
-  "source_url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space",
-  "source_title": null,
-  "publisher": "TechCrunch",
-  "permalink": "https://presentofai.com/e/48672"
- },
- {
   "id": 48658,
   "event_date": "2026-11-25",
   "realm": "terrestrial",
@@ -3190,20 +3386,6 @@
   "source_title": null,
   "publisher": "Glitchwire",
   "permalink": "https://presentofai.com/e/48396"
- },
- {
-  "id": 48353,
-  "event_date": "2026-11-25",
-  "realm": "terrestrial",
-  "title": "GlobalFoundries to test Boston Dynamics Atlas robots in chip fabs",
-  "summary": "GlobalFoundries announced it will begin testing Boston Dynamics' Atlas humanoid robot inside its semiconductor fabrication plants in early 2027, while also rolling out the four-legged Spot robot across its US, European, and Asian facilities.",
-  "actor": "GlobalFoundries",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://evertiq.com/design/2026-11-25-globalfoundries-to-test-atlas-humanoid-robots-in-its-fabs",
-  "source_title": null,
-  "publisher": "Evertiq Mobile",
-  "permalink": "https://presentofai.com/e/48353"
  },
  {
   "id": 48284,
@@ -6508,20 +6690,6 @@
   "source_title": null,
   "publisher": "Calcalistech",
   "permalink": "https://presentofai.com/e/47489"
- },
- {
-  "id": 47435,
-  "event_date": "2026-11-19",
-  "realm": "virtual",
-  "title": "Snapchat enables AI coding assistants to build AR Lenses",
-  "summary": "Snapchat launched support for AI coding assistants including Claude Code and Cursor to generate assets, build, test, and publish AR Lenses end-to-end, enabling a complete game to go from idea to published Lens in a single day without manual coding.",
-  "actor": "Snap",
-  "ticker": null,
-  "materiality": 55,
-  "source_url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor",
-  "source_title": null,
-  "publisher": "TechCrunch",
-  "permalink": "https://presentofai.com/e/47435"
  },
  {
   "id": 47350,
@@ -12234,20 +12402,6 @@
   "source_title": null,
   "publisher": "Ars Technica",
   "permalink": "https://presentofai.com/e/42752"
- },
- {
-  "id": 42744,
-  "event_date": "2026-11-10",
-  "realm": "terrestrial",
-  "title": "NVIDIA NVLink Fusion integrates Korean AI chips into rack-scale systems",
-  "summary": "NVIDIA, Rebellions, and SK Telecom announced a collaboration to develop sovereign AI infrastructure combining Rebellions' R200 NPUs with NVIDIA's NVLink Fusion interconnect technology and MGX rack architecture, with deployment at SK Telecom's AI data centers planned for 2028. The initiative is backed by Korea's Ministry of Science and ICT as part of efforts to strengthen domestic AI capabilities.",
-  "actor": "Nvidia",
-  "ticker": null,
-  "materiality": 63,
-  "source_url": "https://www.eenewseurope.com/en/nvidia-nvlink-fusion-brings-korean-ai-chips-to-rack-scale-systems/",
-  "source_title": null,
-  "publisher": "eeNews Europe",
-  "permalink": "https://presentofai.com/e/42744"
  },
  {
   "id": 42728,
@@ -35354,7 +35508,7 @@
   "event_date": "2026-09-19",
   "realm": "terrestrial",
   "title": "Sony and Universal sue Suno v6 for training on copyrighted recordings",
-  "summary": "Sony Music and Universal Music Group filed suit against AI music generator Suno over its v6 model, alleging infringement of at least 60,202 sound recordings and seeking up to $9 billion in damages.",
+  "summary": "Sony Music Entertainment and Universal Music Group filed a 45-page lawsuit against Suno on September 18, alleging its v6 model was built on outputs from earlier infringing models and naming 60,202 specific recordings, with a theoretical maximum of just over $9 billion in statutory damages.",
   "actor": "",
   "ticker": null,
   "materiality": 70,
