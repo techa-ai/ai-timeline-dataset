@@ -133,15 +133,30 @@ Linked sources remain the property of their respective publishers; the
 `source_url` column points to them and no source text is redistributed here
 beyond short factual summaries.
 
-## Citation
+## Cite this
+
+If you use this data in an article, report or paper, please credit
+**Present of AI** and link to <https://presentofai.com>.
+
+Plain text:
+
+> Present of AI (2026). *AI Timeline Dataset: dated, source-linked AI events from July 2025*. Techa Pty Ltd, Sydney. https://presentofai.com. Data: https://github.com/techa-ai/ai-timeline-dataset (CC BY 4.0). Accessed on the date you downloaded it; the dataset is updated every few hours.
+
+Each event row has a `permalink` (for example `https://presentofai.com/e/50170`)
+you can cite for a single event. For a fixed copy, cite a commit hash of this
+repository. There is no DOI yet.
+
+BibTeX:
 
 ```bibtex
 @misc{presentofai_ai_timeline,
-  title  = {AI Timeline Dataset},
-  author = {{Present of AI}},
-  year   = {2026},
-  url    = {https://github.com/techa-ai/ai-timeline-dataset},
-  note   = {CC BY 4.0}
+  title        = {AI Timeline Dataset},
+  author       = {{Present of AI}},
+  organization = {Techa Pty Ltd},
+  year         = {2026},
+  url          = {https://presentofai.com},
+  howpublished = {\url{https://github.com/techa-ai/ai-timeline-dataset}},
+  note         = {CC BY 4.0. Accessed: YYYY-MM-DD}
 }
 ```
 
