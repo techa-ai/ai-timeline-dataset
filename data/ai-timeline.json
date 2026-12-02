@@ -1,5 +1,33 @@
 [
  {
+  "id": 50204,
+  "event_date": "2026-12-02",
+  "realm": "terrestrial",
+  "title": "China's Robotaxi Firms Seek Scale Amid Complex Regulatory Landscape",
+  "summary": "XPeng received approval on Oct. 26 to operate robotaxis in Guangzhou under a demonstration license requiring a safety operator, joining Pony.ai and WeRide already running driverless service there, as Chinese robotaxi companies navigate a challenging environment of tighter oversight, limited vehicle plates, and unproven economics following a regulatory tightening in spring 2026.",
+  "actor": "XPeng",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.caixinglobal.com/2026-12-02/in-depth-chinas-robotaxi-firms-race-to-scale-up-again-after-a-regulatory-chill-102510937.html",
+  "source_title": null,
+  "publisher": "Caixinglobal",
+  "permalink": "https://presentofai.com/e/50204"
+ },
+ {
+  "id": 50198,
+  "event_date": "2026-12-02",
+  "realm": "virtual",
+  "title": "Google DeepMind launches CellGemma drug-discovery AI model",
+  "summary": "Google DeepMind released CellGemma, a Gemma 4 E4B-based model trained on over 564 million cell states that predicts how human cells respond to small-molecule drugs, aiming to accelerate cancer research and drug discovery.",
+  "actor": "Google DeepMind",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "source_title": null,
+  "publisher": "Firstwordpharma",
+  "permalink": "https://presentofai.com/e/50198"
+ },
+ {
   "id": 50189,
   "event_date": "2026-12-02",
   "realm": "terrestrial",
@@ -110,20 +138,6 @@
   "source_title": null,
   "publisher": "Aboutamazon",
   "permalink": "https://presentofai.com/e/50166"
- },
- {
-  "id": 50165,
-  "event_date": "2026-12-02",
-  "realm": "virtual",
-  "title": "Google releases CellGemma biology AI model",
-  "summary": "Google DeepMind and Google Gemma launched CellGemma, an AI model that predicts how human cells respond to treatments to help accelerate cancer research. It lets researchers run thousands of virtual experiments at once and is lightweight enough to run on a single modern GPU.",
-  "actor": "Google",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://x.com/GoogleAI/status/2127810430361862307",
-  "source_title": null,
-  "publisher": null,
-  "permalink": "https://presentofai.com/e/50165"
  },
  {
   "id": 50164,
@@ -350,20 +364,6 @@
   "permalink": "https://presentofai.com/e/50071"
  },
  {
-  "id": 50068,
-  "event_date": "2026-12-01",
-  "realm": "virtual",
-  "title": "Google DeepMind launches CellGemma cancer research AI",
-  "summary": "Google DeepMind released CellGemma, an AI model that predicts how human cells respond to treatments, enabling researchers to run thousands of virtual drug experiments simultaneously to accelerate cancer research.",
-  "actor": "Google DeepMind",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://x.com/GoogleAI/status/2127810430361862307",
-  "source_title": null,
-  "publisher": null,
-  "permalink": "https://presentofai.com/e/50068"
- },
- {
   "id": 50036,
   "event_date": "2026-12-01",
   "realm": "terrestrial",
@@ -530,20 +530,6 @@
   "source_title": null,
   "publisher": "Api",
   "permalink": "https://presentofai.com/e/49928"
- },
- {
-  "id": 49922,
-  "event_date": "2026-12-01",
-  "realm": "terrestrial",
-  "title": "Tesla Robotaxi fleet: 700 in Austin, ~1,000 in Dallas",
-  "summary": "Tesla board member Kimbal Musk said in a November 30 interview that Tesla has about 700 Robotaxis on the road in Austin and roughly 1,000 in Dallas, offering the first city-by-city fleet figures for the Texas service.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://teslanorth.com/2026/11/30/kimbal-musk-tesla-robotaxi-fleet-austin-dallas/",
-  "source_title": null,
-  "publisher": "Teslanorth",
-  "permalink": "https://presentofai.com/e/49922"
  },
  {
   "id": 49919,
@@ -16114,20 +16100,6 @@
   "permalink": "https://presentofai.com/e/40006"
  },
  {
-  "id": 39988,
-  "event_date": "2026-11-04",
-  "realm": "virtual",
-  "title": "Meituan releases 1.6T-parameter LongCat 2.5 on Chinese chips",
-  "summary": "Meituan released LongCat-2.5, a 1.6-trillion-parameter multimodal AI model built for long-horizon autonomous coding tasks, trained entirely on domestically produced AI accelerators, which Meituan describes as 'alternative hardware platforms' without naming a vendor. The community has identified the likely chip as Huawei's Ascend 910C, though this is not confirmed in Meituan's own announcement.",
-  "actor": "Meituan",
-  "ticker": null,
-  "materiality": 70,
-  "source_url": "https://www.techtimes.com/articles/329925/20261103/meituan-releases-longcat-25-chinese-chips-benchmark-claims-await-independent-tests.htm",
-  "source_title": null,
-  "publisher": "Techtimes",
-  "permalink": "https://presentofai.com/e/39988"
- },
- {
   "id": 41439,
   "event_date": "2026-11-03",
   "realm": "space",
@@ -21854,20 +21826,6 @@
   "permalink": "https://presentofai.com/e/35890"
  },
  {
-  "id": 35887,
-  "event_date": "2026-10-23",
-  "realm": "terrestrial",
-  "title": "Tesla disputes driver claims in fatal Texas crash as NHTSA opens probe",
-  "summary": "A Tesla Model 3 left the road and struck a brick home in Harris County, Texas, killing a woman inside, with the driver claiming automated driving assistance was engaged at the time. Tesla disputed the claim using vehicle data, saying the driver manually pressed the accelerator to 100 percent, reaching 73 mph, and the National Highway Traffic Safety Administration has opened an investigation.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://finance.yahoo.com/markets/article/tesla-pushes-back-as-fatal-texas-crash-reignites-self-driving-scrutiny-173130065.html",
-  "source_title": null,
-  "publisher": "Cristinaiglesias",
-  "permalink": "https://presentofai.com/e/35887"
- },
- {
   "id": 35871,
   "event_date": "2026-10-23",
   "realm": "virtual",
@@ -23285,8 +23243,8 @@
   "id": 35388,
   "event_date": "2026-10-21",
   "realm": "terrestrial",
-  "title": "Nvidia confirms Vera Rubin architecture enters full production",
-  "summary": "At GTC Berlin on October 21, 2026, Nvidia CEO Jensen Huang announced that the Vera Rubin AI compute architecture has entered full production, marking a major milestone in next-generation AI infrastructure availability.",
+  "title": "Nvidia confirms Vera Rubin architecture enters full production at GTC Berlin",
+  "summary": "At GTC Berlin on October 21, 2026, Nvidia CEO Jensen Huang announced that the Vera Rubin AI compute architecture has entered full production. Huang also introduced the DSX POD modular AI factory solution, the OpenShell secure AI agent reference architecture, and expanded automotive and robotics collaborations including Volvo Cars.",
   "actor": "Nvidia",
   "ticker": null,
   "materiality": 75,
@@ -23341,8 +23299,8 @@
   "id": 35338,
   "event_date": "2026-10-21",
   "realm": "terrestrial",
-  "title": "Zoom Deploys AI Virtual Agent Kiosks in Physical Retail",
-  "summary": "Zoom launched its first physical retail AI agent deployment via branded kiosk terminals capable of handling product questions with camera input and human escalation, marking the company's first move into physical AI infrastructure.",
+  "title": "Zoom Launches Unified Context Layer and ZoomMate Agent Teams at Zoomtopia 2026",
+  "summary": "At Zoomtopia 2026, Zoom unveiled a Unified Context Layer, a continuously updated knowledge graph linking people, topics, and decisions across Zoom products and connected enterprise apps, queryable by Claude, GPT, Gemini, and any MCP-compatible AI. The company also launched ZoomMate Agent Teams, a multi-agent system where a lead agent coordinates parallel specialist agents and merges outputs for human approval before any action is taken.",
   "actor": "Zoom",
   "ticker": null,
   "materiality": 55,
@@ -45769,12 +45727,12 @@
   "id": 17203,
   "event_date": "2026-08-27",
   "realm": "virtual",
-  "title": "Chinese open-weight AI models top 54% of token usage",
-  "summary": "Chinese open-weight AI models surpassed proprietary models for the first time, reaching 54% of total token usage on Vercel's platform and AI Gateway as of August 25, 2026, with DeepSeek leading the surge.",
+  "title": "Chinese open-weight AI models lead as Qwen becomes most downloaded model family",
+  "summary": "Chinese companies including Alibaba, Moonshot AI, and DeepSeek now dominate the open-weight AI model landscape, with Qwen ranked as the most downloaded model family in the world according to Hugging Face data. American open-weight efforts from OpenAI, Google, and others have not matched the quality of top Chinese models, raising concerns among some researchers about the slow progress of US open-weight development.",
   "actor": "DeepSeek",
   "ticker": null,
   "materiality": 72,
-  "source_url": "https://www.digitimes.com/news/a20260827PD201/deepseek-data-openai-development-cybersecurity.html",
+  "source_url": "https://www.understandingai.org/p/the-best-chinese-open-weight-models",
   "source_title": null,
   "publisher": "DIGITIMES Asia",
   "permalink": "https://presentofai.com/e/17203"
@@ -46442,7 +46400,7 @@
   "event_date": "2026-08-26",
   "realm": "terrestrial",
   "title": "OpenAI Reveals Jalapeño: Its First Custom AI Chip",
-  "summary": "OpenAI released benchmark results for Jalapeño, its first custom AI inference chip co-developed with Broadcom, claiming it outperforms Nvidia's GB300 in AI work per watt and response latency, marking OpenAI's first move into proprietary hardware.",
+  "summary": "OpenAI released benchmark results for Jalapeño, its first custom AI inference chip co-developed with Broadcom, claiming it delivers 1.5 to 1.9 times more AI work per watt and 1.7 to 3.6 times lower latency than Nvidia's GB300. OpenAI plans to begin deploying the chip later in 2026 as part of a broader effort to reduce the cost of running its AI models.",
   "actor": "OpenAI",
   "ticker": null,
   "materiality": 82,
@@ -46814,20 +46772,6 @@
   "source_title": null,
   "publisher": "IBM Research",
   "permalink": "https://presentofai.com/e/16632"
- },
- {
-  "id": 16590,
-  "event_date": "2026-08-25",
-  "realm": "terrestrial",
-  "title": "UN Secretary-General calls autonomous weapons a 'moral red line'",
-  "summary": "Following a fatal AI drone attack in Ukraine, UN Secretary-General António Guterres and the Red Cross called the autonomous targeting of humans by machines a 'moral red line' and urged urgent international curbs on autonomous weapons.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 75,
-  "source_url": "https://www.telegraphindia.com/world/fatal-ai-drone-attack-in-ukraine-raises-alarm-as-un-red-cross-seek-urgent-curbs-on-autonomous-weapons/cid/2176695",
-  "source_title": null,
-  "publisher": null,
-  "permalink": "https://presentofai.com/e/16590"
  },
  {
   "id": 16561,
