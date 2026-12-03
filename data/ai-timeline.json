@@ -1,5 +1,47 @@
 [
  {
+  "id": 50277,
+  "event_date": "2026-12-03",
+  "realm": "space",
+  "title": "China In-Orbit AI Video Test Achieves 40:1 Compression Under 100 kbps",
+  "summary": "AdaSpace and TeleAI completed an in-orbit trial in which AI-compressed token streams were sent from the ground to a satellite, which decoded and reconstructed 1080p video at roughly 40:1 compression under 100 kbps, marking China's first in-orbit validation of satellite-ground generative transmission.",
+  "actor": "AdaSpace",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://shattered.io/china-space-ground-ai-video-transmission-40-1-under-100-kbps-dec-2/",
+  "source_title": null,
+  "publisher": "Shattered",
+  "permalink": "https://presentofai.com/e/50277"
+ },
+ {
+  "id": 50268,
+  "event_date": "2026-12-03",
+  "realm": "terrestrial",
+  "title": "Unitree H2-X humanoid robot soldier debuts at Airshow China",
+  "summary": "Unitree Robotics unveiled the H2-X humanoid robot soldier at Airshow China; the 170 cm robot can observe and replicate a soldier's posture, aiming stance, and movement patterns almost instantly, marking a first-of-its-kind military humanoid public debut.",
+  "actor": "Unitree Robotics",
+  "ticker": null,
+  "materiality": 70,
+  "source_url": "https://www.facebook.com/globaltimesnews/videos/humanoid-robot-soldier-debuts-at-airshow-china-demonstrating-its-ability-to-coor/1150071277725585/",
+  "source_title": null,
+  "publisher": "Facebook",
+  "permalink": "https://presentofai.com/e/50268"
+ },
+ {
+  "id": 50267,
+  "event_date": "2026-12-03",
+  "realm": "terrestrial",
+  "title": "AWS & Anthropic launch Claude on-premises via AI Factories",
+  "summary": "AWS AI Factories delivers fully managed on-premises infrastructure, including AWS Trainium and NVIDIA GPUs, running Anthropic's Claude models, marking the first on-premises managed deployment of Claude at enterprise scale.",
+  "actor": "AWS",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+  "source_title": null,
+  "publisher": "Aboutamazon",
+  "permalink": "https://presentofai.com/e/50267"
+ },
+ {
   "id": 50256,
   "event_date": "2026-12-03",
   "realm": "terrestrial",
@@ -110,6 +152,20 @@
   "source_title": null,
   "publisher": "Bbc",
   "permalink": "https://presentofai.com/e/50223"
+ },
+ {
+  "id": 50274,
+  "event_date": "2026-12-02",
+  "realm": "terrestrial",
+  "title": "H.R.10538 Introduced: Ban Artificial Superintelligence Act of 2026",
+  "summary": "H.R. 10538, the Ban Artificial Superintelligence Act of 2026, was introduced in the 119th Congress by Rep. Greg Casar and cosponsors to establish a Department of Artificial Intelligence and provide for federal regulation of advanced AI systems.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.govinfo.gov/app/details/BILLS-119hr10538ih",
+  "source_title": null,
+  "publisher": "Congress",
+  "permalink": "https://presentofai.com/e/50274"
  },
  {
   "id": 50234,
@@ -2966,20 +3022,6 @@
   "source_title": null,
   "publisher": "Cryptobriefing",
   "permalink": "https://presentofai.com/e/48431"
- },
- {
-  "id": 49892,
-  "event_date": "2026-11-26",
-  "realm": "virtual",
-  "title": "Sand AI releases MAGI-2, 480B-param image-to-video model",
-  "summary": "Sand AI launched MAGI-2, a 480-billion-parameter image-to-video model that debuted at #1 on the Artificial Analysis image-to-video leaderboard, statistically tied with Dreamina Seedance 2.5, at $0.08/s, 7x cheaper than Dreamina Seedance 2.5.",
-  "actor": "Sand AI",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://x.com/ArtificialAnlys/status/2125759745655210113",
-  "source_title": null,
-  "publisher": null,
-  "permalink": "https://presentofai.com/e/49892"
  },
  {
   "id": 49646,
@@ -22932,20 +22974,6 @@
   "permalink": "https://presentofai.com/e/36416"
  },
  {
-  "id": 36414,
-  "event_date": "2026-10-21",
-  "realm": "terrestrial",
-  "title": "SpaceX AI Unit Surpasses Starlink in Q3 Revenue",
-  "summary": "SpaceX's Super Intelligence AI division generated $7.5 billion in Q3 2026, making it the company's largest revenue segment at 52% of total income; overall revenue reached $14.6 billion with capital expenditures of $19.6 billion.",
-  "actor": "SpaceX",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations",
-  "source_title": null,
-  "publisher": "TechCrunch",
-  "permalink": "https://presentofai.com/e/36414"
- },
- {
   "id": 36370,
   "event_date": "2026-10-21",
   "realm": "terrestrial",
@@ -23103,8 +23131,8 @@
   "id": 35837,
   "event_date": "2026-10-21",
   "realm": "virtual",
-  "title": "AI-detected flaw threatens ~70% of global websites",
-  "summary": "An AI-assisted discovery of critical vulnerabilities in a programming language underpinning an estimated 70% of websites worldwide triggered emergency overnight patching by governments and corporations, with the FBI's cyber division issuing warnings about server takeover risks.",
+  "title": "AI-detected PHP flaws threaten ~70% of global websites",
+  "summary": "Governments and corporations worked overnight on urgent security updates after AI-assisted discovery of critical vulnerabilities in PHP, a programming language powering an estimated 70% of websites globally. The FBI's cyber division warned the flaws could allow remote code execution and server takeover, recommending sites be taken offline if they cannot be patched immediately.",
   "actor": "",
   "ticker": null,
   "materiality": 72,
@@ -23118,7 +23146,7 @@
   "event_date": "2026-10-21",
   "realm": "virtual",
   "title": "Walmart and Anthropic Launch AI Shopping Agents",
-  "summary": "Walmart unveiled 'Agent Profiles' on Oct 21, letting customers register AI agents to shop on their behalf with approval or spending limits, while Anthropic released a preview of Claude Duet, an agent that can make online purchases with user approval. Amazon has taken the opposite approach, blocking third-party shopping agents and promoting its own AI tools such as Alexa for Shopping.",
+  "summary": "Walmart on Oct 21 announced plans to launch 'Agent Profiles' within the next month, letting customers register AI agents to shop on their behalf with approval or spending limits, while Anthropic released a preview of Claude Duet, an agent that can make online purchases with user approval. Amazon has taken the opposite approach, blocking third-party shopping agents and promoting its own AI tools such as Alexa for Shopping.",
   "actor": "Anthropic",
   "ticker": null,
   "materiality": 74,
@@ -57202,20 +57230,6 @@
   "source_title": null,
   "publisher": null,
   "permalink": "https://presentofai.com/e/7926"
- },
- {
-  "id": 7882,
-  "event_date": "2026-07-28",
-  "realm": "virtual",
-  "title": "1,171 AI workers sign letter urging U.S. to pace frontier AI development",
-  "summary": "On July 28, 2026, 1,171 employees from frontier AI companies, described as covering substantively all frontier labs except X.ai, co-signed a letter urging the U.S. government to support an international effort to develop technical and governance tools needed to deliberately pace the frontier of automated AI development, citing fears of capability acceleration beyond human understanding or control.",
-  "actor": "OpenAI",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://latent.space/p/ainews-fearing-rsi-openai-anthropic",
-  "source_title": null,
-  "publisher": null,
-  "permalink": "https://presentofai.com/e/7882"
  },
  {
   "id": 7855,
