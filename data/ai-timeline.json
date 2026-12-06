@@ -1,5 +1,19 @@
 [
  {
+  "id": 50475,
+  "event_date": "2026-12-06",
+  "realm": "terrestrial",
+  "title": "China publicly demonstrates motion-controlled humanoid robot for military tasks",
+  "summary": "China showcased a teleoperated humanoid robot at the 12th International Army Cadets Week in Nanjing, operated via a motion capture style system that mirrors a human operator's movements in real time. No autonomous combat behavior was shown, and the system relies on direct human control rather than onboard decision making.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 68,
+  "source_url": "https://humanoid.guide/china-shows-motion-controlled-humanoid-robot-for-military-tasks/",
+  "source_title": null,
+  "publisher": "Facebook",
+  "permalink": "https://presentofai.com/e/50475"
+ },
+ {
   "id": 50458,
   "event_date": "2026-12-06",
   "realm": "terrestrial",
@@ -54,6 +68,20 @@
   "source_title": null,
   "publisher": "Nature",
   "permalink": "https://presentofai.com/e/50446"
+ },
+ {
+  "id": 50470,
+  "event_date": "2026-12-05",
+  "realm": "terrestrial",
+  "title": "AWS launches AI Factories for on-premises customer data centers",
+  "summary": "At AWS re:Invent 2026, Amazon announced AI Factories, dedicated AWS-managed AI infrastructure installed inside customer data centers, combining AI accelerators, high-performance networking, compute, storage, and AWS services. Customers access Claude and OpenAI models through Amazon Bedrock APIs, with model availability varying by geography.",
+  "actor": "AWS",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.neoteo.com/en/aws-reinvent-2026-ai-factories-for-customer-data-centers",
+  "source_title": null,
+  "publisher": "Neoteo",
+  "permalink": "https://presentofai.com/e/50470"
  },
  {
   "id": 50465,
@@ -292,6 +320,34 @@
   "source_title": null,
   "publisher": "Instagram",
   "permalink": "https://presentofai.com/e/50398"
+ },
+ {
+  "id": 50477,
+  "event_date": "2026-12-04",
+  "realm": "terrestrial",
+  "title": "180+ US state AI laws enacted across 40 states",
+  "summary": "More than 180 state-level AI laws have been enacted across 40 US states since 2025, as states fill the regulatory vacuum left by the Trump administration's inaction on federal AI rules.",
+  "actor": "US State Governments",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+  "source_title": null,
+  "publisher": "The Guardian",
+  "permalink": "https://presentofai.com/e/50477"
+ },
+ {
+  "id": 50474,
+  "event_date": "2026-12-04",
+  "realm": "terrestrial",
+  "title": "Amazon DeepFleet AI coordinates million-robot warehouse fleet",
+  "summary": "Amazon's DeepFleet software coordinates robot traffic across a fleet of over one million robots spanning more than 300 facilities, with Amazon claiming the system reduces robot travel time by 10%. The fleet handles inventory transport, sorting, and package movement while humans continue in picking, maintenance, and engineering roles.",
+  "actor": "Amazon",
+  "ticker": null,
+  "materiality": 70,
+  "source_url": "https://mlq.ai/news/amazons-1-million-robots-are-changing-warehouse-workand-hiring-plans/",
+  "source_title": null,
+  "publisher": "Technology",
+  "permalink": "https://presentofai.com/e/50474"
  },
  {
   "id": 50444,
@@ -8708,20 +8764,6 @@
   "permalink": "https://presentofai.com/e/45793"
  },
  {
-  "id": 45785,
-  "event_date": "2026-11-18",
-  "realm": "terrestrial",
-  "title": "Tesla Cybercab enters production as steering-wheel-free robotaxi",
-  "summary": "Tesla began production of the Cybercab, a two-seat autonomous vehicle with no steering wheel or brake pedals, marking the first mass-produced fully driverless consumer vehicle from Tesla. Production was enabled by scaling back Cybertruck manufacturing.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://bloomberg.com/opinion/articles/2026-11-18/tesla-s-cybercab-isn-t-for-you-it-s-geared-to-robotaxi-fleets",
-  "source_title": null,
-  "publisher": "Bloomberg",
-  "permalink": "https://presentofai.com/e/45785"
- },
- {
   "id": 45747,
   "event_date": "2026-11-18",
   "realm": "terrestrial",
@@ -11609,12 +11651,12 @@
   "id": 43547,
   "event_date": "2026-11-13",
   "realm": "terrestrial",
-  "title": "SpaceX opens Texas solar cell factory for AI satellites",
-  "summary": "SpaceX began solar cell production at its Bastrop County, Texas factory to power the Starmind AI satellite network, with a €60 million supply contract signed with a German firm to deliver cells to the manufacturing site in early 2027.",
+  "title": "SpaceX plans 10-GW solar cell factory in Texas to power space data centers",
+  "summary": "Permit filings reveal SpaceX plans to build a 10-GW solar cell factory in Texas, with the goal of making solar panels to power data centers in space. The plans were reported by Bloomberg and the Austin American-Statesman.",
   "actor": "SpaceX",
   "ticker": null,
   "materiality": 65,
-  "source_url": "https://expressnews.com/business/article/spacex-texas-bastrop-solar-cells-ai-satellites-22526006.php",
+  "source_url": "https://www.canarymedia.com/newsletters/spacex-announces-massive-solar-factory-in-texas",
   "source_title": null,
   "publisher": "Expressnews",
   "permalink": "https://presentofai.com/e/43547"
@@ -21564,7 +21606,7 @@
   "event_date": "2026-10-25",
   "realm": "terrestrial",
   "title": "Anthropic sued over use of 274 Elvis Presley songs for AI training",
-  "summary": "Authentic Brands Group filed suit against Anthropic alleging the AI company infringed on rights to 274 Elvis Presley songs, including 'Can't Help Falling in Love', to train its AI models.",
+  "summary": "Authentic Brands Group filed suit against Anthropic alleging the AI company infringed on rights to 274 Elvis Presley songs, including 'Can't Help Falling in Love' and 'All Shook Up', to train its Claude AI model. The plaintiffs are seeking $150,000 per infringed track, totaling about $41 million.",
   "actor": "Anthropic",
   "ticker": null,
   "materiality": 65,
@@ -21759,7 +21801,7 @@
   "id": 36954,
   "event_date": "2026-10-24",
   "realm": "terrestrial",
-  "title": "Google ordered to halt Finland data center work after illegal forest clearing",
+  "title": "Google ordered to halt Finland data center work after unauthorized forest clearing",
   "summary": "Finland's Licensing and Supervision Agency ordered Tuike Finland Oy, Google's project subsidiary, to stop environmentally significant preparatory work at data center sites in Muhos and Kajaani-Otanmaki after hundreds of acres were cleared before required environmental-impact assessments were completed. Reports placed the cleared area at approximately 816 acres near Muhos and roughly 500 acres near Otanmaki, and regulators warned that formal enforcement proceedings could follow if the company did not comply.",
   "actor": "Google",
   "ticker": null,
@@ -35280,29 +35322,15 @@
   "permalink": "https://presentofai.com/e/26054"
  },
  {
-  "id": 26053,
-  "event_date": "2026-09-22",
-  "realm": "virtual",
-  "title": "Meta Muse overtakes ChatGPT as #1 iOS app with 730K downloads",
-  "summary": "Meta's Muse AI agent app reached 730,000 downloads in its first five days, pushing past ChatGPT to become the number one free iOS app in the United States on September 18, and reaching 2.5 million cumulative downloads by September 21.",
-  "actor": "Meta",
-  "ticker": null,
-  "materiality": 75,
-  "source_url": "https://forkast.news/metas-muse-overtakes-chatgpt-as-1-ios-app-and-the-market-just-priced-in-the-agent-native-consumer-shift/",
-  "source_title": null,
-  "publisher": "Forkast",
-  "permalink": "https://presentofai.com/e/26053"
- },
- {
   "id": 26044,
   "event_date": "2026-09-22",
   "realm": "terrestrial",
-  "title": "Waymo Expands to Austin Freeways for Driverless Rides",
-  "summary": "Waymo began offering driverless rides on Austin-area freeways after months of testing, marking a new operational expansion of its robotaxi service into highway driving.",
+  "title": "Waymo Expands Driverless Freeway Rides to Austin Through Uber App",
+  "summary": "Waymo is rolling out fully autonomous freeway trips to riders in Austin, Texas, accessible through the Uber app on roads including MoPac Expressway, Interstate 35, U.S. 183 and U.S. 290. The expansion follows months of testing with specialists and employees and marks the first time Waymo has offered fully autonomous freeway trips to riders in Texas.",
   "actor": "Waymo",
   "ticker": null,
   "materiality": 62,
-  "source_url": "https://www.statesman.com/business/technology/article/waymo-austin-robotaxis-freeways-22443918.php",
+  "source_url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/09/24/waymo-expands-fully-autonomous-freeways-rides-in-austin",
   "source_title": null,
   "publisher": "Statesman",
   "permalink": "https://presentofai.com/e/26044"
@@ -35614,20 +35642,6 @@
   "source_title": null,
   "publisher": "Who",
   "permalink": "https://presentofai.com/e/26102"
- },
- {
-  "id": 26029,
-  "event_date": "2026-09-21",
-  "realm": "terrestrial",
-  "title": "Netherlands Awards AI Factory Contract to Eurofiber",
-  "summary": "SURF awarded Eurofiber Cloud Infra the contract to host the Dutch AI Factory in Groningen, the Netherlands' first large-scale national AI supercomputing facility, serving researchers, educational institutions, government organizations, and businesses with access to advanced AI infrastructure on Dutch soil.",
-  "actor": "Eurofiber",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://www.eurofiber.com/press/eurofiber-to-host-sustainable-ai-factory-for-surf/",
-  "source_title": null,
-  "publisher": "Eurofiber",
-  "permalink": "https://presentofai.com/e/26029"
  },
  {
   "id": 25707,
@@ -46270,20 +46284,6 @@
   "permalink": "https://presentofai.com/e/17386"
  },
  {
-  "id": 17352,
-  "event_date": "2026-08-27",
-  "realm": "virtual",
-  "title": "Alibaba Open-Sources Qwen3.8-Flash-Next, a Pilot Preview of Qwen4 Architecture",
-  "summary": "Alibaba's Qwen team open-sourced Qwen3.8-Flash-Next, a multimodal MoE model with 125B total parameters activating 6B per token, built as a pilot preview of the next-generation Qwen4 architecture. The model is priced 33% below DeepSeek-V4-Flash and was released alongside Zhipu AI's GLM-5.3-Flash as China's LLM market faces an intensifying price war.",
-  "actor": "Alibaba",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://eu.36kr.com/en/p/3956555141430402",
-  "source_title": null,
-  "publisher": "36氪_让一部分人先看到未来",
-  "permalink": "https://presentofai.com/e/17352"
- },
- {
   "id": 17295,
   "event_date": "2026-08-27",
   "realm": "virtual",
@@ -52682,20 +52682,6 @@
   "permalink": "https://presentofai.com/e/12216"
  },
  {
-  "id": 12185,
-  "event_date": "2026-08-11",
-  "realm": "virtual",
-  "title": "Meta releases Muse Glimmer open-weight AI model",
-  "summary": "Meta released Muse Glimmer, its most powerful open-weight AI model to date, freely downloadable and runnable on a personal laptop, intensifying debate over open vs. restricted AI access.",
-  "actor": "Meta",
-  "ticker": null,
-  "materiality": 82,
-  "source_url": "https://bloomberg.com/news/articles/2026-08-10/meta-releases-muse-glimmer-ai-model-people-can-run-on-their-laptop",
-  "source_title": null,
-  "publisher": "Bloomberg.com",
-  "permalink": "https://presentofai.com/e/12185"
- },
- {
   "id": 12166,
   "event_date": "2026-08-11",
   "realm": "terrestrial",
@@ -55900,20 +55886,6 @@
   "source_title": null,
   "publisher": "Forkast",
   "permalink": "https://presentofai.com/e/9114"
- },
- {
-  "id": 8773,
-  "event_date": "2026-08-02",
-  "realm": "terrestrial",
-  "title": "EU AI Act enforcement powers activate with mandatory rules",
-  "summary": "From 2 August 2026, the EU AI Act's enforcement provisions took effect, requiring AI-generated content like deepfakes to be labelled and chatbots to disclose their AI identity; the AI Office gained powers to test and restrict advanced AI models, with fines for banned practices reaching up to 7 percent of global annual turnover or 35 million euros, whichever is higher.",
-  "actor": "European Union",
-  "ticker": null,
-  "materiality": 85,
-  "source_url": "https://www.dawn.com/news/2020064/eu-enforces-worlds-toughest-ai-law",
-  "source_title": null,
-  "publisher": "DAWN.COM",
-  "permalink": "https://presentofai.com/e/8773"
  },
  {
   "id": 8710,
@@ -68416,20 +68388,6 @@
   "source_title": null,
   "publisher": "Simply Wall St",
   "permalink": "https://presentofai.com/e/349"
- },
- {
-  "id": 2343,
-  "event_date": "2026-02-28",
-  "realm": "terrestrial",
-  "title": "Xpeng plans humanoid robot factory groundbreaking in Guangzhou in Q1 2026",
-  "summary": "Xpeng announced plans to break ground on a humanoid robot mass production base in Guangzhou's Tianhe district during the first quarter of 2026, with the goal of achieving large-scale production of advanced humanoid robots by the end of 2026. The facility will span about 110,000 square meters and is described as the industry's first full-chain humanoid robot mass production base, covering processes from R&D to large-scale manufacturing.",
-  "actor": "Xpeng",
-  "ticker": null,
-  "materiality": 58,
-  "source_url": "https://cnevpost.com/2026/02/25/xpeng-to-break-ground-on-humanoid-robot-factory-q1/",
-  "source_title": null,
-  "publisher": "AOL.com",
-  "permalink": "https://presentofai.com/e/2343"
  },
  {
   "id": 1634,
