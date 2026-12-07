@@ -1,5 +1,19 @@
 [
  {
+  "id": 50529,
+  "event_date": "2026-12-07",
+  "realm": "terrestrial",
+  "title": "FCC Grants First-Ever Approval for Orbital AI Data Centers",
+  "summary": "The FCC cleared SpaceX's Starmind project, marking the first regulatory approval for data centers in space; the proposed satellites would host AI chips in orbit rather than relay communications payloads.",
+  "actor": "SpaceX",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.facebook.com/theelectricvikingfb/posts/the-fcc-has-cleared-spacexs-starmind-project-the-first-approval-for-data-centres/1593166206164404/",
+  "source_title": null,
+  "publisher": "Facebook",
+  "permalink": "https://presentofai.com/e/50529"
+ },
+ {
   "id": 50513,
   "event_date": "2026-12-07",
   "realm": "terrestrial",
@@ -12,6 +26,20 @@
   "source_title": null,
   "publisher": "The Guardian",
   "permalink": "https://presentofai.com/e/50513"
+ },
+ {
+  "id": 50523,
+  "event_date": "2026-12-06",
+  "realm": "terrestrial",
+  "title": "Amazon FAR-1 robotics model live on ~500 production robots",
+  "summary": "Amazon's FAR-1 foundation robotics model is running on approximately 500 production robots in its warehouses, with a tenfold expansion to roughly 5,000 units planned for 2027.",
+  "actor": "Amazon",
+  "ticker": null,
+  "materiality": 74,
+  "source_url": "https://emergent.sh/news/amazon-far-1-robotics-model-powers-500",
+  "source_title": null,
+  "publisher": "Reddit",
+  "permalink": "https://presentofai.com/e/50523"
  },
  {
   "id": 50505,
@@ -168,18 +196,18 @@
   "permalink": "https://presentofai.com/e/50446"
  },
  {
-  "id": 50494,
+  "id": 50522,
   "event_date": "2026-12-05",
   "realm": "terrestrial",
-  "title": "Amazon FAR-1 robotics AI model live on 500 robots",
-  "summary": "Amazon introduced FAR-1, a 62-billion-parameter AI model designed to help robots understand and navigate physical environments, with the technology already running on approximately 500 robots in deployment.",
-  "actor": "Amazon",
+  "title": "Figure 02 robot loads 90K+ parts across 1,250 hrs at BMW",
+  "summary": "Figure's humanoid robot Figure 02 completed an 11-month deployment at BMW Group Plant Spartanburg, loading more than 90,000 parts across 1,250+ hours and contributing to production of more than 30,000 X3 vehicles.",
+  "actor": "Figure AI",
   "ticker": null,
-  "materiality": 72,
-  "source_url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/",
+  "materiality": 75,
+  "source_url": "https://www.figure.ai/news/ramping-figure-03-production",
   "source_title": null,
-  "publisher": "Theaiinsider",
-  "permalink": "https://presentofai.com/e/50494"
+  "publisher": "Youtube",
+  "permalink": "https://presentofai.com/e/50522"
  },
  {
   "id": 50489,
@@ -1650,20 +1678,6 @@
   "source_title": null,
   "publisher": "Techtimes",
   "permalink": "https://presentofai.com/e/49978"
- },
- {
-  "id": 49966,
-  "event_date": "2026-12-01",
-  "realm": "virtual",
-  "title": "Anthropic Delays Next Frontier Model Training 6+ Weeks",
-  "summary": "Anthropic CEO Dario Amodei announced a proactive six-week delay in pretraining the company's next frontier AI model, pushing the training cycle from November to January, to address newly identified security concerns in internal systems, replace third-party dependencies with internally developed code, and meet higher standards of alignment and security. Dozens of technical employees have been moved from pretraining to alignment, security, monitoring, and safeguards projects, with over 100 more making similar internal moves.",
-  "actor": "Anthropic",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-  "source_title": null,
-  "publisher": "Ars Technica",
-  "permalink": "https://presentofai.com/e/49966"
  },
  {
   "id": 49944,
@@ -21406,20 +21420,6 @@
   "permalink": "https://presentofai.com/e/37176"
  },
  {
-  "id": 37152,
-  "event_date": "2026-10-26",
-  "realm": "virtual",
-  "title": "Block launches Dessa full-duplex AI voice model",
-  "summary": "Jack Dorsey's Block introduced Dessa, an AI voice model using full-duplex speech technology that can listen and speak simultaneously, announced on October 23, 2026. The model was trained solely from human speech recordings and remains a research preview with no public release date announced.",
-  "actor": "Block",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://www.news9live.com/technology/artificial-intelligence/jack-dorsey-block-dessa-ai-voice-model-how-it-works-availability-cost-3019005",
-  "source_title": null,
-  "publisher": "News9Live",
-  "permalink": "https://presentofai.com/e/37152"
- },
- {
   "id": 37132,
   "event_date": "2026-10-26",
   "realm": "terrestrial",
@@ -21816,7 +21816,7 @@
   "event_date": "2026-10-24",
   "realm": "terrestrial",
   "title": "First Documented AI Autonomous Drone Kills Civilians in Ukraine",
-  "summary": "A Russian Molniya drone carrying an Nvidia Jetson Orin module flew without a pilot or operator antenna, selected its own target, and killed three civilians in Zaporizhzhia, the first documented lethal autonomous AI weapons strike on record.",
+  "summary": "On July 6, a Russian drone carrying an Nvidia Jetson Orin module flew into Zaporizhzhia without a radio link to any operator, chose its own target, and killed three civilians, the first documented case of civilian deaths caused by a drone using fully autonomous targeting, according to a New York Times investigation.",
   "actor": "",
   "ticker": null,
   "materiality": 92,
@@ -34650,20 +34650,6 @@
   "permalink": "https://presentofai.com/e/26461"
  },
  {
-  "id": 26450,
-  "event_date": "2026-09-24",
-  "realm": "terrestrial",
-  "title": "AGIBOT Deploys 300+ Robots at Chimelong Theme Park",
-  "summary": "AGIBOT and Chimelong Group launched a large-scale embodied AI deployment of more than 300 robots at Chimelong Spaceship Park in China for entertainment, education, visitor services, and hotel operations; the milestone coincided with delivery of AGIBOT's 20,000th humanoid robot off its production line.",
-  "actor": "AGIBOT",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://www.manilatimes.net/2026/09/24/tmt-newswire/pr-newswire/agibot-and-chimelong-launch-large-scale-embodied-ai-theme-park-with-more-than-300-robots/2431949",
-  "source_title": null,
-  "publisher": "The Manila Times",
-  "permalink": "https://presentofai.com/e/26450"
- },
- {
   "id": 26421,
   "event_date": "2026-09-24",
   "realm": "terrestrial",
@@ -35026,20 +35012,6 @@
   "source_title": null,
   "publisher": "Shattered",
   "permalink": "https://presentofai.com/e/26321"
- },
- {
-  "id": 26316,
-  "event_date": "2026-09-23",
-  "realm": "virtual",
-  "title": "AI Leaders Brief UN Security Council on Global AI Safeguards",
-  "summary": "OpenAI CEO Sam Altman and Anthropic CEO Dario Amodei briefed the UN Security Council on September 23, 2026, calling for immediate international regulatory frameworks to govern advanced AI before it outpaces human oversight. They proposed compute thresholds requiring third-party safety audits, an independent international scientific panel modeled on the IPCC, and permanent oversight mechanisms within leading AI laboratories.",
-  "actor": "OpenAI",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://streamlinefeed.co.ke/news/openai-anthropic-ceos-urge-un-security-council-establish-global-ai-safeguards",
-  "source_title": null,
-  "publisher": "Streamline",
-  "permalink": "https://presentofai.com/e/26316"
  },
  {
   "id": 26307,
