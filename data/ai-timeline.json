@@ -1,5 +1,33 @@
 [
  {
+  "id": 50672,
+  "event_date": "2026-12-09",
+  "realm": "terrestrial",
+  "title": "Waymo Expands Autonomous Ride-Hailing to Texas & Florida",
+  "summary": "Waymo announced expansion of its fully autonomous ride-hailing service across five metropolitan areas, adding more than 230 square miles of territory in Texas and Florida.",
+  "actor": "Waymo",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion/",
+  "source_title": null,
+  "publisher": "Cleantechnica",
+  "permalink": "https://presentofai.com/e/50672"
+ },
+ {
+  "id": 50664,
+  "event_date": "2026-12-09",
+  "realm": "virtual",
+  "title": "South Korea launches nationwide 'AI for All' free generative AI assistant program",
+  "summary": "South Korea's 'AI for All' programme gives every resident free access to a generative AI assistant with no token caps, operated by consortia led by SK Telecom, KT, and Kakao. Beta is set to open in autumn with a nationwide rollout targeted before the end of the year.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 58,
+  "source_url": "https://www.linkedin.com/posts/genai-works_when-youre-too-smart-to-pay-more-south-activity-7502259926442971136-dE0V",
+  "source_title": null,
+  "publisher": "Finance",
+  "permalink": "https://presentofai.com/e/50664"
+ },
+ {
   "id": 50655,
   "event_date": "2026-12-09",
   "realm": "terrestrial",
@@ -54,20 +82,6 @@
   "source_title": null,
   "publisher": "Bbc",
   "permalink": "https://presentofai.com/e/50647"
- },
- {
-  "id": 50646,
-  "event_date": "2026-12-09",
-  "realm": "terrestrial",
-  "title": "China unveils export AI drone swarm ATLUSS-A180 at Zhuhai air show",
-  "summary": "China's CETC showcased the ATLUSS-A180, the export version of its Atlas AI-powered drone swarm system, at the Zhuhai air show. The truck-launched UAV system lets a single operator control dozens of attack drones and was first unveiled at the 2024 Zhuhai air show.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 70,
-  "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
-  "source_title": null,
-  "publisher": "Scmp",
-  "permalink": "https://presentofai.com/e/50646"
  },
  {
   "id": 50644,
@@ -208,6 +222,48 @@
   "source_title": null,
   "publisher": "Abiresearch",
   "permalink": "https://presentofai.com/e/50628"
+ },
+ {
+  "id": 50677,
+  "event_date": "2026-12-08",
+  "realm": "terrestrial",
+  "title": "US House bill introduced to create Dept. of Artificial Intelligence",
+  "summary": "H.R.10538 was introduced in the 119th Congress to establish a dedicated Department of Artificial Intelligence and provide for federal regulation of advanced AI systems.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.oireachtas.ie/en/bills/bill/2026/69/",
+  "source_title": null,
+  "publisher": "Congress",
+  "permalink": "https://presentofai.com/e/50677"
+ },
+ {
+  "id": 50676,
+  "event_date": "2026-12-08",
+  "realm": "virtual",
+  "title": "Microsoft publishes 5-point AI safety legislation proposal",
+  "summary": "Microsoft published a white paper and convened leaders in Washington D.C. to propose five steps for AI safety, including legal limits on the most dangerous AI capabilities, government evaluations of frontier models, and stronger international collaboration. The company called on Congress to pass comprehensive bipartisan AI safety legislation in the first half of 2027, warning that AI is slipping beyond human control.",
+  "actor": "Microsoft",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "source_title": null,
+  "publisher": "Blogs",
+  "permalink": "https://presentofai.com/e/50676"
+ },
+ {
+  "id": 50667,
+  "event_date": "2026-12-08",
+  "realm": "terrestrial",
+  "title": "AI Data Centers Trigger New Auto-Industry Chip Shortage",
+  "summary": "S&P Global Mobility warns that DRAM chip makers are reallocating capacity toward high-bandwidth memory for AI data centers, leaving automakers increasingly vulnerable to a chip shortage that could rival the 2021 crisis. S&P forecasts DRAM prices could rise 70-100% in 2026 for new automotive contracts, though it does not expect the increases to impact light vehicle production as carmakers are likely to absorb the costs.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 55,
+  "source_url": "https://www.automotivelogistics.media/supply-chain/auto-sector-at-risk-as-chip-suppliers-favour-ai-data-centres-says-sampp/2582197",
+  "source_title": null,
+  "publisher": "The Wall Street Journal",
+  "permalink": "https://presentofai.com/e/50667"
  },
  {
   "id": 50625,
@@ -432,20 +488,6 @@
   "source_title": null,
   "publisher": "The Wall Street Journal",
   "permalink": "https://presentofai.com/e/50587"
- },
- {
-  "id": 50586,
-  "event_date": "2026-12-08",
-  "realm": "terrestrial",
-  "title": "Zoox Expands Driverless Robotaxi to 7 New SF Neighborhoods",
-  "summary": "Zoox announced an expansion of its fully driverless robotaxi service in San Francisco to seven additional neighborhoods including Parkmerced, Bayview, Richmond, West Portal, Presidio, Haight, and Bernal Heights, and extended hours of service to 7 a.m. to 2 a.m. seven days a week.",
-  "actor": "Zoox",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://www.cbsnews.com/sanfrancisco/news/zoox-expands-robotaxi-service-more-areas-san-francisco/",
-  "source_title": null,
-  "publisher": "Cbsnews",
-  "permalink": "https://presentofai.com/e/50586"
  },
  {
   "id": 50585,
@@ -1790,20 +1832,6 @@
   "source_title": null,
   "publisher": "Aws",
   "permalink": "https://presentofai.com/e/50289"
- },
- {
-  "id": 50274,
-  "event_date": "2026-12-02",
-  "realm": "terrestrial",
-  "title": "H.R.10538 Introduced: Ban Artificial Superintelligence Act of 2026",
-  "summary": "H.R. 10538, the Ban Artificial Superintelligence Act of 2026, was introduced in the 119th Congress by Rep. Greg Casar and cosponsors to establish a Department of Artificial Intelligence and provide for federal regulation of advanced AI systems.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 62,
-  "source_url": "https://www.govinfo.gov/app/details/BILLS-119hr10538ih",
-  "source_title": null,
-  "publisher": "Congress",
-  "permalink": "https://presentofai.com/e/50274"
  },
  {
   "id": 50234,
@@ -20216,20 +20244,6 @@
   "permalink": "https://presentofai.com/e/38253"
  },
  {
-  "id": 38233,
-  "event_date": "2026-10-29",
-  "realm": "virtual",
-  "title": "Microsoft Q1 FY2027: Azure up 48%, revenue beats forecasts",
-  "summary": "Microsoft reported Q1 FY2027 results with Azure revenue of $33.17 billion, up 48% year over year, total revenue of $92.28 billion, and adjusted EPS of $4.89, both above analyst expectations. Capital expenditures and finance leases reached $45.2 billion as Microsoft expanded AI computing capacity, while free cash flow fell 27% to $18.63 billion.",
-  "actor": "Microsoft",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://www.calcalistech.com/ctechnews/article/unsw46nof",
-  "source_title": null,
-  "publisher": "ctech",
-  "permalink": "https://presentofai.com/e/38233"
- },
- {
   "id": 38227,
   "event_date": "2026-10-29",
   "realm": "terrestrial",
@@ -20248,7 +20262,7 @@
   "event_date": "2026-10-29",
   "realm": "terrestrial",
   "title": "XHEART Launches X7 Ultra: China's First Mass-Produced Armv9 Automotive-Grade CPU Chip",
-  "summary": "Chinese chipmaker XHEART unveiled the X7 Ultra large model chip at a launch event on October 29, described as the first in China to mass-produce an Armv9 automotive-grade CPU, offering a 20% performance improvement and a 10% efficiency gain over the previous generation.",
+  "summary": "Chinese chipmaker XHEART unveiled the X7 Ultra large model chip at a launch event on October 29, described as the first in China to mass-produce an Armv9 automotive-grade CPU, offering a 20% performance improvement and a 10% efficiency gain.",
   "actor": "XHEART",
   "ticker": null,
   "materiality": 60,
@@ -21516,20 +21530,6 @@
   "source_title": null,
   "publisher": "TechCrunch",
   "permalink": "https://presentofai.com/e/38522"
- },
- {
-  "id": 38168,
-  "event_date": "2026-10-26",
-  "realm": "terrestrial",
-  "title": "Turo & Tesla Announce First FSD-Enabled Rental Car Service",
-  "summary": "Turo announced on October 26 the first verified Tesla FSD (Supervised) rental experience in the U.S., launching October 28, allowing guests to search and book FSD-enabled Tesla vehicles on the platform using direct API integration to verify FSD status. Thousands of FSD-enabled Teslas are available on Turo, giving travelers access to what the company calls the market's most advanced driver assistance technology.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://finance.yahoo.com/technology/articles/turo-tesla-debut-industry-first-110000677.html",
-  "source_title": null,
-  "publisher": "Finance",
-  "permalink": "https://presentofai.com/e/38168"
  },
  {
   "id": 37935,
@@ -52349,12 +52349,12 @@
   "id": 12756,
   "event_date": "2026-08-13",
   "realm": "virtual",
-  "title": "White House expected to expand AI policy framework to cover open models",
-  "summary": "White House officials are almost certain to revise the Trump administration's AI framework to include open-weight models once they reach the same frontier capabilities as Anthropic's Mythos-class models and OpenAI's GPT-5.6, a White House official told Inner Loop. The framework currently covers only closed models, remains voluntary, and officials are weighing concerns about a two-tier approval system and a potential 30-day testing requirement that could stifle development.",
+  "title": "White House releases National Policy Framework for AI, calls on Congress to act",
+  "summary": "The White House released its National Policy Framework for Artificial Intelligence on March 20, containing legislative proposals for Congress to enact federal AI legislation aligned with the Trump administration's priorities. The framework aims to preempt state AI regulation and establish federal leadership on AI policy, covering areas including child safety, deepfakes, innovation, and workforce development.",
   "actor": "White House",
   "ticker": null,
   "materiality": 62,
-  "source_url": "https://wired.com/story/the-white-house-is-going-to-expand-its-ai-policy",
+  "source_url": "https://cset.georgetown.edu/article/unpacking-the-white-house-national-policy-framework-for-ai/",
   "source_title": null,
   "publisher": "WIRED",
   "permalink": "https://presentofai.com/e/12756"
@@ -61114,7 +61114,7 @@
   "event_date": "2026-07-19",
   "realm": "terrestrial",
   "title": "Kazakhstan deploys AI robot dog for law enforcement at public events",
-  "summary": "Kazakhstan became one of the first countries to deploy an AI-powered robot dog in an active law enforcement role, using it to identify law violators during large public events in the Karaganda Region.",
+  "summary": "Kazakhstan deployed an AI-powered robot dog for law enforcement duties for the first time, using it to help identify offenders during large public events in the Karaganda Region. The robot dog was tested during Metallurgist's Day celebrations in Balkhash and Temirtau, where it helped identify four individuals including a man wanted for failing to pay child support and others with outstanding legal obligations.",
   "actor": "",
   "ticker": null,
   "materiality": 62,
