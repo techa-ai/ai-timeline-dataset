@@ -1,5 +1,47 @@
 [
  {
+  "id": 50758,
+  "event_date": "2026-12-10",
+  "realm": "terrestrial",
+  "title": "EU AI Act Transparency Rules Enter Force",
+  "summary": "EU AI Act transparency obligations took effect on August 2, 2026, legally requiring AI chatbots to identify themselves as AI and mandating labeling of AI-generated deepfakes across EU member states.",
+  "actor": "European Commission",
+  "ticker": null,
+  "materiality": 78,
+  "source_url": "https://www.legal500.com/intelligence/global/privacy/privacy-paths-podcast-playing-by-different-rules-uk-vs-eu-ai-regulation-and-data-in-sport",
+  "source_title": null,
+  "publisher": "Legal500",
+  "permalink": "https://presentofai.com/e/50758"
+ },
+ {
+  "id": 50756,
+  "event_date": "2026-12-10",
+  "realm": "terrestrial",
+  "title": "Black Forest Labs acquires robot learning firm Mimic",
+  "summary": "Black Forest Labs acquired Mimic, a full-stack robot learning company, forming a new dedicated robotics division called Black Forest Labs Robotics. The combined team will develop end-to-end robotic systems for manufacturers and offer FLUX models via open weights, API, and enterprise integration for robot builders.",
+  "actor": "Black Forest Labs",
+  "ticker": null,
+  "materiality": 58,
+  "source_url": "https://www.linkedin.com/posts/anth0_today-is-also-a-major-milestone-in-bfl-history-activity-7536718207156523008--vYh",
+  "source_title": null,
+  "publisher": "Linkedin",
+  "permalink": "https://presentofai.com/e/50756"
+ },
+ {
+  "id": 50754,
+  "event_date": "2026-12-10",
+  "realm": "terrestrial",
+  "title": "Broadcom projects $125B AI chip revenue for full year",
+  "summary": "Broadcom forecast $26 billion in AI chip revenue for the current period and $125 billion for the full fiscal year, signaling a major shift in AI hardware market share away from Nvidia toward custom silicon.",
+  "actor": "Broadcom",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+  "source_title": null,
+  "publisher": "Bloomberg",
+  "permalink": "https://presentofai.com/e/50754"
+ },
+ {
   "id": 50752,
   "event_date": "2026-12-10",
   "realm": "space",
@@ -166,20 +208,6 @@
   "source_title": null,
   "publisher": "Wccftech",
   "permalink": "https://presentofai.com/e/50697"
- },
- {
-  "id": 50693,
-  "event_date": "2026-12-09",
-  "realm": "terrestrial",
-  "title": "Rivian launches point-to-point autonomous driving system",
-  "summary": "Rivian is rolling out its Point to Point feature to a group of early-access owners the week of December 9, 2026, with a wider release targeted for mid-2027, positioning it as a rival to Tesla Full Self-Driving (Supervised). A test drive found the system generally smooth but noted several hiccups, including hesitation at stops and a wrong-lane selection.",
-  "actor": "Rivian",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://autos.yahoo.com/ev-and-future-tech/articles/rivians-rival-tesla-full-self-140100205.html",
-  "source_title": null,
-  "publisher": "Autos",
-  "permalink": "https://presentofai.com/e/50693"
  },
  {
   "id": 50689,
@@ -2140,20 +2168,6 @@
   "source_title": null,
   "publisher": "Aws",
   "permalink": "https://presentofai.com/e/50289"
- },
- {
-  "id": 50234,
-  "event_date": "2026-12-02",
-  "realm": "terrestrial",
-  "title": "EU AI Act watermarking rule enters force Dec 2",
-  "summary": "Article 50(2) of the EU AI Act, requiring AI-generated audio, image, video, and text outputs to be marked in a machine-readable format and detectable as artificially generated, began applying to pre-existing models on 2 December 2026. Major AI providers including ChatGPT, Claude, Meta, and Microsoft were found struggling to offer effective public detection tools despite the new obligation.",
-  "actor": "EU",
-  "ticker": null,
-  "materiality": 75,
-  "source_url": "https://euobserver.com/253205/despite-eu-watermarking-rule-ai-firms-struggle-to-recognise-their-own-creations/",
-  "source_title": null,
-  "publisher": "Euobserver",
-  "permalink": "https://presentofai.com/e/50234"
  },
  {
   "id": 50220,
@@ -8594,20 +8608,6 @@
   "source_title": null,
   "publisher": "Anadolu Ajansı",
   "permalink": "https://presentofai.com/e/46510"
- },
- {
-  "id": 46504,
-  "event_date": "2026-11-20",
-  "realm": "terrestrial",
-  "title": "EU Digital Omnibus AI Act amendment enters into force",
-  "summary": "Regulation (EU) 2026/1744, the Digital Omnibus amendment to the EU AI Act, entered into force on 27 July 2026, materially changing compliance obligations for businesses operating under the original 2024 AI Act.",
-  "actor": "European Union",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://www.legal500.com/intelligence/switzerland/corporate-commercial-law/the-eu-ai-act-after-the-digital-omnibus-what-has-changed-for-businesses",
-  "source_title": null,
-  "publisher": "Legal500",
-  "permalink": "https://presentofai.com/e/46504"
  },
  {
   "id": 46490,
@@ -19855,8 +19855,8 @@
   "id": 38683,
   "event_date": "2026-10-30",
   "realm": "terrestrial",
-  "title": "Foxconn & Nvidia showcase 8-week AI factory deployment at HHTD26",
-  "summary": "At Hon Hai Tech Day 2026, Foxconn and Nvidia jointly demonstrated their AI infrastructure collaboration including the DSX Pod Compute Container and Foxconn-manufactured Spectrum-X co-packaged optics switch, targeting an eight-week full AI factory deployment timeline.",
+  "title": "Foxconn and Nvidia showcase AI infrastructure collaboration at HHTD26",
+  "summary": "At Hon Hai Tech Day 2026 on October 30, Foxconn and Nvidia showcased their latest collaboration in AI infrastructure, including Nvidia's newly unveiled DSX Pod Compute Container and the Spectrum-X co-packaged optics switch.",
   "actor": "Foxconn",
   "ticker": null,
   "materiality": 65,
@@ -21166,20 +21166,6 @@
   "source_title": null,
   "publisher": "Forbes",
   "permalink": "https://presentofai.com/e/38754"
- },
- {
-  "id": 38728,
-  "event_date": "2026-10-27",
-  "realm": "terrestrial",
-  "title": "UK Space Agency Publishes 10-Year AI Roadmap for Space",
-  "summary": "The UK Space Agency released its Artificial Intelligence Roadmap for Space on October 27, 2026, setting strategic AI priorities for 2026-2036 and positioning trusted autonomy as a national competitive advantage.",
-  "actor": "UK Space Agency",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://newspaceeconomy.ca/2026/10/29/can-the-uks-ai-roadmap-for-space-turn-trusted-autonomy-into-a-competitive-advantage/",
-  "source_title": null,
-  "publisher": "Newspaceeconomy",
-  "permalink": "https://presentofai.com/e/38728"
  },
  {
   "id": 38452,
@@ -46030,20 +46016,6 @@
   "source_title": null,
   "publisher": "Drive Tesla Canada",
   "permalink": "https://presentofai.com/e/18606"
- },
- {
-  "id": 18445,
-  "event_date": "2026-08-29",
-  "realm": "terrestrial",
-  "title": "Zoox Launches Driverless Robotaxi Service for Select San Francisco Riders",
-  "summary": "Zoox began allowing select San Francisco users to hail its driverless vehicles through a 'Zoox Explorers' waitlist program, offering free rides in neighborhoods including SoMa and the Mission and Design districts. The Amazon-owned company hopes to remove the waitlist entirely in 2026, marking its entry into the same market as Alphabet's Waymo.",
-  "actor": "Zoox",
-  "ticker": null,
-  "materiality": 82,
-  "source_url": "https://www.cnbc.com/2025/11/18/zoox-begins-offering-robotaxi-rides-in-san-francisco-t.html",
-  "source_title": null,
-  "publisher": "Barchart.com",
-  "permalink": "https://presentofai.com/e/18445"
  },
  {
   "id": 18424,
