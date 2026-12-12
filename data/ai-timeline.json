@@ -1,5 +1,19 @@
 [
  {
+  "id": 50881,
+  "event_date": "2026-12-12",
+  "realm": "space",
+  "title": "NVIDIA & SpaceX Launch Orbital AI Data Center Initiative",
+  "summary": "NVIDIA has partnered with SpaceX to develop orbital data centers under the 'NVIDIA Space Computing' initiative, aiming to bring AI compute infrastructure beyond Earth using SpaceX's solar-powered satellite platforms.",
+  "actor": "NVIDIA",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.facebook.com/techworm.in/posts/-nvidia-and-spacex-are-working-to-bring-ai-data-centers-into-spacenvidia-has-par/1479508191000433/",
+  "source_title": null,
+  "publisher": "Facebook",
+  "permalink": "https://presentofai.com/e/50881"
+ },
+ {
   "id": 50864,
   "event_date": "2026-12-12",
   "realm": "terrestrial",
@@ -34248,7 +34262,7 @@
   "event_date": "2026-09-29",
   "realm": "space",
   "title": "First Programmable Quantum Photonic Processor Operated in Orbit",
-  "summary": "University of Vienna researchers demonstrated the first in-orbit operation of a programmable quantum photonic processor aboard a nanosatellite ~317 miles above Earth, performing two-photon quantum interference and programmable matrix execution, transitioning spaceborne quantum hardware from communication to active on-board edge processing.",
+  "summary": "A research team led by the University of Vienna demonstrated the first in-orbit operation of a programmable quantum photonic processor aboard a 3U nanosatellite at 510 km altitude, achieving two-photon Hong-Ou-Mandel interference with a visibility of 0.908 and programmable 3x3 matrix execution, transitioning spaceborne quantum hardware from communication to active on-board edge processing.",
   "actor": "University of Vienna",
   "ticker": null,
   "materiality": 78,
