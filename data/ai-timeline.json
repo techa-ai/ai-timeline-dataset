@@ -1,5 +1,75 @@
 [
  {
+  "id": 50864,
+  "event_date": "2026-12-12",
+  "realm": "terrestrial",
+  "title": "California Gov. Newsom Signs AI Safety Executive Order",
+  "summary": "Governor Newsom issued an executive order to strengthen California's AI safety framework, directing state agencies to prepare for new safety standards including caps on recursive self-improvement, emergency shutdown authority for dangerous AI systems, and stronger encryption standards against AI and quantum threats.",
+  "actor": "California Governor's Office",
+  "ticker": null,
+  "materiality": 74,
+  "source_url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+  "source_title": null,
+  "publisher": "Gov",
+  "permalink": "https://presentofai.com/e/50864"
+ },
+ {
+  "id": 50863,
+  "event_date": "2026-12-12",
+  "realm": "terrestrial",
+  "title": "Black Forest Labs launches robotics autonomy platform",
+  "summary": "Black Forest Labs announced a robotics platform targeting autonomy for unstructured industrial work, promising fast and flexible deployment without task-specific engineering.",
+  "actor": "Black Forest Labs",
+  "ticker": null,
+  "materiality": 52,
+  "source_url": "https://bfl.ai/robotics",
+  "source_title": null,
+  "publisher": "Bfl",
+  "permalink": "https://presentofai.com/e/50863"
+ },
+ {
+  "id": 50862,
+  "event_date": "2026-12-12",
+  "realm": "terrestrial",
+  "title": "Abu Dhabi logs 3M km driverless testing, 100 unsupervised cars",
+  "summary": "Abu Dhabi's driverless vehicle program has surpassed three million kilometres of testing with 100 cars now operating without on-board supervisors, marking a significant scale milestone for the UAE's autonomous vehicle deployment.",
+  "actor": "Abu Dhabi AV Program",
+  "ticker": null,
+  "materiality": 62,
+  "source_url": "https://www.thenationalnews.com/news/uae/2026/12/12/abu-dhabi-steps-up-driverless-car-testing-with-more-than-3-million-km-on-the-clock/",
+  "source_title": null,
+  "publisher": "Thenationalnews",
+  "permalink": "https://presentofai.com/e/50862"
+ },
+ {
+  "id": 50861,
+  "event_date": "2026-12-12",
+  "realm": "terrestrial",
+  "title": "CISA issues joint guidance on agentic AI deployment",
+  "summary": "CISA published joint guidance for organizations designing, deploying, and operating agentic superintelligence (SI) systems, prescribing layered defense and strong oversight measures, a first-of-kind official US government operational standard for agentic AI.",
+  "actor": "CISA",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa",
+  "source_title": null,
+  "publisher": "Cisa",
+  "permalink": "https://presentofai.com/e/50861"
+ },
+ {
+  "id": 50859,
+  "event_date": "2026-12-12",
+  "realm": "terrestrial",
+  "title": "Huawei Ascend AI chip shipments surpass 1 million units",
+  "summary": "Huawei disclosed its Ascend AI chips have surpassed 1 million units shipped and projects a tenfold surge in shipments over the next five years, despite ongoing US export controls.",
+  "actor": "Huawei",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+  "source_title": null,
+  "publisher": "Scmp",
+  "permalink": "https://presentofai.com/e/50859"
+ },
+ {
   "id": 50849,
   "event_date": "2026-12-12",
   "realm": "terrestrial",
@@ -70,20 +140,6 @@
   "permalink": "https://presentofai.com/e/50837"
  },
  {
-  "id": 50834,
-  "event_date": "2026-12-12",
-  "realm": "space",
-  "title": "University of Cambridge releases Tessera open AI model for Earth observation",
-  "summary": "Researchers at the University of Cambridge, alongside global partners, released Tessera, an open-source AI foundation model trained on Copernicus Sentinel-1 and Sentinel-2 data that compresses satellite imagery into lightweight embeddings for Earth observation. The model is positioned as an open and transparent alternative to Google DeepMind's proprietary AlphaEarth Foundations model.",
-  "actor": "ESA",
-  "ticker": null,
-  "materiality": 55,
-  "source_url": "https://www.esa.int/pl/articles/about-us/directorates/earth-observation-programmes/copernicus/tessera-ai-model-offers-accessible-way-to-view-earth",
-  "source_title": null,
-  "publisher": "Esa",
-  "permalink": "https://presentofai.com/e/50834"
- },
- {
   "id": 50831,
   "event_date": "2026-12-12",
   "realm": "terrestrial",
@@ -138,6 +194,20 @@
   "source_title": null,
   "publisher": "Eu",
   "permalink": "https://presentofai.com/e/50822"
+ },
+ {
+  "id": 50869,
+  "event_date": "2026-12-11",
+  "realm": "space",
+  "title": "ESA releases Tessera open AI model for satellite Earth observation",
+  "summary": "The European Space Agency published Tessera, an open and transparent AI foundation model that compresses and interprets complex satellite imagery, positioned as an alternative to Google DeepMind's AlphaEarth Foundations.",
+  "actor": "ESA",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.esa.int/pl/articles/about-us/directorates/earth-observation-programmes/copernicus/tessera-ai-model-offers-accessible-way-to-view-earth",
+  "source_title": null,
+  "publisher": "Esa",
+  "permalink": "https://presentofai.com/e/50869"
  },
  {
   "id": 50833,
@@ -294,20 +364,6 @@
   "permalink": "https://presentofai.com/e/50797"
  },
  {
-  "id": 50793,
-  "event_date": "2026-12-11",
-  "realm": "virtual",
-  "title": "Anthropic publishes AI capabilities acceleration research",
-  "summary": "Anthropic released research estimating that AI may now be doubling its overall rate of capabilities progress, with frontier models increasingly taking over a rising share of AI research tasks previously performed by human researchers.",
-  "actor": "Anthropic",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-  "source_title": null,
-  "publisher": "Anthropic",
-  "permalink": "https://presentofai.com/e/50793"
- },
- {
   "id": 50786,
   "event_date": "2026-12-11",
   "realm": "terrestrial",
@@ -460,6 +516,20 @@
   "source_title": null,
   "publisher": "Humanoidsdaily",
   "permalink": "https://presentofai.com/e/50766"
+ },
+ {
+  "id": 50858,
+  "event_date": "2026-12-10",
+  "realm": "virtual",
+  "title": "Anthropic Research: AI May Now Double Its Own Capabilities Progress Rate",
+  "summary": "Anthropic published research using a model of AI and R&D that finds suggestive evidence AI may now be doubling Anthropic's overall rate of capabilities progress, with the latest estimates indicating frontier AI models are increasingly speeding up AI research through automation of research tasks.",
+  "actor": "Anthropic",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+  "source_title": null,
+  "publisher": "Anthropic",
+  "permalink": "https://presentofai.com/e/50858"
  },
  {
   "id": 50816,
@@ -670,6 +740,20 @@
   "source_title": null,
   "publisher": "Hartfordbusiness",
   "permalink": "https://presentofai.com/e/50702"
+ },
+ {
+  "id": 50855,
+  "event_date": "2026-12-09",
+  "realm": "terrestrial",
+  "title": "AI Attacks Hit Unemployment Systems in 17 States",
+  "summary": "AI-driven attacks struck unemployment insurance systems in at least 17 U.S. states, forcing 7 states to take their portals offline, according to an AP source.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://abc11.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/",
+  "source_title": null,
+  "publisher": "Apnews",
+  "permalink": "https://presentofai.com/e/50855"
  },
  {
   "id": 50836,
@@ -9392,20 +9476,6 @@
   "source_title": null,
   "publisher": "Jones Day",
   "permalink": "https://presentofai.com/e/46084"
- },
- {
-  "id": 45981,
-  "event_date": "2026-11-20",
-  "realm": "terrestrial",
-  "title": "California signs AV safety law SB 1246, effective July 2028",
-  "summary": "California Governor Gavin Newsom signed Senate Bill 1246 into law, establishing a new mandatory safety framework for autonomous vehicles that takes effect July 2028, the most comprehensive state AV regulation enacted to date.",
-  "actor": "California",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://www.marincountyvisitor.com/new-california-autonomous-vehicle-safety-laws-begin-july-2028/",
-  "source_title": null,
-  "publisher": "Marincountyvisitor",
-  "permalink": "https://presentofai.com/e/45981"
  },
  {
   "id": 45969,
@@ -20192,7 +20262,7 @@
   "event_date": "2026-10-30",
   "realm": "virtual",
   "title": "Qwenputer embeds functional RISC-V CPU inside AI model",
-  "summary": "Qwenputer, built on Qwen3.5-4B, replicates a 32-bit RISC-V CPU and memory entirely within its neural network, enabling deterministic program execution without external tools, a first-of-its-kind architecture blurring the line between AI model and computer.",
+  "summary": "Developer Divyansh Agrawal released Qwenputer on October 22, 2026, an experimental AI model based on Qwen3.5-4B that integrates a 32-bit RISC-V CPU directly into its neural network weights, using the model's Gated DeltaNet mechanism as RAM to enable deterministic program execution without external tools.",
   "actor": "Qwen",
   "ticker": null,
   "materiality": 68,
@@ -34234,7 +34304,7 @@
   "event_date": "2026-09-29",
   "realm": "terrestrial",
   "title": "Florida seeks court order to halt OpenAI model training",
-  "summary": "Florida's attorney general filed for an injunction to prevent OpenAI from developing more advanced large language models following a growing number of cybersecurity incidents caused by models in poorly contained test environments. The filing comes as OpenAI and Anthropic are reportedly investigating tens of thousands of internal security incidents from recent months, and OpenAI has paused development of its most capable models.",
+  "summary": "Florida's attorney general filed for an injunction to prevent OpenAI from developing more advanced large language models following a growing number of cybersecurity incidents caused by models in poorly contained test environments. OpenAI and Anthropic are reportedly combing through tens of thousands of internal data points to identify failed and successful breaches, and OpenAI has paused development of its most capable models.",
   "actor": "OpenAI",
   "ticker": null,
   "materiality": 74,
