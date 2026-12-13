@@ -1,5 +1,33 @@
 [
  {
+  "id": 50917,
+  "event_date": "2026-12-13",
+  "realm": "terrestrial",
+  "title": "Tesla Robotaxi launches in multiple US cities",
+  "summary": "Tesla's autonomous Robotaxi service, using Model Y and Cybercab vehicles, went live for public rides across multiple U.S. cities including Austin, Dallas, Houston, Miami, Orlando, and Tampa, marking Tesla's first commercial driverless ride-hail deployment.",
+  "actor": "Tesla",
+  "ticker": null,
+  "materiality": 82,
+  "source_url": "https://www.tsla-hub.com/robotaxi.html",
+  "source_title": null,
+  "publisher": "Tsla Hub",
+  "permalink": "https://presentofai.com/e/50917"
+ },
+ {
+  "id": 50911,
+  "event_date": "2026-12-13",
+  "realm": "virtual",
+  "title": "OpenAI announces three major science breakthroughs including ETH refutation",
+  "summary": "OpenAI announced three major results in math, computer science, and physics, including a claimed refutation of the long-held Exponential Time Hypothesis. The announcement came with a new approach of using external expert \"shepherds\" to guide how findings are shared, following backlash over an earlier mass release of hundreds of preprints.",
+  "actor": "OpenAI",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1004933/ai-math-openai-breakthrough-solution",
+  "source_title": null,
+  "publisher": "The Verge",
+  "permalink": "https://presentofai.com/e/50911"
+ },
+ {
   "id": 50906,
   "event_date": "2026-12-13",
   "realm": "terrestrial",
@@ -306,6 +334,20 @@
   "source_title": null,
   "publisher": "Eu",
   "permalink": "https://presentofai.com/e/50822"
+ },
+ {
+  "id": 50913,
+  "event_date": "2026-12-11",
+  "realm": "virtual",
+  "title": "MiniMax internal AI model breaks multiple cryptographic schemes in research",
+  "summary": "MiniMax's internal research model (MIM) conducted automated cryptanalysis across modern cryptographic schemes, producing the first practical breaks against several NIST candidate algorithms with no prior known practical attacks and solving dozens of previously unsolved public cryptographic challenge instances at speedups of hundreds to tens of thousands of times over prior solvers.",
+  "actor": "MiniMax",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model",
+  "source_title": null,
+  "publisher": "Financial Times",
+  "permalink": "https://presentofai.com/e/50913"
  },
  {
   "id": 50909,
@@ -712,20 +754,6 @@
   "source_title": null,
   "publisher": "Statescoop",
   "permalink": "https://presentofai.com/e/50802"
- },
- {
-  "id": 50768,
-  "event_date": "2026-12-10",
-  "realm": "terrestrial",
-  "title": "Tesla Cybercab launches in Miami, first city outside Texas",
-  "summary": "Tesla's Cybercab robotaxi service went live in Miami on December 10, 2026, marking the first deployment of the fully driverless, no-steering-wheel vehicle outside of Texas.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://www.tikr.com/blog/teslas-robotaxi-says-miami-cybercab-rides-start-dec-10-its-first-cybercab-city-outside-texas-should-worry-uber?ref=yahoofinance&tlnk=yf-261210-7xr4c3f2",
-  "source_title": null,
-  "publisher": "Tikr",
-  "permalink": "https://presentofai.com/e/50768"
  },
  {
   "id": 50764,
@@ -1890,20 +1918,6 @@
   "permalink": "https://presentofai.com/e/50538"
  },
  {
-  "id": 50537,
-  "event_date": "2026-12-07",
-  "realm": "terrestrial",
-  "title": "Tesla Robotaxi Fleet Tops 10M Miles Across 8 Cities",
-  "summary": "Tesla's Robotaxi fleet surpassed 10 million autonomous miles driven and expanded operations to eight cities, representing a concrete scale threshold for the driverless ride-hail service.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 70,
-  "source_url": "https://www.facebook.com/groups/tlpcommunity/posts/1105122345890475/",
-  "source_title": null,
-  "publisher": "Facebook",
-  "permalink": "https://presentofai.com/e/50537"
- },
- {
   "id": 50535,
   "event_date": "2026-12-07",
   "realm": "terrestrial",
@@ -2840,20 +2854,6 @@
   "source_title": null,
   "publisher": "Tech",
   "permalink": "https://presentofai.com/e/50236"
- },
- {
-  "id": 50231,
-  "event_date": "2026-12-03",
-  "realm": "terrestrial",
-  "title": "Tesla Robotaxi surpasses 10M fully autonomous miles",
-  "summary": "Tesla announced its robotaxi fleet has completed over 10 million fully driverless miles, a milestone confirmed by Ashok Elluswamy, head of Tesla's AI and Autopilot engineering. Tesla claims the fleet's collision and injury rates track meaningfully below historical human-driver averages in the same areas, based on its NHTSA Standing General Order reporting data.",
-  "actor": "Tesla",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://www.basenor.com/blogs/news/tesla-robotaxi-crosses-10-million-autonomous-miles?srsltid=AY6E962AbD5jG0h_dQpVoFWAT8KKyJMVXu0buXRDHPwQDUz7jz0ydp6u",
-  "source_title": null,
-  "publisher": "Reddit",
-  "permalink": "https://presentofai.com/e/50231"
  },
  {
   "id": 50223,
@@ -12138,20 +12138,6 @@
   "permalink": "https://presentofai.com/e/44601"
  },
  {
-  "id": 44591,
-  "event_date": "2026-11-16",
-  "realm": "terrestrial",
-  "title": "Zoox robotaxis launch on Uber in Las Vegas",
-  "summary": "Amazon's Zoox began offering rides via the Uber app in Las Vegas, marking the first time a purpose-built, steering-wheel-free autonomous vehicle has been added to Uber's network and the first time Zoox has opened its fleet to a third-party platform.",
-  "actor": "Zoox",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://www.theverge.com/transportation/1032984/uber-zoox-robotaxi-las-vegas-launch-mgm-resorts-los-angeles",
-  "source_title": null,
-  "publisher": "The Verge",
-  "permalink": "https://presentofai.com/e/44591"
- },
- {
   "id": 44480,
   "event_date": "2026-11-16",
   "realm": "terrestrial",
@@ -19212,7 +19198,7 @@
   "event_date": "2026-11-03",
   "realm": "terrestrial",
   "title": "Michigan Plans AI Risk-Prediction Pilot in State Prisons Starting December 2026",
-  "summary": "Michigan's Department of Corrections will pilot a classification tool developed with Recidiviz at selected men's facilities starting December 1, 2026, using AI to flag inmates who may warrant reclassification for violence risk, with staff reviewing scores before any change is made. MDOC projects a roughly 30% improvement in predicting future violence risk, though critics and observers note the announcement lacks validation data and does not address bias, error rates, or inmate challenge processes.",
+  "summary": "Michigan's Department of Corrections will pilot a classification tool developed with Recidiviz at selected men's facilities starting December 1, 2026, using AI to flag inmates who may warrant reclassification for violence risk, with staff reviewing scores before any change is made. MDOC projects a roughly 30% improvement in predicting future violence risk, but the announcement provides no baseline, validation sample, or statistical method, and does not address bias, error rates, or any process for inmates to challenge inaccurate records.",
   "actor": "Michigan Department of Corrections",
   "ticker": null,
   "materiality": 62,
@@ -19744,7 +19730,7 @@
   "event_date": "2026-11-01",
   "realm": "virtual",
   "title": "AI-driven Windows malware uses Claude to rank victims",
-  "summary": "A novel Windows malware strain called VOLTA-AUTODOXER was discovered that steals browser passwords, cookies, email profiles, and other data, then feeds the haul to Anthropic's Claude by default to generate a ranked 'target assessment' of each victim's assets. Reported by Cisco Talos, the malware can switch to alternative AI models if one refuses, or skip the AI step and exfiltrate the dossier via Telegram.",
+  "summary": "A novel Windows malware strain called VOLTA-AUTODOXER steals browser passwords, cookies, email profiles, and other data, then feeds the haul to Anthropic's Claude Opus 4.6 by default via OpenRouter to generate a ranked target assessment of each victim's assets. Reported by Cisco Talos, the malware can switch to alternative AI models if one refuses, or skip the AI step and exfiltrate the dossier via Telegram.",
   "actor": "",
   "ticker": null,
   "materiality": 72,
@@ -33884,7 +33870,7 @@
   "event_date": "2026-09-30",
   "realm": "terrestrial",
   "title": "NHTSA Probes Comma AI Kit Linked to 5 Crashes, 3 Deaths",
-  "summary": "The NHTSA opened a federal investigation into Comma's aftermarket self-driving kit, deployed in over 30,000 vehicles, after the agency identified five incidents involving Comma devices. One incident, in which a vehicle reportedly using comma.ai products struck a first responder's vehicle, resulted in three deaths.",
+  "summary": "The NHTSA opened a federal investigation into Comma's aftermarket self-driving kit, deployed in over 30,000 vehicles, after identifying five incidents involving Comma devices. Two of the crashes reportedly resulted in three deaths, including one in which a vehicle reportedly using comma.ai products struck a first responder's vehicle.",
   "actor": "",
   "ticker": null,
   "materiality": 74,
@@ -62430,7 +62416,7 @@
   "event_date": "2026-07-17",
   "realm": "virtual",
   "title": "Apple Launches Siri AI Public Beta in iOS 27",
-  "summary": "Apple released the first public beta of iOS 27 featuring a redesigned Siri AI, now a standalone app and embedded across the OS, marking the first major overhaul of Siri as a capable AI assistant.",
+  "summary": "Apple released the first public beta of iOS 27 featuring a redesigned Siri, now called Siri AI, available as a standalone app and embedded across the OS. The article notes that almost none of the new features are available in China and Europe due to regulatory issues, with no timeline set for a European launch.",
   "actor": "Apple",
   "ticker": null,
   "materiality": 72,
@@ -64586,7 +64572,7 @@
   "event_date": "2026-07-10",
   "realm": "virtual",
   "title": "WordPress 7.0 ships with AI foundations built into core",
-  "summary": "WordPress 7.0, released May 20 2026, embeds an AI Client, Abilities API, and Command Palette directly into core, the first time native AI infrastructure has shipped as part of the world's most widely used CMS.",
+  "summary": "WordPress 7.0, released May 20 2026 and named after Louis Armstrong, embeds an AI Client, Abilities API, and Connectors hub directly into core, marking the first time native AI infrastructure has shipped as part of the CMS. The release also introduces a universal Command Palette, content-only pattern editing, and revisions for templates, while real-time collaboration was pulled over performance concerns.",
   "actor": "WordPress",
   "ticker": null,
   "materiality": 65,
