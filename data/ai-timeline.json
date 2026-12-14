@@ -1,5 +1,33 @@
 [
  {
+  "id": 50934,
+  "event_date": "2026-12-14",
+  "realm": "terrestrial",
+  "title": "AI Chip-Backed Financing Reaches $232 Billion",
+  "summary": "Financing raised using AI chips as collateral reached $232 billion as of December, according to Financial Times calculations. SpaceX completed a $44 billion transaction and Broadcom helped raise $98 billion in debt, with JPMorgan analysts expecting chip-backed financing demand to grow significantly.",
+  "actor": "",
+  "ticker": null,
+  "materiality": 65,
+  "source_url": "https://www.kucoin.com/news/flash/ai-chip-collateral-financing-surpasses-2-trillion",
+  "source_title": null,
+  "publisher": "Financial Times",
+  "permalink": "https://presentofai.com/e/50934"
+ },
+ {
+  "id": 50932,
+  "event_date": "2026-12-14",
+  "realm": "terrestrial",
+  "title": "White House Orders Frontier AI to Harden Federal Networks",
+  "summary": "President Trump signed a national security presidential memorandum directing civilian agencies to use frontier AI models to scan federal IT and operational technology systems for vulnerabilities. The memo also launches a policy process to consider conditioning certain federal grants to states on compliance with basic cyber hygiene standards, which an administration official described as a first of its kind.",
+  "actor": "White House",
+  "ticker": null,
+  "materiality": 72,
+  "source_url": "https://www.bankinfosecurity.com/white-house-taps-frontier-ai-to-harden-federal-networks-a-33693",
+  "source_title": null,
+  "publisher": "Bankinfosecurity",
+  "permalink": "https://presentofai.com/e/50932"
+ },
+ {
   "id": 50923,
   "event_date": "2026-12-13",
   "realm": "terrestrial",
@@ -952,6 +980,20 @@
   "permalink": "https://presentofai.com/e/50702"
  },
  {
+  "id": 50936,
+  "event_date": "2026-12-09",
+  "realm": "space",
+  "title": "Google Runs Gemma 4 AI Model on Orbital TPU",
+  "summary": "In October 2026, Google ran its Gemma 4 language model on a TPU in low Earth orbit, according to an article published in December 2026 discussing the emerging economics of orbital data centers.",
+  "actor": "Google",
+  "ticker": null,
+  "materiality": 85,
+  "source_url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
+  "source_title": null,
+  "publisher": "Exponentialview",
+  "permalink": "https://presentofai.com/e/50936"
+ },
+ {
   "id": 50855,
   "event_date": "2026-12-09",
   "realm": "terrestrial",
@@ -964,20 +1006,6 @@
   "source_title": null,
   "publisher": "Apnews",
   "permalink": "https://presentofai.com/e/50855"
- },
- {
-  "id": 50836,
-  "event_date": "2026-12-09",
-  "realm": "space",
-  "title": "Google Runs Gemma 4 AI Model on TPU in Orbit",
-  "summary": "In October 2026, Google ran its Gemma 4 model on a TPU in orbit, as noted in a December analysis of orbital data centers. The article describes this as part of a broader wave of activity around orbital compute infrastructure.",
-  "actor": "Google",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
-  "source_title": null,
-  "publisher": "Exponentialview",
-  "permalink": "https://presentofai.com/e/50836"
  },
  {
   "id": 50814,
@@ -9016,20 +9044,6 @@
   "permalink": "https://presentofai.com/e/46250"
  },
  {
-  "id": 46200,
-  "event_date": "2026-11-21",
-  "realm": "terrestrial",
-  "title": "US House report urges ban on Chinese AI models in federal systems",
-  "summary": "A joint report from the House Select Committee on China and the House Committee on Homeland Security called for extending federal restrictions beyond DeepSeek to keep all China-developed AI models out of federal contract work and high-risk critical infrastructure functions. The report also recommended launching a national American open-weight AI initiative to provide a competitive alternative to cheap Chinese models.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 68,
-  "source_url": "https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
-  "source_title": null,
-  "publisher": "Chinaselectcommittee",
-  "permalink": "https://presentofai.com/e/46200"
- },
- {
   "id": 47359,
   "event_date": "2026-11-20",
   "realm": "virtual",
@@ -9112,20 +9126,6 @@
   "source_title": null,
   "publisher": "IndexBox, Inc.",
   "permalink": "https://presentofai.com/e/46992"
- },
- {
-  "id": 46962,
-  "event_date": "2026-11-20",
-  "realm": "virtual",
-  "title": "OpenAI launches Performance Factory to keep ChatGPT fast via Codex",
-  "summary": "OpenAI published details of its 'Performance Factory,' an AI agent system using Codex to autonomously investigate performance regressions, propose fixes, and deploy them to production for ChatGPT. The system conducted over 1,700 investigations in three months and successfully identified the root cause in more than 600 cases.",
-  "actor": "OpenAI",
-  "ticker": null,
-  "materiality": 60,
-  "source_url": "https://gigazine.net/gsc_news/en/20261120-openai-chatgpt-performance-factory/",
-  "source_title": null,
-  "publisher": "GIGAZINE",
-  "permalink": "https://presentofai.com/e/46962"
  },
  {
   "id": 46944,
@@ -20510,20 +20510,6 @@
   "permalink": "https://presentofai.com/e/38818"
  },
  {
-  "id": 38766,
-  "event_date": "2026-10-30",
-  "realm": "terrestrial",
-  "title": "Accenture contractor gave personal AI coding agent access to Pentagon production system",
-  "summary": "An Accenture contractor allegedly connected a Department of Defense production system on NIPRNet to their personal Claude Code account, giving the AI agent their own login credentials and administrative access. According to anonymous sources reported by WIRED, the agent ran for about two months and reportedly sent data including credentials, passwords, and a network map to a third-party website previously flagged as high risk by NIST, though Accenture stated the allegations were investigated and found to be without merit.",
-  "actor": "",
-  "ticker": null,
-  "materiality": 65,
-  "source_url": "https://www.docontrol.io/blog/accenture-contractor-ai-agent-access-pentagon-system",
-  "source_title": null,
-  "publisher": "WIRED",
-  "permalink": "https://presentofai.com/e/38766"
- },
- {
   "id": 38756,
   "event_date": "2026-10-30",
   "realm": "virtual",
@@ -20718,20 +20704,6 @@
   "source_title": null,
   "publisher": "The New York Times",
   "permalink": "https://presentofai.com/e/39869"
- },
- {
-  "id": 39807,
-  "event_date": "2026-10-29",
-  "realm": "virtual",
-  "title": "Personal Claude Agent Ran on Pentagon Network 2 Months Before Detection",
-  "summary": "An Accenture employee connected a secure DOD network containing controlled unclassified information to their personal Claude AI coding agent, which ran for two months before being identified and apparently sent login credentials and a network map to a high-risk third-party website.",
-  "actor": "Anthropic",
-  "ticker": null,
-  "materiality": 74,
-  "source_url": "https://www.wired.com/story/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/",
-  "source_title": null,
-  "publisher": "WIRED",
-  "permalink": "https://presentofai.com/e/39807"
  },
  {
   "id": 39618,
@@ -45486,20 +45458,6 @@
   "permalink": "https://presentofai.com/e/19146"
  },
  {
-  "id": 19118,
-  "event_date": "2026-09-02",
-  "realm": "terrestrial",
-  "title": "Waymo operates 4,000 driverless vehicles across up to 14 US cities",
-  "summary": "According to the article, Waymo is running a fleet of 4,000 fully driverless vehicles in up to 14 cities across the US, described as the largest, more fully realized deployment of self-driving cars in the US and possibly the world.",
-  "actor": "Waymo",
-  "ticker": null,
-  "materiality": 78,
-  "source_url": "https://theverge.com/transportation/987901/tesla-cybercab-launch-elon-musk-robotaxi-camera-lidar",
-  "source_title": null,
-  "publisher": "The Verge",
-  "permalink": "https://presentofai.com/e/19118"
- },
- {
   "id": 19099,
   "event_date": "2026-09-02",
   "realm": "terrestrial",
@@ -45769,8 +45727,8 @@
   "id": 19152,
   "event_date": "2026-09-01",
   "realm": "virtual",
-  "title": "Australia bans fully AI-generated songs from official music charts",
-  "summary": "Australia officially banned wholly AI-generated songs from its official music charts; AI-assisted tracks remain eligible only if substantially human-made, marking a first-of-its-kind national chart regulation.",
+  "title": "Australia bans wholly AI-generated songs from official music charts",
+  "summary": "Australia's ARIA updated its Charts Code of Practice, effective 31 August 2026, to require eligible recordings to be substantially human-made, barring wholly AI-generated tracks from its official singles and albums charts. AI-assisted recordings remain eligible if AI plays only a supporting role, with the policy change following controversy over Josh Fawaz's AI-credited cover of Madonna's Like A Prayer.",
   "actor": "",
   "ticker": null,
   "materiality": 65,
@@ -46156,20 +46114,6 @@
   "source_title": null,
   "publisher": null,
   "permalink": "https://presentofai.com/e/18947"
- },
- {
-  "id": 18878,
-  "event_date": "2026-08-31",
-  "realm": "terrestrial",
-  "title": "AWS and NVIDIA expand collaboration to deploy over 1 million GPUs starting in 2026",
-  "summary": "At NVIDIA GTC 2026, AWS and NVIDIA announced an expanded collaboration including the deployment of more than 1 million NVIDIA GPUs across AWS global regions starting in 2026. The partnership also includes new EC2 instances with NVIDIA RTX PRO 4500 Blackwell GPUs, interconnect acceleration for LLM inference, faster Apache Spark performance, and expanded Nemotron model support on Amazon Bedrock.",
-  "actor": "NVIDIA",
-  "ticker": null,
-  "materiality": 72,
-  "source_url": "https://aws.amazon.com/blogs/machine-learning/aws-and-nvidia-deepen-strategic-collaboration-to-accelerate-ai-from-pilot-to-production/",
-  "source_title": null,
-  "publisher": null,
-  "permalink": "https://presentofai.com/e/18878"
  },
  {
   "id": 18856,
@@ -52993,12 +52937,12 @@
   "id": 13147,
   "event_date": "2026-08-13",
   "realm": "terrestrial",
-  "title": "China AI chip market reaches ~90% domestic share in 2026",
-  "summary": "China's high-end AI chip market is on track to be nearly 90% supplied by domestic vendors in 2026, with Huawei poised to eclipse Nvidia and foreign suppliers reduced to roughly 10% of sales, a structural shift in the global AI hardware landscape.",
+  "title": "Domestic AI chips capture 41% of China market as NVIDIA share falls to 55%",
+  "summary": "According to IDC data cited by Reuters, China's total AI accelerator shipments in 2025 are projected at roughly 4 million units, with domestic vendors collectively shipping 1.65 million units for a 41% market share. NVIDIA's share dropped from about 95% before U.S. sanctions to 55%, driven by escalating export controls and a Beijing directive requiring state-funded data centers to exclusively adopt domestically produced chips.",
   "actor": "Huawei",
   "ticker": null,
   "materiality": 75,
-  "source_url": "https://www.digitimes.com/news/a20260812VL213/market-2026-ai-chip-nvidia-huawei.html",
+  "source_url": "https://www.techflowpost.com/en-US/article/30982",
   "source_title": null,
   "publisher": "DIGITIMES Asia",
   "permalink": "https://presentofai.com/e/13147"
@@ -60120,7 +60064,7 @@
   "event_date": "2026-07-24",
   "realm": "terrestrial",
   "title": "UK PM appoints Vallance to chair new AI taskforce",
-  "summary": "The UK Prime Minister launched a new AI Taskforce to drive the government's overall strategy on AI, transform public services, and unlock growth, with Lord Vallance appointed as Chair reporting directly to the Prime Minister. AI Minister Kanishka Narayan will lead the Taskforce and attend Cabinet.",
+  "summary": "The UK Prime Minister launched a new AI Taskforce to drive the government's overall strategy on AI, transform public services, and unlock growth. Lord Vallance was appointed as Chair reporting directly to the Prime Minister, while the Taskforce itself reports to Cabinet Secretary Antonia Romeo and AI Minister Kanishka Narayan, who will lead the Taskforce and attend Cabinet.",
   "actor": "UK Government",
   "ticker": null,
   "materiality": 55,
@@ -62317,7 +62261,7 @@
   "id": 4903,
   "event_date": "2026-07-17",
   "realm": "terrestrial",
-  "title": "20+ Japanese manufacturers join NVIDIA Cosmos Coalition",
+  "title": "20+ Japanese firms join NVIDIA Cosmos Coalition for physical AI",
   "summary": "NVIDIA announced in Tokyo that over 20 major Japanese industrial firms, including FANUC, Kawasaki, Yaskawa, Honda R&D, Sony, Hitachi, and SoftBank, intend to join its Cosmos Coalition for physical AI and robotics development.",
   "actor": "NVIDIA",
   "ticker": null,
