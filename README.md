@@ -31,7 +31,7 @@ An open, dated, source-linked record of what artificial intelligence actually
 did between July 2025 and today. Every row is a single real-world event with a
 primary source attached.
 
-**5,329 events · 1,414 distinct publishers · 2025-07-01 to 2026-12-17**
+**5,329 events · 1,415 distinct publishers · 2025-07-01 to 2026-12-18**
 
 Maintained by [Present of AI](https://presentofai.com), a daily AI news site.
 Updated as the timeline grows.
