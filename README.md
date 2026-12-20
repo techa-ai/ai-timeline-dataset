@@ -31,7 +31,9 @@ An open, dated, source-linked record of what artificial intelligence actually
 did between July 2025 and today. Every row is a single real-world event with a
 primary source attached.
 
-**5,337 events · 1,418 distinct publishers · 2025-07-01 to 2026-12-19**
+**5,345 events · 1,462 distinct publishers · 2025-07-01 to 2026-12-20**
+
+**Updated 2026-12-20 (version 2026.12.20).** This week: first weekly release, 5,345 rows.
 
 Maintained by [Present of AI](https://presentofai.com), a daily AI news site.
 Updated as the timeline grows.
@@ -50,8 +52,8 @@ versus data centres*, without re-reading a year of headlines.
 
 | File | Rows | Description |
 |------|------|-------------|
-| `data/ai-timeline.csv` | 5,337 | Full dataset, CSV with header |
-| `data/ai-timeline.json` | 5,337 | Same data as a JSON array |
+| `data/ai-timeline.csv` | 5,345 | Full dataset, CSV with header |
+| `data/ai-timeline.json` | 5,345 | Same data as a JSON array |
 
 ## Schema
 
@@ -69,14 +71,15 @@ versus data centres*, without re-reading a year of headlines.
 | `source_title` | text | Title of that source document |
 | `publisher` | text | Publisher of the source |
 | `permalink` | url | The event's page on presentofai.com |
+| `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 
 ### Realm distribution
 
 | Realm | Events |
 |-------|--------|
-| terrestrial | 1,555 |
-| virtual | 956 |
-| space | 147 |
+| terrestrial | 3,284 |
+| virtual | 1,794 |
+| space | 267 |
 
 ## Quick start
 
@@ -133,20 +136,21 @@ Linked sources remain the property of their respective publishers; the
 `source_url` column points to them and no source text is redistributed here
 beyond short factual summaries.
 
-## Cite this
+## How to cite
 
-If you use this data in an article, report or paper, please credit
-**Present of AI** and link to <https://presentofai.com>.
+If you use this data, please credit Present of AI with a link. Copy one of these.
 
-Plain text:
+**Attribution line (copy this):**
 
-> Present of AI (2026). *AI Timeline Dataset: dated, source-linked AI events from July 2025*. Techa Pty Ltd, Sydney. https://presentofai.com. Data: https://github.com/techa-ai/ai-timeline-dataset (CC BY 4.0). Accessed on the date you downloaded it; the dataset is updated every few hours.
+> Data from Present of AI (https://presentofai.com), CC BY 4.0
 
-Each event row has a `permalink` (for example `https://presentofai.com/e/50170`)
-you can cite for a single event. For a fixed copy, cite a commit hash of this
-repository. There is no DOI yet.
+**HTML:**
 
-BibTeX:
+```html
+Data from <a href="https://presentofai.com">Present of AI</a>, CC BY 4.0
+```
+
+**BibTeX:**
 
 ```bibtex
 @misc{presentofai_ai_timeline,
@@ -156,9 +160,11 @@ BibTeX:
   year         = {2026},
   url          = {https://presentofai.com},
   howpublished = {\url{https://github.com/techa-ai/ai-timeline-dataset}},
-  note         = {CC BY 4.0. Accessed: YYYY-MM-DD}
+  note         = {CC BY 4.0. Version 2026.12.20. Accessed: YYYY-MM-DD}
 }
 ```
+
+Every row has a `presentofai_url` column. Link to it when you quote a single row.
 
 ## Related
 
