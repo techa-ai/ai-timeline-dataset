@@ -35,6 +35,8 @@ primary source attached.
 
 **Updated 2026-12-20 (version 2026.12.20).** This week: 5,334 rows (was 5,337); 0 added, 3 removed; latest event 2026-12-20.
 
+**Updated 2026-12-20 (version 2026.12.20).** This week: 5,334 rows (was 5,337); 0 added, 3 removed; latest event 2026-12-20.
+
 **Updated 2026-12-20 (version 2026.12.20).** This week: 5,337 rows (was 5,345); 0 added, 8 removed; latest event 2026-12-20.
 
 **Updated 2026-12-20 (version 2026.12.20).** This week: first weekly release, 5,345 rows.
@@ -77,6 +79,7 @@ versus data centres*, without re-reading a year of headlines.
 | `source_title` | text | Title of that source document |
 | `publisher` | text | Publisher of the source |
 | `permalink` | url | The event's page on presentofai.com |
+| `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
