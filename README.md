@@ -31,7 +31,9 @@ An open, dated, source-linked record of what artificial intelligence actually
 did between July 2025 and today. Every row is a single real-world event with a
 primary source attached.
 
-**5,345 events · 1,462 distinct publishers · 2025-07-01 to 2026-12-20**
+**5,337 events · 1,461 distinct publishers · 2025-07-01 to 2026-12-20**
+
+**Updated 2026-12-20 (version 2026.12.20).** This week: 5,337 rows (was 5,345); 0 added, 8 removed; latest event 2026-12-20.
 
 **Updated 2026-12-20 (version 2026.12.20).** This week: first weekly release, 5,345 rows.
 
@@ -54,8 +56,8 @@ versus data centres*, without re-reading a year of headlines.
 
 | File | Rows | Description |
 |------|------|-------------|
-| `data/ai-timeline.csv` | 5,345 | Full dataset, CSV with header |
-| `data/ai-timeline.json` | 5,345 | Same data as a JSON array |
+| `data/ai-timeline.csv` | 5,337 | Full dataset, CSV with header |
+| `data/ai-timeline.json` | 5,337 | Same data as a JSON array |
 
 ## Schema
 
@@ -75,14 +77,15 @@ versus data centres*, without re-reading a year of headlines.
 | `permalink` | url | The event's page on presentofai.com |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
+| `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 
 ### Realm distribution
 
 | Realm | Events |
 |-------|--------|
-| terrestrial | 3,284 |
-| virtual | 1,794 |
-| space | 267 |
+| terrestrial | 3,280 |
+| virtual | 1,792 |
+| space | 265 |
 
 ## Quick start
 
