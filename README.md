@@ -35,6 +35,8 @@ primary source attached.
 
 **Updated 2026-12-20 (version 2026.12.20).** This week: first weekly release, 5,345 rows.
 
+**Updated 2026-12-20 (version 2026.12.20).** This week: first weekly release, 5,345 rows.
+
 Maintained by [Present of AI](https://presentofai.com), a daily AI news site.
 Updated as the timeline grows.
 
@@ -71,6 +73,7 @@ versus data centres*, without re-reading a year of headlines.
 | `source_title` | text | Title of that source document |
 | `publisher` | text | Publisher of the source |
 | `permalink` | url | The event's page on presentofai.com |
+| `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 
 ### Realm distribution
