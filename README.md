@@ -27,11 +27,15 @@ configs:
 
 # AI Timeline Dataset
 
+Source: [Present of AI](https://presentofai.com) | [Dataset page](https://presentofai.com/dataset) | [AI news](https://presentofai.com/news)
+
 An open, dated, source-linked record of what artificial intelligence actually
 did between July 2025 and today. Every row is a single real-world event with a
 primary source attached.
 
-**5,340 events · 1,462 distinct publishers · 2025-07-01 to 2026-12-20**
+**5,395 events · 1,475 distinct publishers · 2025-07-01 to 2026-12-27**
+
+**Updated 2026-12-28 (version 2026.12.28).** This week: 5,395 rows (was 5,340); 173 added, 118 removed; latest event 2026-12-27.
 
 **Updated 2026-12-21 (version 2026.12.21).** This week: 5,340 rows (was 5,334); 10 added, 4 removed; latest event 2026-12-20.
 
@@ -62,8 +66,8 @@ versus data centres*, without re-reading a year of headlines.
 
 | File | Rows | Description |
 |------|------|-------------|
-| `data/ai-timeline.csv` | 5,340 | Full dataset, CSV with header |
-| `data/ai-timeline.json` | 5,340 | Same data as a JSON array |
+| `data/ai-timeline.csv` | 5,395 | Full dataset, CSV with header |
+| `data/ai-timeline.json` | 5,395 | Same data as a JSON array |
 
 ## Schema
 
@@ -87,14 +91,15 @@ versus data centres*, without re-reading a year of headlines.
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 | `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
+| `presentofai_url` | url | Same page, shared column name across all Present of AI datasets |
 
 ### Realm distribution
 
 | Realm | Events |
 |-------|--------|
-| terrestrial | 3,280 |
-| virtual | 1,794 |
-| space | 266 |
+| terrestrial | 3,319 |
+| virtual | 1,811 |
+| space | 265 |
 
 ## Quick start
 
